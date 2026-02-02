@@ -8,6 +8,7 @@ import heroBg from 'assets/images/portfolio/background.jpg';
 import aboutBanner from 'assets/images/portfolio/hero-banner.JPG';
 import workHistoryBg from 'assets/images/portfolio/work_history.jpg';
 import meImage from 'assets/images/portfolio/me.png';
+import me1 from 'assets/images/portfolio/me_1.jpg';
 import petelect from 'assets/images/portfolio/petelect.jpg';
 import cosmetic from 'assets/images/portfolio/cosmetic.jpg';
 import cocoa from 'assets/images/portfolio/cocoa.jpg';
@@ -20,6 +21,7 @@ import dashboard from 'assets/images/portfolio/dashboard.gif';
 import payment from 'assets/images/portfolio/payment.jpg';
 import realEstate from 'assets/images/portfolio/real-estate.gif';
 import xyser from 'assets/images/portfolio/xyser.jpg';
+import workGif from 'assets/images/portfolio/work.gif';
 
 const Portfolio = () => {
   useEffect(() => {
@@ -928,6 +930,12 @@ const Portfolio = () => {
           margin-bottom: 15px;
         }
 
+        .project-country-badge .country-flag {
+          width: 50px;
+          height: 35px;
+          border-radius: 4px;
+        }
+
         .review-nationality {
           font-size: 0.85rem;
           color: #1dc4e9;
@@ -972,14 +980,17 @@ const Portfolio = () => {
       {/* Header */}
       <Navbar expand="lg" sticky="top" className="portfolio-header">
         <Container>
-          <Navbar.Brand as={Link} to="/portfolio" className="fw-bold fs-3 text-primary">
+          <Navbar.Brand as={Link} to="/portfolio" className="fw-bold fs-3 text-primary d-flex align-items-center">
+            <img src={me1} alt="Me" style={{ height: '50px', width: '50px', borderRadius: '50%', marginRight: '15px', objectFit: 'cover' }} />
             PORTFOLIO
+            <img src={workGif} alt="Work" style={{ height: '35px', borderRadius: '4px', marginLeft: '10px' }} />
           </Navbar.Brand>
           <Navbar.Toggle aria-controls="basic-navbar-nav" />
           <Navbar.Collapse id="basic-navbar-nav">
             <Nav className="ms-auto">
               <Nav.Link href="#about">About</Nav.Link>
-              <Nav.Link href="#service">Service</Nav.Link>
+              <Nav.Link href="#work-history">Work History</Nav.Link>
+              <Nav.Link href="#experience">Experience</Nav.Link>
               <Nav.Link href="#projects">Projects</Nav.Link>
               <Nav.Link href="#reviews">Reviews</Nav.Link>
             </Nav>
@@ -1326,7 +1337,9 @@ const Portfolio = () => {
       <section id="reviews" className="reviews-section">
         <Container>
           <div className="text-center mb-5 reveal">
-            <h2 className="section-title text-uppercase">Client Reviews</h2>
+            <h2 className="section-title text-uppercase">
+              Client Reviews on <img src={workGif} alt="Work" style={{ height: '60px', borderRadius: '8px', marginLeft: '10px' }} />
+            </h2>
             <p className="lead text-muted mt-3">
               Feedback from my global partners, with a strong focus on <strong>Latin American</strong> success stories.
             </p>
