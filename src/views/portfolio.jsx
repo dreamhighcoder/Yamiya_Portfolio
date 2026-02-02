@@ -417,6 +417,145 @@ const Portfolio = () => {
             padding: 0;
           }
         }
+
+        /* Timeline Styles */
+        .experience-section {
+          padding: 100px 0;
+          background: #fff;
+        }
+
+        .experience-timeline {
+          position: relative;
+          padding: 40px 0;
+        }
+
+        .experience-timeline::before {
+          content: '';
+          position: absolute;
+          top: 0;
+          left: 50%;
+          width: 2px;
+          height: 100%;
+          background: #e2e8f0;
+          transform: translateX(-50%);
+        }
+
+        .timeline-item {
+          display: flex;
+          justify-content: space-between;
+          align-items: flex-start;
+          width: 100%;
+          margin-bottom: 80px;
+          position: relative;
+        }
+
+        .timeline-item:last-child {
+          margin-bottom: 0;
+        }
+
+        .timeline-left {
+          width: 45%;
+          display: flex;
+          justify-content: flex-end;
+          align-items: center;
+          padding-right: 40px;
+          text-align: right;
+        }
+
+        .timeline-right {
+          width: 45%;
+          padding-left: 40px;
+        }
+
+        .timeline-node {
+          position: absolute;
+          left: 50%;
+          top: 15px;
+          width: 16px;
+          height: 16px;
+          background: #fff;
+          border: 2px solid #1dc4e9;
+          border-radius: 50%;
+          transform: translateX(-50%);
+          z-index: 2;
+        }
+
+        .timeline-arrow {
+          position: absolute;
+          left: 50%;
+          top: 15px;
+          width: 0;
+          height: 0;
+          border-top: 8px solid transparent;
+          border-bottom: 8px solid transparent;
+          border-right: 12px solid #a389d4;
+          margin-left: 20px;
+          z-index: 1;
+        }
+
+        .timeline-logo-text {
+          font-size: 1.8rem;
+          font-weight: 700;
+          color: #adb5bd;
+          display: flex;
+          align-items: center;
+          gap: 10px;
+        }
+
+        .timeline-date {
+          font-size: 0.95rem;
+          color: #adb5bd;
+          margin-bottom: 5px;
+        }
+
+        .timeline-role {
+          font-size: 1.25rem;
+          font-weight: 700;
+          color: #3f4d67;
+          text-transform: uppercase;
+          margin-bottom: 10px;
+        }
+
+        .timeline-desc {
+          color: #6c757d;
+          line-height: 1.6;
+          font-size: 1rem;
+        }
+
+        .line-divider {
+          flex-grow: 1;
+          height: 1px;
+          background: #e2e8f0;
+          margin: 0 20px;
+        }
+
+        @media (max-width: 767px) {
+          .experience-timeline::before {
+            left: 30px;
+          }
+          .timeline-item {
+            flex-direction: column;
+            padding-left: 60px;
+          }
+          .timeline-left, .timeline-right {
+            width: 100%;
+            padding: 0;
+            text-align: left;
+            justify-content: flex-start;
+          }
+          .timeline-left {
+            margin-bottom: 15px;
+          }
+          .timeline-node {
+            left: 30px;
+          }
+          .timeline-arrow {
+            display: none;
+          }
+          .line-divider {
+            display: none;
+          }
+        }
       `}</style>
 
       {/* Header */}
@@ -658,6 +797,53 @@ const Portfolio = () => {
               </div>
             </Col>
           </Row>
+        </Container>
+      </section>
+      {/* Work Experience Section */}
+      <section id="experience" className="experience-section">
+        <Container>
+          <div className="text-center mb-5 reveal">
+            <h2 className="section-title text-uppercase" style={{ fontSize: '3rem' }}>
+              My Work Experience
+            </h2>
+            <p className="lead text-muted mt-3">Here&apos;s what I did before freelancing</p>
+          </div>
+
+          <div className="experience-timeline mt-5">
+            {[
+              {
+                company: 'Japan (CrowdWorks)',
+                date: 'Apr 2015 – Mar 2018',
+                role: 'Frontend Developer',
+                desc: 'Delivered responsive, production-ready web frontends for Japanese clients, focusing on clean UI implementation, usability, and maintainable component-based code.'
+              },
+              {
+                company: 'Southeast Asia',
+                date: 'Mar 2018 – Sep 2019',
+                role: 'Full Stack Developer',
+                desc: 'Built and shipped end-to-end web applications across frontend, backend, and database layers, supporting multilingual stakeholders and region-specific requirements.'
+              },
+              {
+                company: 'Global (Upwork, Workana)',
+                date: 'Oct 2019 – Present',
+                role: 'Senior Full Stack Developer · Technical Lead',
+                desc: 'Led international deliveries for clients across APAC, Latin America, and Europe, owning architecture through production operations; focused on scalable systems, automation, performance, and high availability.'
+              }
+            ].map((item, index) => (
+              <div key={index} className="timeline-item reveal">
+                <div className="timeline-left reveal-left">
+                  <div className="timeline-logo-text">{item.company}</div>
+                </div>
+                <div className="timeline-node"></div>
+                <div className="timeline-arrow"></div>
+                <div className="timeline-right reveal-right">
+                  <div className="timeline-date">{item.date}</div>
+                  <h4 className="timeline-role">{item.role}</h4>
+                  <p className="timeline-desc">{item.desc}</p>
+                </div>
+              </div>
+            ))}
+          </div>
         </Container>
       </section>
     </div>
