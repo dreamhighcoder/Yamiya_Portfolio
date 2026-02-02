@@ -15,6 +15,11 @@ import onyx from 'assets/images/portfolio/onyx.png';
 import passline from 'assets/images/portfolio/passline.jpg';
 import finance from 'assets/images/portfolio/finance.jpg';
 import workBack from 'assets/images/portfolio/work_back.jpg';
+import shopify from 'assets/images/portfolio/shopify.gif';
+import dashboard from 'assets/images/portfolio/dashboard.gif';
+import payment from 'assets/images/portfolio/payment.jpg';
+import realEstate from 'assets/images/portfolio/real-estate.gif';
+import xyser from 'assets/images/portfolio/xyser.jpg';
 
 const Portfolio = () => {
   useEffect(() => {
@@ -677,6 +682,65 @@ const Portfolio = () => {
           box-shadow: 0 5px 15px rgba(29, 196, 233, 0.3);
         }
 
+        /* Slider Section Styles */
+        .slider-section {
+          padding: 60px 0;
+          background: #f4f7fa;
+          overflow: hidden;
+        }
+
+        .slider-container {
+          display: flex;
+          width: 200%; /* Enough to hold two sets of images for infinite loop */
+          animation: slide 10s linear infinite;
+        }
+
+        .slider-item {
+          flex: 0 0 20%; /* 5 images in one view (100% / 5 = 20%) */
+          padding: 0 10px;
+        }
+
+        .slider-card {
+          height: 200px;
+          border-radius: 15px;
+          overflow: hidden;
+          box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+          background: #fff;
+        }
+
+        .slider-img {
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+        }
+
+        @keyframes slide {
+          0% { transform: translateX(0); }
+          100% { transform: translateX(-50%); }
+        }
+
+        .slider-section:hover .slider-container {
+          animation-play-state: paused;
+        }
+
+        @media (max-width: 991px) {
+          .slider-item {
+            flex: 0 0 33.33%; /* 3 images on tablet */
+          }
+          .slider-container {
+            width: 333.33%;
+          }
+        }
+
+        @media (max-width: 575px) {
+          .slider-item {
+            flex: 0 0 50%; /* 2 images on mobile */
+          }
+          .slider-container {
+            width: 500%;
+          }
+        }
+
         @media (max-width: 991px) {
           .project-item {
             margin-bottom: 60px;
@@ -980,6 +1044,28 @@ const Portfolio = () => {
           </div>
         </Container>
       </section>
+
+      {/* Showcase Slider */}
+      <section className="slider-section reveal">
+        <Container fluid className="px-0">
+          <div className="text-center mb-5">
+            <h2 className="section-title text-uppercase">Project Showcase</h2>
+            <p className="lead text-muted mt-3">Visual highlights of my development journey</p>
+          </div>
+          <div className="slider-container">
+            {[shopify, dashboard, payment, realEstate, xyser, shopify, dashboard, payment, realEstate, xyser].map(
+              (img, idx) => (
+                <div key={idx} className="slider-item">
+                  <div className="slider-card">
+                    <img className="slider-img" src={img} alt={`Slide ${idx + 1}`} />
+                  </div>
+                </div>
+              )
+            )}
+          </div>
+        </Container>
+      </section>
+
       <section id="projects" className="projects-section">
         <Container>
           <div className="text-center mb-5 reveal">
