@@ -1,10 +1,11 @@
 import React from 'react';
-import { Navbar, Nav, Container, Row, Col, Button } from 'react-bootstrap';
+import { Navbar, Nav, Container, Row, Col, Button, ProgressBar, Badge } from 'react-bootstrap';
 import { Link } from 'react-router-dom';
 
 // project-imports
 import avatar from 'assets/images/portfolio/avatar.jpg';
 import heroBg from 'assets/images/portfolio/background.jpg';
+import aboutBanner from 'assets/images/portfolio/hero-banner.JPG';
 
 const Portfolio = () => {
   return (
@@ -53,7 +54,7 @@ const Portfolio = () => {
           left: 0;
           width: 100%;
           height: 100%;
-          background: rgba(255, 255, 255, 0.1);
+          background: rgba(255, 255, 255, 0.05);
           z-index: 0;
         }
 
@@ -174,6 +175,104 @@ const Portfolio = () => {
             font-size: 3rem;
           }
         }
+
+        /* About Section Styles */
+        .about-section {
+          padding: 100px 0;
+          background: #fff;
+        }
+
+        .about-banner-img {
+          width: 100%;
+          height: auto;
+          border-radius: 15px;
+          margin-bottom: 40px;
+          box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .section-title {
+          font-size: 2.5rem;
+          font-weight: 700;
+          color: #3f4d67;
+          margin-bottom: 20px;
+          position: relative;
+          display: inline-block;
+        }
+
+        .section-title::after {
+          content: '';
+          position: absolute;
+          bottom: -10px;
+          left: 0;
+          width: 50px;
+          height: 4px;
+          background: #1dc4e9;
+          border-radius: 2px;
+        }
+
+        .sub-heading {
+          font-size: 1.25rem;
+          color: #1dc4e9;
+          font-weight: 600;
+          margin-bottom: 25px;
+        }
+
+        .description-text {
+          color: #6c757d;
+          line-height: 1.8;
+          font-size: 1rem;
+          text-align: justify;
+        }
+
+        .tech-stack-container {
+          padding-left: 40px;
+        }
+
+        .skill-item {
+          margin-bottom: 25px;
+        }
+
+        .skill-info {
+          display: flex;
+          justify-content: space-between;
+          margin-bottom: 8px;
+          font-weight: 600;
+          color: #3f4d67;
+        }
+
+        .skill-subs {
+          display: flex;
+          flex-wrap: wrap;
+          gap: 6px;
+          margin-bottom: 12px;
+        }
+
+        .skill-badge {
+          background-color: #f4f7fa !important;
+          color: #3f4d67 !important;
+          font-weight: 500;
+          font-size: 0.7rem;
+          padding: 4px 8px;
+          border: 1px solid #e2e8f0;
+          border-radius: 4px;
+        }
+
+        .progress {
+          height: 8px;
+          border-radius: 4px;
+          background-color: #f4f7fa;
+        }
+
+        .progress-bar {
+          background: linear-gradient(to right, #1dc4e9, #a389d4);
+        }
+
+        @media (max-width: 991px) {
+          .tech-stack-container {
+            padding-left: 0;
+            margin-top: 50px;
+          }
+        }
       `}</style>
 
       {/* Header */}
@@ -259,6 +358,123 @@ const Portfolio = () => {
             </Col>
             <Col lg={6} className="hero-image-container">
               <img src={avatar} alt="Portfolio Avatar" className="hero-image" />
+            </Col>
+          </Row>
+        </Container>
+      </section>
+
+      {/* About Section */}
+      <section id="about" className="about-section">
+        <Container>
+          <Row>
+            <Col lg={7}>
+              <div className="about-content">
+                <img src={aboutBanner} alt="Who am I?" className="about-banner-img" />
+                <h2 className="section-title">Who am I?</h2>
+                <h3 className="sub-heading">I&apos;m Danylo, a Full Stack Engineer & Team Leader</h3>
+                <div className="description-text">
+                  <p>
+                    I am Danylo, a Senior Full Stack Developer and Technical Lead based in Japan with over 7 years of professional
+                    experience delivering scalable, production-grade digital solutions for global clients.
+                  </p>
+                  <p>
+                    I work not only as an individual engineer but as the lead of a small, highly specialized development team, including
+                    project managers, designers, AI specialists, front-end and back-end developers, mobile engineers, and e-commerce
+                    experts. This structure allows me to deliver end-to-end solutions with enterprise-level quality, clear communication,
+                    and predictable execution.
+                  </p>
+                  <p>
+                    My focus is long-term partnerships rather than short-term, one-off tasks. I collaborate closely with clients as a
+                    technology partner, aligning technical decisions with business objectives to build systems that are reliable,
+                    maintainable, and ready to scale.
+                  </p>
+                  <p>
+                    I have successfully completed over 300 projects across Japan and the Asia-Pacific region, as well as numerous projects
+                    throughout Latin America and Europe. Through hands-on experience, I have developed deep familiarity with cross-border
+                    projects, multilingual environments, and regional business requirements, including Spanish- and Portuguese-speaking
+                    markets such as Brazil, Mexico, Argentina, Chile, Uruguay, and Spain.
+                  </p>
+                  <p>
+                    To accelerate validation and reduce project risk, I can deliver a working prototype or MVP within 48 hours, allowing
+                    clients to test assumptions, gather feedback, and make informed decisions early in the development cycle.
+                  </p>
+                  <p>
+                    After launch, I provide ongoing technical support, monitoring, and optimization, ensuring long-term stability,
+                    continuous improvement, and smooth system evolution as business needs grow.
+                  </p>
+                  <p>
+                    If you are looking for a senior developer and technical partner who leads a capable team, delivers rapid prototypes,
+                    guarantees production-grade reliability, and provides ongoing support beyond launch, I would be glad to discuss how we
+                    can work together.
+                  </p>
+                </div>
+              </div>
+            </Col>
+            <Col lg={5}>
+              <div className="tech-stack-container">
+                {[
+                  {
+                    name: 'Full Stack & Web Architecture',
+                    value: 95,
+                    subs: 'Node.js, React, Next.js, Laravel, Inertia.js, REST and GraphQL APIs, Scalable System Design'
+                  },
+                  {
+                    name: 'AI, LLMs & Automation',
+                    value: 92,
+                    subs: 'OpenAI GPT, Hugging Face, LangChain, Rasa, AI Chatbots, Workflow Automation'
+                  },
+                  {
+                    name: 'E-commerce & Shopify',
+                    value: 95,
+                    subs: 'Shopify Plus, Liquid Architecture, Custom Themes, App Integrations, Payment Optimization'
+                  },
+                  {
+                    name: 'CRM & ERP Systems',
+                    value: 88,
+                    subs: 'Odoo (Custom Modules), SuiteCRM, Zoho CRM, Business Workflow Automation'
+                  },
+                  {
+                    name: 'Rapid MVP & Development',
+                    value: 98,
+                    subs: 'Lovable, Cursor, Claude, GitHub Copilot, Fast Prototyping & MVP Delivery'
+                  },
+                  {
+                    name: 'Backend & Data',
+                    value: 94,
+                    subs: 'Python, FastAPI, Flask, PostgreSQL, MongoDB, MySQL, Redis, Firebase'
+                  },
+                  {
+                    name: 'Cloud & Infrastructure',
+                    value: 85,
+                    subs: 'AWS, GCP, Docker, Kubernetes, CI/CD Pipelines, Production Deployment'
+                  },
+                  {
+                    name: 'Automation & Integrations',
+                    value: 90,
+                    subs: 'n8n, Zapier, Make, Voiceflow, API Integrations, System Orchestration'
+                  },
+                  {
+                    name: 'Data & Scraping',
+                    value: 92,
+                    subs: 'Python-based scraping, Playwright, Selenium, BeautifulSoup, Data Pipelines, ML workflows'
+                  }
+                ].map((skill, index) => (
+                  <div key={index} className="skill-item">
+                    <div className="skill-info">
+                      <span>{skill.name}</span>
+                      <span>{skill.value}%</span>
+                    </div>
+                    <div className="skill-subs">
+                      {skill.subs.split(',').map((sub, sIdx) => (
+                        <Badge key={sIdx} className="skill-badge text-bg-light">
+                          {sub.trim()}
+                        </Badge>
+                      ))}
+                    </div>
+                    <ProgressBar now={skill.value} />
+                  </div>
+                ))}
+              </div>
             </Col>
           </Row>
         </Container>
