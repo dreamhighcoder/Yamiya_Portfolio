@@ -6,6 +6,8 @@ import { Link } from 'react-router-dom';
 import avatar from 'assets/images/portfolio/avatar.jpg';
 import heroBg from 'assets/images/portfolio/background.jpg';
 import aboutBanner from 'assets/images/portfolio/hero-banner.JPG';
+import workHistoryBg from 'assets/images/portfolio/work_history.jpg';
+import meImage from 'assets/images/portfolio/me.png';
 
 const Portfolio = () => {
   useEffect(() => {
@@ -330,6 +332,74 @@ const Portfolio = () => {
         .skill-item {
           transition-delay: calc(var(--delay) * 100ms);
         }
+
+        /* Work History Styles */
+        .work-history-section {
+          padding: 100px 0;
+          background: #f4f7fa;
+          overflow: hidden;
+        }
+
+        .work-history-left {
+          position: relative;
+          height: 500px;
+          border-radius: 20px;
+          overflow: hidden;
+          background: url(${workHistoryBg}) no-repeat center center;
+          background-size: cover;
+          box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+        }
+
+        .work-history-me {
+          position: absolute;
+          bottom: 0;
+          right: -20px;
+          height: 90%;
+          z-index: 2;
+          transition: all 1s cubic-bezier(0.17, 0.67, 0.83, 0.67);
+          opacity: 0;
+          transform: translateY(50px) scale(0.9);
+        }
+
+        .work-history-left.active .work-history-me {
+          opacity: 1;
+          transform: translateY(0) scale(1);
+        }
+
+        .work-history-right {
+          padding: 40px;
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+        }
+
+        .work-history-text {
+          color: #6c757d;
+          line-height: 1.8;
+          font-size: 1.1rem;
+        }
+
+        .highlight-box {
+          background: #fff;
+          padding: 25px;
+          border-radius: 15px;
+          border-left: 5px solid #1dc4e9;
+          margin-top: 30px;
+          box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+
+        @media (max-width: 991px) {
+          .work-history-left {
+            height: 400px;
+            margin-bottom: 30px;
+          }
+          .work-history-me {
+            right: 0;
+          }
+          .work-history-right {
+            padding: 0;
+          }
+        }
       `}</style>
 
       {/* Header */}
@@ -531,6 +601,43 @@ const Portfolio = () => {
                     <ProgressBar now={skill.value} />
                   </div>
                 ))}
+              </div>
+            </Col>
+          </Row>
+        </Container>
+      </section>
+      {/* Work History Section */}
+      <section id="work-history" className="work-history-section">
+        <Container>
+          <Row className="align-items-center">
+            <Col lg={6}>
+              <div className="work-history-left reveal">
+                <img src={meImage} alt="Danylo" className="work-history-me" />
+              </div>
+            </Col>
+            <Col lg={6} className="reveal-right">
+              <div className="work-history-right">
+                <h2 className="section-title">Work History & Impact</h2>
+                <div className="work-history-text">
+                  <p>
+                    I have successfully completed over 300 projects in Japan and the Asia-Pacific region, as well as numerous projects
+                    in Latin America and Europe. Through hands-on experience, I have developed a deep understanding of international
+                    projects, multilingual environments, and regional business requirements, including Spanish- and Portuguese-speaking
+                    markets such as Brazil, Mexico, Argentina, Chile, Uruguay, and Spain.
+                  </p>
+                  <div className="highlight-box">
+                    <p className="mb-0">
+                      In recent projects, I redesigned sales flows and e-commerce automation systems that now generate over
+                      <strong> $35,000 in monthly revenue</strong>, optimized checkout logic and performance to significantly increase
+                      conversion rates without additional advertising spend, and implemented AI-based customer support and automation
+                      systems that improved operational efficiency by over <strong>120%</strong>.
+                    </p>
+                  </div>
+                  <p className="mt-4">
+                    These solutions reduced internal workload, decreased response times, and improved the quality of communication for
+                    both end customers and company stakeholders.
+                  </p>
+                </div>
               </div>
             </Col>
           </Row>
