@@ -199,7 +199,7 @@ const Portfolio = () => {
 
         /* About Section Styles */
         .about-section {
-          padding: 100px 0;
+          padding: 60px 0;
           background: #fff;
         }
 
@@ -335,7 +335,7 @@ const Portfolio = () => {
 
         /* Work History Styles */
         .work-history-section {
-          padding: 100px 0;
+          padding: 60px 0;
           background: #f4f7fa;
           overflow: hidden;
         }
@@ -420,7 +420,7 @@ const Portfolio = () => {
 
         /* Timeline Styles */
         .experience-section {
-          padding: 100px 0;
+          padding: 60px 0;
           background: #fff;
         }
 
@@ -445,7 +445,7 @@ const Portfolio = () => {
           justify-content: space-between;
           align-items: flex-start;
           width: 100%;
-          margin-bottom: 80px;
+          margin-bottom: 40px;
           position: relative;
         }
 
