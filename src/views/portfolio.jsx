@@ -4,6 +4,7 @@ import { Link } from 'react-router-dom';
 
 // project-imports
 import avatar from 'assets/images/portfolio/avatar.jpg';
+import heroBg from 'assets/images/portfolio/background.jpg';
 
 const Portfolio = () => {
   return (
@@ -41,6 +42,19 @@ const Portfolio = () => {
           overflow: hidden;
           display: flex;
           align-items: center;
+          background: url(${heroBg}) no-repeat center center;
+          background-size: cover;
+        }
+
+        .hero-section::before {
+          content: '';
+          position: absolute;
+          top: 0;
+          left: 0;
+          width: 100%;
+          height: 100%;
+          background: rgba(255, 255, 255, 0.1);
+          z-index: 0;
         }
 
         .hero-split {
@@ -105,7 +119,7 @@ const Portfolio = () => {
         .hero-name {
           font-size: 4rem;
           font-weight: 800;
-          color: #3f4d67;
+          color: #fff;
           margin-bottom: 10px;
         }
 
