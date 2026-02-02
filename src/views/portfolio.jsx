@@ -46,6 +46,7 @@ const Portfolio = () => {
       title: 'Japanese pet product sales site (Japan)',
       image: petelect,
       link: 'https://petelect.jp',
+      countryCode: 'jp',
       description:
         'A specialized e-commerce platform for pet supplies in Japan, featuring a clean layout and seamless shopping experience with integrated payment solutions.'
     },
@@ -53,6 +54,7 @@ const Portfolio = () => {
       title: 'Headless Sofapie, cosmetics sales mall (Japan)',
       image: cosmetic,
       link: 'https://h-jp.fujifilm.com',
+      countryCode: 'jp',
       description:
         'A modern headless commerce solution for high-end cosmetics in Japan, built for performance and superior UX using cutting-edge frontend technologies.'
     },
@@ -60,6 +62,7 @@ const Portfolio = () => {
       title: 'Cocoa and Chocolate Quality Contest (Colombia)',
       image: cocoa,
       link: 'https://cocoa-chocolate-contest-system.netlify.app',
+      countryCode: 'co',
       description:
         'A robust management and scoring system for international cocoa quality competitions in Colombia, facilitating fair and transparent judging processes.'
     },
@@ -67,6 +70,7 @@ const Portfolio = () => {
       title: 'Electronics dropshipping site (Brazil)',
       image: onyx,
       link: 'https://onyxofertas.store',
+      countryCode: 'br',
       description:
         'A high-converting dropshipping store for electronics in Brazil, optimized for local payment methods and mobile users to maximize sales and engagement.'
     },
@@ -74,6 +78,7 @@ const Portfolio = () => {
       title: 'WordPress, ticketing (Argentina)',
       image: passline,
       link: 'https://passline.com.ar',
+      countryCode: 'ar',
       description:
         'A comprehensive event ticketing and management system for major events in Argentina, designed to handle high-traffic sales and real-time validation.'
     },
@@ -81,6 +86,7 @@ const Portfolio = () => {
       title: 'Financial Analytics Dashboard (United States)',
       image: finance,
       link: 'https://smarty-chart.netlify.app',
+      countryCode: 'us',
       description:
         'An interactive dashboard for real-time financial tracking and data visualization for US-based markets, providing deep insights through advanced charting.'
     }
@@ -90,6 +96,7 @@ const Portfolio = () => {
     {
       name: 'Ricardo Silva',
       nationality: 'Brazil',
+      countryCode: 'br',
       rating: 5.0,
       feedback:
         'Excellent professional! Danylo was extremely patient and helpful throughout the entire process, especially when we had to make changes to the product list. He delivered everything on time, with high quality, and demonstrated great technical knowledge of Shopify and DSers.'
@@ -97,20 +104,39 @@ const Portfolio = () => {
     {
       name: 'Martina González',
       nationality: 'Argentina',
+      countryCode: 'ar',
       rating: 5.0,
       feedback:
         'Danylo estuvo siempre a disposición, súper atento y proactivo durante todo el proceso. Un trabajo estimado para 7 dias lo entregó en solo 2, con una calidad impecable y manteniendo una comunicación constante. Realmente destacó por su profesionalismo y compromiso.'
     },
     {
+      name: 'Alejandro Morales',
+      nationality: 'Mexico',
+      countryCode: 'mx',
+      rating: 5.0,
+      feedback:
+        'Danylo es un experto total. Nos ayudó a migrar nuestro sistema de ventas sin ninguna interrupción. Su atención al detalle y capacidad técnica son sobresalientes. Muy profesional en todo momento.'
+    },
+    {
       name: 'Carlos Mendez',
       nationality: 'Colombia',
+      countryCode: 'co',
       rating: 5.0,
       feedback:
         'Gracias por tu compromiso, logramos concretar un proyecto retador con alta complejidad de forma satisfactoria. Su capacidad para resolver problemas técnicos difíciles fue clave para nuestro éxito.'
     },
     {
+      name: 'Gustavo Oliveira',
+      nationality: 'Brazil',
+      countryCode: 'br',
+      rating: 5.0,
+      feedback:
+        'Incrível! Danylo ajudou a escalar nossa operação de e-commerce com automações personalizadas. O retorno sobre o investimento foi imediato. Recomendo fortemente para qualquer projeto complexo.'
+    },
+    {
       name: 'Valentina Rossi',
       nationality: 'Uruguay',
+      countryCode: 'uy',
       rating: 5.0,
       feedback:
         'Trabajar con Danylo ha sido una experiencia excelente. Finalizó la fase del proyecto con gran eficiencia y dedicación. Es una persona muy amable, comprensiva y siempre dispuesta a guiarte en cada paso. Su enfoque resolutivo es inigualable.'
@@ -118,6 +144,7 @@ const Portfolio = () => {
     {
       name: 'Sebastián Tapia',
       nationality: 'Chile',
+      countryCode: 'cl',
       rating: 5.0,
       feedback:
         'Danylo superó todas nuestras expectativas. Resolvió una integración de API compleja en tiempo récord. Altamente recomendado por su liderazgo técnico y honestidad en todo el proceso.'
@@ -125,13 +152,23 @@ const Portfolio = () => {
     {
       name: 'Javier López',
       nationality: 'Spain',
+      countryCode: 'es',
       rating: 5.0,
       feedback:
         'Un profesional de primer nivel. Su capacidad para gestionar equipos y entregar resultados bajo presión es increíble. Implementó soluciones escalables que mejoraron drásticamente nuestro rendimiento.'
     },
     {
+      name: 'Sofia Domínguez',
+      nationality: 'Brazil',
+      countryCode: 'br',
+      rating: 5.0,
+      feedback:
+        'Excelente experiencia. Danylo entendió perfectamente nuestras necesidades y entregó un producto final robusto y escalable. La comunicación fue fluida y siempre estuvo disponible para resolver dudas.'
+    },
+    {
       name: 'Ana Pereira',
       nationality: 'Portugal',
+      countryCode: 'pt',
       rating: 5.0,
       feedback:
         'Excelente comunicação e entrega técnica. O Danylo entende profundamente as necessidades do negócio e traduz em código impecável. É raro encontrar alguém com tanta visão estratégica e técnica ao mesmo tempo.'
@@ -139,6 +176,7 @@ const Portfolio = () => {
     {
       name: 'Michael Brown',
       nationality: 'United States',
+      countryCode: 'us',
       rating: 5.0,
       feedback:
         'Danylo is my go-to developer for complex builds. Fast, reliable, and always suggests better ways to implement features. He transformed our checkout flow and increased conversions by 25%.'
@@ -146,9 +184,34 @@ const Portfolio = () => {
     {
       name: 'Elena Ruiz',
       nationality: 'Mexico',
+      countryCode: 'mx',
       rating: 5.0,
       feedback:
         'El mejor desarrollador con el que he trabajado. Entrega rápida, soporte constante y un código muy limpio. Siempre está dispuesto a ayudar y encontrar la mejor solución para el cliente.'
+    },
+    {
+      name: 'Fernanda Santos',
+      nationality: 'Brazil',
+      countryCode: 'br',
+      rating: 5.0,
+      feedback:
+        'Profissionalismo impecável. Danylo não apenas desenvolveu o site, mas também nos orientou sobre as melhores práticas de SEO e conversão no mercado brasileiro. Muito satisfeito com o resultado.'
+    },
+    {
+      name: 'Marcos Lima',
+      nationality: 'Brazil',
+      countryCode: 'br',
+      rating: 5.0,
+      feedback:
+        'Entrega extremamente rápida e de alta qualidade. Danylo resolveu problemas que otros desenvolvedores não conseguiram. Sua expertise em Shopify é evidente. Com certeza trabalharemos juntos novamente.'
+    },
+    {
+      name: 'Roberto Valdés',
+      nationality: 'Mexico',
+      countryCode: 'mx',
+      rating: 5.0,
+      feedback:
+        'Gran desarrollador y estratega técnico. Gracias a Danylo logramos automatizar procesos internos que nos ahorran horas de trabajo manual cada día. Un socio tecnológico invaluable para nuestro negocio.'
     }
   ];
 
@@ -844,6 +907,27 @@ const Portfolio = () => {
           margin-bottom: 0;
         }
 
+        .review-header-left {
+          display: flex;
+          align-items: center;
+          gap: 12px;
+        }
+
+        .country-flag {
+          width: 24px;
+          height: 18px;
+          object-fit: cover;
+          border-radius: 2px;
+          box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+
+        .project-country-badge {
+          display: flex;
+          align-items: center;
+          gap: 8px;
+          margin-bottom: 15px;
+        }
+
         .review-nationality {
           font-size: 0.85rem;
           color: #1dc4e9;
@@ -1182,15 +1266,13 @@ const Portfolio = () => {
             <p className="lead text-muted mt-3">Visual highlights of my development journey</p>
           </div>
           <div className="slider-container">
-            {[shopify, dashboard, payment, realEstate, xyser, shopify, dashboard, payment, realEstate, xyser].map(
-              (img, idx) => (
-                <div key={idx} className="slider-item">
-                  <div className="slider-card">
-                    <img className="slider-img" src={img} alt={`Slide ${idx + 1}`} />
-                  </div>
+            {[shopify, dashboard, payment, realEstate, xyser, shopify, dashboard, payment, realEstate, xyser].map((img, idx) => (
+              <div key={idx} className="slider-item">
+                <div className="slider-card">
+                  <img className="slider-img" src={img} alt={`Slide ${idx + 1}`} />
                 </div>
-              )
-            )}
+              </div>
+            ))}
           </div>
         </Container>
       </section>
@@ -1214,6 +1296,13 @@ const Portfolio = () => {
                 </Col>
                 <Col lg={6} className={`reveal-${index % 2 === 0 ? 'right' : 'left'} order-lg-${index % 2 === 0 ? '2' : '1'}`}>
                   <div className="project-content">
+                    <div className="project-country-badge">
+                      <img
+                        src={`https://flagcdn.com/w40/${project.countryCode}.png`}
+                        alt={project.countryCode}
+                        className="country-flag"
+                      />
+                    </div>
                     <h3 className="project-title">{project.title}</h3>
                     <p className="project-description">{project.description}</p>
                     <Button
@@ -1247,9 +1336,16 @@ const Portfolio = () => {
               <Col lg={4} md={6} key={index} className="mb-4 reveal" style={{ '--delay': index % 3 }}>
                 <div className="review-card">
                   <div className="review-header">
-                    <div>
-                      <h4 className="review-author">{review.name}</h4>
-                      <span className="review-nationality">{review.nationality}</span>
+                    <div className="review-header-left">
+                      <img
+                        src={`https://flagcdn.com/w40/${review.countryCode}.png`}
+                        alt={review.nationality}
+                        className="country-flag"
+                      />
+                      <div>
+                        <h4 className="review-author">{review.name}</h4>
+                        <span className="review-nationality">{review.nationality}</span>
+                      </div>
                     </div>
                     <div className="star-rating">
                       {[...Array(5)].map((_, i) => (
