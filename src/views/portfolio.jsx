@@ -23,6 +23,55 @@ import realEstate from 'assets/images/portfolio/real-estate.gif';
 import xyser from 'assets/images/portfolio/xyser.jpg';
 import workGif from 'assets/images/portfolio/work.gif';
 
+const Counter = ({ end, duration = 2000 }) => {
+  const [count, setCount] = useState(0);
+  const [isVisible, setIsVisible] = useState(false);
+  const elementRef = React.useRef(null);
+
+  useEffect(() => {
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setIsVisible(true);
+          observer.disconnect();
+        }
+      },
+      { threshold: 0.1 }
+    );
+
+    if (elementRef.current) {
+      observer.observe(elementRef.current);
+    }
+
+    return () => observer.disconnect();
+  }, []);
+
+  useEffect(() => {
+    if (!isVisible) return;
+
+    let start = 0;
+    const endValue = parseInt(end);
+    const totalFrames = Math.round(duration / 16);
+    const increment = endValue / totalFrames;
+    let currentFrame = 0;
+
+    const timer = setInterval(() => {
+      currentFrame++;
+      start += increment;
+      if (currentFrame >= totalFrames) {
+        setCount(endValue);
+        clearInterval(timer);
+      } else {
+        setCount(Math.floor(start));
+      }
+    }, 16);
+
+    return () => clearInterval(timer);
+  }, [isVisible, end, duration]);
+
+  return <span ref={elementRef}>{count}</span>;
+};
+
 const Portfolio = () => {
   useEffect(() => {
     const observerOptions = {
@@ -815,7 +864,7 @@ const Portfolio = () => {
 
         /* Slider Section Styles */
         .slider-section {
-          padding: 60px 0;
+          padding: 20px 0 60px;
           background: #f4f7fa;
           overflow: hidden;
         }
@@ -848,10 +897,6 @@ const Portfolio = () => {
         @keyframes slide {
           0% { transform: translateX(0); }
           100% { transform: translateX(-50%); }
-        }
-
-        .slider-section:hover .slider-container {
-          animation-play-state: paused;
         }
 
         @media (max-width: 991px) {
@@ -975,6 +1020,71 @@ const Portfolio = () => {
             font-size: 1.75rem;
           }
         }
+
+        /* Stats Section Styles */
+        .stats-section {
+          padding: 100px 0 20px;
+          background: #f4f7fa;
+        }
+
+        .stat-card {
+          background: #fff;
+          padding: 25px;
+          border-radius: 4px;
+          box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+          display: flex;
+          align-items: center;
+          height: 100%;
+          transition: all 0.3s ease;
+          border: 1px solid #e2e8f0;
+        }
+
+        .stat-card:hover {
+          box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+          transform: translateY(-5px);
+        }
+
+        .stat-icon-wrapper {
+          width: 60px;
+          height: 60px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          margin-right: 25px;
+          flex-shrink: 0;
+        }
+
+        .stat-icon {
+          width: 45px;
+          height: 45px;
+          stroke-width: 1.5;
+          fill: none;
+        }
+
+        .stat-content {
+          text-align: left;
+        }
+
+        .stat-number {
+          font-size: 2.8rem;
+          font-weight: 300;
+          color: #333;
+          line-height: 1.1;
+          margin-bottom: 5px;
+        }
+
+        .stat-label {
+          font-size: 0.9rem;
+          font-weight: 600;
+          color: #8893a7;
+          text-transform: uppercase;
+          letter-spacing: 0.8px;
+        }
+
+        .icon-blue { stroke: #0088ff; }
+        .icon-teal { stroke: #00d2aa; }
+        .icon-purple { stroke: #a389d4; }
+        .icon-orange { stroke: #f4ab55; }
       `}</style>
 
       {/* Header */}
@@ -1266,6 +1376,81 @@ const Portfolio = () => {
               </div>
             ))}
           </div>
+        </Container>
+      </section>
+      {/* Stats Section */}
+      <section className="stats-section">
+        <Container>
+          <Row>
+            <Col lg={3} md={6} className="mb-4 reveal" style={{ '--delay': 1 }}>
+              <div className="stat-card">
+                <div className="stat-icon-wrapper">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" className="stat-icon icon-blue" strokeLinecap="round" strokeLinejoin="round">
+                    <polyline points="16 18 22 12 16 6"></polyline>
+                    <polyline points="8 6 2 12 8 18"></polyline>
+                  </svg>
+                </div>
+                <div className="stat-content">
+                  <div className="stat-number">
+                    <Counter end={180} />+
+                  </div>
+                  <div className="stat-label">Website Development</div>
+                </div>
+              </div>
+            </Col>
+            <Col lg={3} md={6} className="mb-4 reveal" style={{ '--delay': 2 }}>
+              <div className="stat-card">
+                <div className="stat-icon-wrapper">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" className="stat-icon icon-purple" strokeLinecap="round" strokeLinejoin="round">
+                    <circle cx="9" cy="21" r="1"></circle>
+                    <circle cx="20" cy="21" r="1"></circle>
+                    <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                  </svg>
+                </div>
+                <div className="stat-content">
+                  <div className="stat-number">
+                    <Counter end={70} />+
+                  </div>
+                  <div className="stat-label">Online Store Development</div>
+                </div>
+              </div>
+            </Col>
+            <Col lg={3} md={6} className="mb-4 reveal" style={{ '--delay': 3 }}>
+              <div className="stat-card">
+                <div className="stat-icon-wrapper">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" className="stat-icon icon-teal" strokeLinecap="round" strokeLinejoin="round">
+                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="9" cy="7" r="4"></circle>
+                    <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                    <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                  </svg>
+                </div>
+                <div className="stat-content">
+                  <div className="stat-number">
+                    <Counter end={250} />+
+                  </div>
+                  <div className="stat-label">Satisfied Customers</div>
+                </div>
+              </div>
+            </Col>
+            <Col lg={3} md={6} className="mb-4 reveal" style={{ '--delay': 4 }}>
+              <div className="stat-card">
+                <div className="stat-icon-wrapper">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" className="stat-icon icon-orange" strokeLinecap="round" strokeLinejoin="round">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <line x1="2" y1="12" x2="22" y2="12"></line>
+                    <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                  </svg>
+                </div>
+                <div className="stat-content">
+                  <div className="stat-number">
+                    <Counter end={20} />+
+                  </div>
+                  <div className="stat-label">Countries Covered</div>
+                </div>
+              </div>
+            </Col>
+          </Row>
         </Container>
       </section>
 
