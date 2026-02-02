@@ -14,6 +14,7 @@ import cocoa from 'assets/images/portfolio/cocoa.jpg';
 import onyx from 'assets/images/portfolio/onyx.png';
 import passline from 'assets/images/portfolio/passline.jpg';
 import finance from 'assets/images/portfolio/finance.jpg';
+import workBack from 'assets/images/portfolio/work_back.jpg';
 
 const Portfolio = () => {
   useEffect(() => {
@@ -471,8 +472,10 @@ const Portfolio = () => {
 
         /* Timeline Styles */
         .experience-section {
-          padding: 60px 0;
-          background: #fff;
+          padding: 80px 0 40px;
+          background: linear-gradient(rgba(255, 255, 255, 0.85), rgba(255, 255, 255, 0.85)), url(${workBack}) no-repeat center center;
+          background-size: cover;
+          background-attachment: fixed;
         }
 
         .experience-timeline {
@@ -610,7 +613,7 @@ const Portfolio = () => {
 
         /* Project Section Styles */
         .projects-section {
-          padding: 80px 0;
+          padding: 40px 0 80px;
           background: #fff;
         }
 
