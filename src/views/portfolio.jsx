@@ -8,6 +8,12 @@ import heroBg from 'assets/images/portfolio/background.jpg';
 import aboutBanner from 'assets/images/portfolio/hero-banner.JPG';
 import workHistoryBg from 'assets/images/portfolio/work_history.jpg';
 import meImage from 'assets/images/portfolio/me.png';
+import petelect from 'assets/images/portfolio/petelect.jpg';
+import cosmetic from 'assets/images/portfolio/cosmetic.jpg';
+import cocoa from 'assets/images/portfolio/cocoa.jpg';
+import onyx from 'assets/images/portfolio/onyx.png';
+import passline from 'assets/images/portfolio/passline.jpg';
+import finance from 'assets/images/portfolio/finance.jpg';
 
 const Portfolio = () => {
   useEffect(() => {
@@ -28,6 +34,51 @@ const Portfolio = () => {
 
     return () => observer.disconnect();
   }, []);
+
+  const projects = [
+    {
+      title: 'Japanese pet product sales site (Japan)',
+      image: petelect,
+      link: 'https://petelect.jp',
+      description:
+        'A specialized e-commerce platform for pet supplies in Japan, featuring a clean layout and seamless shopping experience with integrated payment solutions.'
+    },
+    {
+      title: 'Headless Sofapie, cosmetics sales mall (Japan)',
+      image: cosmetic,
+      link: 'https://h-jp.fujifilm.com',
+      description:
+        'A modern headless commerce solution for high-end cosmetics in Japan, built for performance and superior UX using cutting-edge frontend technologies.'
+    },
+    {
+      title: 'Cocoa and Chocolate Quality Contest (Colombia)',
+      image: cocoa,
+      link: 'https://cocoa-chocolate-contest-system.netlify.app',
+      description:
+        'A robust management and scoring system for international cocoa quality competitions in Colombia, facilitating fair and transparent judging processes.'
+    },
+    {
+      title: 'Electronics dropshipping site (Brazil)',
+      image: onyx,
+      link: 'https://onyxofertas.store',
+      description:
+        'A high-converting dropshipping store for electronics in Brazil, optimized for local payment methods and mobile users to maximize sales and engagement.'
+    },
+    {
+      title: 'WordPress, ticketing (Argentina)',
+      image: passline,
+      link: 'https://passline.com.ar',
+      description:
+        'A comprehensive event ticketing and management system for major events in Argentina, designed to handle high-traffic sales and real-time validation.'
+    },
+    {
+      title: 'Financial Analytics Dashboard (United States)',
+      image: finance,
+      link: 'https://smarty-chart.netlify.app',
+      description:
+        'An interactive dashboard for real-time financial tracking and data visualization for US-based markets, providing deep insights through advanced charting.'
+    }
+  ];
 
   return (
     <div className="portfolio-container">
@@ -556,6 +607,86 @@ const Portfolio = () => {
             display: none;
           }
         }
+
+        /* Project Section Styles */
+        .projects-section {
+          padding: 80px 0;
+          background: #fff;
+        }
+
+        .project-item {
+          margin-bottom: 100px;
+        }
+
+        .project-item:last-child {
+          margin-bottom: 0;
+        }
+
+        .project-image-container {
+          border-radius: 20px;
+          overflow: hidden;
+          box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+          transition: transform 0.5s ease;
+        }
+
+        .project-image-container:hover {
+          transform: translateY(-10px);
+        }
+
+        .project-image {
+          width: 100%;
+          height: auto;
+          display: block;
+        }
+
+        .project-content {
+          padding: 20px;
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+          height: 100%;
+        }
+
+        .project-title {
+          font-size: 2rem;
+          font-weight: 700;
+          color: #3f4d67;
+          margin-bottom: 20px;
+        }
+
+        .project-description {
+          font-size: 1.1rem;
+          color: #6c757d;
+          line-height: 1.8;
+          margin-bottom: 30px;
+        }
+
+        .view-details-btn {
+          width: fit-content;
+          padding: 12px 30px;
+          font-weight: 600;
+          border-radius: 50px;
+          transition: all 0.3s ease;
+        }
+
+        .view-details-btn:hover {
+          transform: scale(1.05);
+          box-shadow: 0 5px 15px rgba(29, 196, 233, 0.3);
+        }
+
+        @media (max-width: 991px) {
+          .project-item {
+            margin-bottom: 60px;
+          }
+          .project-content {
+            padding: 30px 0 0;
+            text-align: center;
+            align-items: center;
+          }
+          .project-title {
+            font-size: 1.75rem;
+          }
+        }
       `}</style>
 
       {/* Header */}
@@ -776,10 +907,10 @@ const Portfolio = () => {
                 <h2 className="section-title">Work History & Impact</h2>
                 <div className="work-history-text">
                   <p>
-                    I have successfully completed over 300 projects in Japan and the Asia-Pacific region, as well as numerous projects
-                    in Latin America and Europe. Through hands-on experience, I have developed a deep understanding of international
-                    projects, multilingual environments, and regional business requirements, including Spanish- and Portuguese-speaking
-                    markets such as Brazil, Mexico, Argentina, Chile, Uruguay, and Spain.
+                    I have successfully completed over 300 projects in Japan and the Asia-Pacific region, as well as numerous projects in
+                    Latin America and Europe. Through hands-on experience, I have developed a deep understanding of international projects,
+                    multilingual environments, and regional business requirements, including Spanish- and Portuguese-speaking markets such
+                    as Brazil, Mexico, Argentina, Chile, Uruguay, and Spain.
                   </p>
                   <div className="highlight-box">
                     <p className="mb-0">
@@ -790,8 +921,8 @@ const Portfolio = () => {
                     </p>
                   </div>
                   <p className="mt-4">
-                    These solutions reduced internal workload, decreased response times, and improved the quality of communication for
-                    both end customers and company stakeholders.
+                    These solutions reduced internal workload, decreased response times, and improved the quality of communication for both
+                    end customers and company stakeholders.
                   </p>
                 </div>
               </div>
@@ -844,6 +975,43 @@ const Portfolio = () => {
               </div>
             ))}
           </div>
+        </Container>
+      </section>
+      <section id="projects" className="projects-section">
+        <Container>
+          <div className="text-center mb-5 reveal">
+            <h2 className="section-title text-uppercase" style={{ fontSize: '3rem' }}>
+              Selected Projects
+            </h2>
+            <p className="lead text-muted mt-3">A collection of my recent work across the globe</p>
+          </div>
+
+          {projects.map((project, index) => (
+            <div key={index} className="project-item">
+              <Row className="align-items-center">
+                <Col lg={6} className={`reveal-${index % 2 === 0 ? 'left' : 'right'} order-lg-${index % 2 === 0 ? '1' : '2'}`}>
+                  <div className="project-image-container">
+                    <img src={project.image} alt={project.title} className="project-image" />
+                  </div>
+                </Col>
+                <Col lg={6} className={`reveal-${index % 2 === 0 ? 'right' : 'left'} order-lg-${index % 2 === 0 ? '2' : '1'}`}>
+                  <div className="project-content">
+                    <h3 className="project-title">{project.title}</h3>
+                    <p className="project-description">{project.description}</p>
+                    <Button
+                      variant="outline-primary"
+                      href={project.link}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="view-details-btn"
+                    >
+                      View Details
+                    </Button>
+                  </div>
+                </Col>
+              </Row>
+            </div>
+          ))}
         </Container>
       </section>
     </div>
