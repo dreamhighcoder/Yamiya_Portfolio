@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 import { Navbar, Nav, Container, Row, Col, Button, ProgressBar, Badge } from 'react-bootstrap';
 import { Link } from 'react-router-dom';
 
@@ -8,6 +8,25 @@ import heroBg from 'assets/images/portfolio/background.jpg';
 import aboutBanner from 'assets/images/portfolio/hero-banner.JPG';
 
 const Portfolio = () => {
+  useEffect(() => {
+    const observerOptions = {
+      threshold: 0.1
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('active');
+        }
+      });
+    }, observerOptions);
+
+    const revealElements = document.querySelectorAll('.reveal, .reveal-left, .reveal-right');
+    revealElements.forEach((el) => observer.observe(el));
+
+    return () => observer.disconnect();
+  }, []);
+
   return (
     <div className="portfolio-container">
       <style>{`
@@ -273,6 +292,44 @@ const Portfolio = () => {
             margin-top: 50px;
           }
         }
+
+        /* Reveal Animation */
+        .reveal {
+          opacity: 0;
+          transform: translateY(30px);
+          transition: all 0.8s ease-out;
+        }
+
+        .reveal.active {
+          opacity: 1;
+          transform: translateY(0);
+        }
+
+        .reveal-left {
+          opacity: 0;
+          transform: translateX(-50px);
+          transition: all 0.8s ease-out;
+        }
+
+        .reveal-left.active {
+          opacity: 1;
+          transform: translateX(0);
+        }
+
+        .reveal-right {
+          opacity: 0;
+          transform: translateX(50px);
+          transition: all 0.8s ease-out;
+        }
+
+        .reveal-right.active {
+          opacity: 1;
+          transform: translateX(0);
+        }
+
+        .skill-item {
+          transition-delay: calc(var(--delay) * 100ms);
+        }
       `}</style>
 
       {/* Header */}
@@ -367,12 +424,12 @@ const Portfolio = () => {
       <section id="about" className="about-section">
         <Container>
           <Row>
-            <Col lg={7}>
+            <Col lg={7} className="reveal-left">
               <div className="about-content">
-                <img src={aboutBanner} alt="Who am I?" className="about-banner-img" />
-                <h2 className="section-title">Who am I?</h2>
-                <h3 className="sub-heading">I&apos;m Danylo, a Full Stack Engineer & Team Leader</h3>
-                <div className="description-text">
+                <img src={aboutBanner} alt="Who am I?" className="about-banner-img reveal" />
+                <h2 className="section-title reveal">Who am I?</h2>
+                <h3 className="sub-heading reveal">I&apos;m Danylo, a Full Stack Engineer & Team Leader</h3>
+                <div className="description-text reveal">
                   <p>
                     I am Danylo, a Senior Full Stack Developer and Technical Lead based in Japan with over 7 years of professional
                     experience delivering scalable, production-grade digital solutions for global clients.
@@ -410,7 +467,7 @@ const Portfolio = () => {
                 </div>
               </div>
             </Col>
-            <Col lg={5}>
+            <Col lg={5} className="reveal-right">
               <div className="tech-stack-container">
                 {[
                   {
@@ -459,7 +516,7 @@ const Portfolio = () => {
                     subs: 'Python-based scraping, Playwright, Selenium, BeautifulSoup, Data Pipelines, ML workflows'
                   }
                 ].map((skill, index) => (
-                  <div key={index} className="skill-item">
+                  <div key={index} className="skill-item reveal" style={{ '--delay': index }}>
                     <div className="skill-info">
                       <span>{skill.name}</span>
                       <span>{skill.value}%</span>
