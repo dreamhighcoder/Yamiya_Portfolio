@@ -353,17 +353,34 @@ const Portfolio = () => {
         .work-history-me {
           position: absolute;
           bottom: 0;
-          right: -20px;
+          left: 70%;
           height: 90%;
           z-index: 2;
-          transition: all 1s cubic-bezier(0.17, 0.67, 0.83, 0.67);
           opacity: 0;
-          transform: translateY(50px) scale(0.9);
+          transform: translateY(100px);
         }
 
         .work-history-left.active .work-history-me {
-          opacity: 1;
-          transform: translateY(0) scale(1);
+          animation: riseAndCenter 3s cubic-bezier(0.17, 0.67, 0.83, 0.67) forwards;
+          animation-delay: 0.2s;
+        }
+
+        @keyframes riseAndCenter {
+          0% {
+            opacity: 0;
+            transform: translateY(100px);
+            left: 70%;
+          }
+          45% {
+            opacity: 1;
+            transform: translateY(0);
+            left: 70%;
+          }
+          100% {
+            opacity: 1;
+            transform: translate(-50%, 0);
+            left: 50%;
+          }
         }
 
         .work-history-right {
