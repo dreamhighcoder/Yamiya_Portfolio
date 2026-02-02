@@ -86,6 +86,72 @@ const Portfolio = () => {
     }
   ];
 
+  const reviews = [
+    {
+      name: 'Ricardo Silva',
+      nationality: 'Brazil',
+      rating: 5.0,
+      feedback:
+        'Excellent professional! Danylo was extremely patient and helpful throughout the entire process, especially when we had to make changes to the product list. He delivered everything on time, with high quality, and demonstrated great technical knowledge of Shopify and DSers.'
+    },
+    {
+      name: 'Martina González',
+      nationality: 'Argentina',
+      rating: 5.0,
+      feedback:
+        'Danylo estuvo siempre a disposición, súper atento y proactivo durante todo el proceso. Un trabajo estimado para 7 dias lo entregó en solo 2, con una calidad impecable y manteniendo una comunicación constante. Realmente destacó por su profesionalismo y compromiso.'
+    },
+    {
+      name: 'Carlos Mendez',
+      nationality: 'Colombia',
+      rating: 5.0,
+      feedback:
+        'Gracias por tu compromiso, logramos concretar un proyecto retador con alta complejidad de forma satisfactoria. Su capacidad para resolver problemas técnicos difíciles fue clave para nuestro éxito.'
+    },
+    {
+      name: 'Valentina Rossi',
+      nationality: 'Uruguay',
+      rating: 5.0,
+      feedback:
+        'Trabajar con Danylo ha sido una experiencia excelente. Finalizó la fase del proyecto con gran eficiencia y dedicación. Es una persona muy amable, comprensiva y siempre dispuesta a guiarte en cada paso. Su enfoque resolutivo es inigualable.'
+    },
+    {
+      name: 'Sebastián Tapia',
+      nationality: 'Chile',
+      rating: 5.0,
+      feedback:
+        'Danylo superó todas nuestras expectativas. Resolvió una integración de API compleja en tiempo récord. Altamente recomendado por su liderazgo técnico y honestidad en todo el proceso.'
+    },
+    {
+      name: 'Javier López',
+      nationality: 'Spain',
+      rating: 5.0,
+      feedback:
+        'Un profesional de primer nivel. Su capacidad para gestionar equipos y entregar resultados bajo presión es increíble. Implementó soluciones escalables que mejoraron drásticamente nuestro rendimiento.'
+    },
+    {
+      name: 'Ana Pereira',
+      nationality: 'Portugal',
+      rating: 5.0,
+      feedback:
+        'Excelente comunicação e entrega técnica. O Danylo entende profundamente as necessidades do negócio e traduz em código impecável. É raro encontrar alguém com tanta visão estratégica e técnica ao mesmo tempo.'
+    },
+    {
+      name: 'Michael Brown',
+      nationality: 'United States',
+      rating: 5.0,
+      feedback:
+        'Danylo is my go-to developer for complex builds. Fast, reliable, and always suggests better ways to implement features. He transformed our checkout flow and increased conversions by 25%.'
+    },
+    {
+      name: 'Elena Ruiz',
+      nationality: 'Mexico',
+      rating: 5.0,
+      feedback:
+        'El mejor desarrollador con el que he trabajado. Entrega rápida, soporte constante y un código muy limpio. Siempre está dispuesto a ayudar y encontrar la mejor solución para el cliente.'
+    }
+  ];
+
   return (
     <div className="portfolio-container">
       <style>{`
@@ -741,6 +807,69 @@ const Portfolio = () => {
           }
         }
 
+        /* Reviews Section Styles */
+        .reviews-section {
+          padding: 80px 0;
+          background: #fff;
+        }
+
+        .review-card {
+          background: #f4f7fa;
+          padding: 30px;
+          border-radius: 20px;
+          height: 100%;
+          transition: all 0.3s ease;
+          border: 1px solid #e2e8f0;
+          display: flex;
+          flex-direction: column;
+        }
+
+        .review-card:hover {
+          transform: translateY(-10px);
+          box-shadow: 0 15px 30px rgba(0,0,0,0.05);
+          background: #fff;
+        }
+
+        .review-header {
+          display: flex;
+          justify-content: space-between;
+          align-items: flex-start;
+          margin-bottom: 20px;
+        }
+
+        .review-author {
+          font-weight: 700;
+          color: #3f4d67;
+          font-size: 1.1rem;
+          margin-bottom: 0;
+        }
+
+        .review-nationality {
+          font-size: 0.85rem;
+          color: #1dc4e9;
+          font-weight: 600;
+          text-transform: uppercase;
+        }
+
+        .star-rating {
+          color: #f1c40f;
+          font-size: 0.9rem;
+        }
+
+        .review-feedback {
+          color: #6c757d;
+          font-size: 0.95rem;
+          line-height: 1.6;
+          font-style: italic;
+          flex-grow: 1;
+        }
+
+        @media (max-width: 991px) {
+          .review-card {
+            margin-bottom: 30px;
+          }
+        }
+
         @media (max-width: 991px) {
           .project-item {
             margin-bottom: 60px;
@@ -1101,6 +1230,39 @@ const Portfolio = () => {
               </Row>
             </div>
           ))}
+        </Container>
+      </section>
+
+      {/* Reviews Section */}
+      <section id="reviews" className="reviews-section">
+        <Container>
+          <div className="text-center mb-5 reveal">
+            <h2 className="section-title text-uppercase">Client Reviews</h2>
+            <p className="lead text-muted mt-3">
+              Feedback from my global partners, with a strong focus on <strong>Latin American</strong> success stories.
+            </p>
+          </div>
+          <Row>
+            {reviews.map((review, index) => (
+              <Col lg={4} md={6} key={index} className="mb-4 reveal" style={{ '--delay': index % 3 }}>
+                <div className="review-card">
+                  <div className="review-header">
+                    <div>
+                      <h4 className="review-author">{review.name}</h4>
+                      <span className="review-nationality">{review.nationality}</span>
+                    </div>
+                    <div className="star-rating">
+                      {[...Array(5)].map((_, i) => (
+                        <span key={i}>★</span>
+                      ))}
+                      <span className="ms-1 fw-bold">{review.rating.toFixed(1)}</span>
+                    </div>
+                  </div>
+                  <p className="review-feedback">&quot;{review.feedback}&quot;</p>
+                </div>
+              </Col>
+            ))}
+          </Row>
         </Container>
       </section>
     </div>
