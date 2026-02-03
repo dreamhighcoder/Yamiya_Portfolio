@@ -22,6 +22,8 @@ import payment from 'assets/images/portfolio/payment.jpg';
 import realEstate from 'assets/images/portfolio/real-estate.gif';
 import xyser from 'assets/images/portfolio/xyser.jpg';
 import workGif from 'assets/images/portfolio/work.gif';
+import mexicowBrand from 'assets/images/portfolio/mexicow_brand.jpg';
+import hkCompany from 'assets/images/portfolio/hk_company.jpg';
 
 const Counter = ({ end, duration = 2000 }) => {
   const [count, setCount] = useState(0);
@@ -140,6 +142,22 @@ const Portfolio = () => {
       countryCode: 'us',
       description:
         'An interactive dashboard for real-time financial tracking and data visualization for US-based markets, providing deep insights through advanced charting.'
+    },
+    {
+      title: 'Women Clothes Store (Mexico)',
+      image: mexicowBrand,
+      link: 'https://www.bellabarnett.com',
+      countryCode: 'mx',
+      description:
+        'A high-fashion e-commerce destination for women’s apparel in Mexico, featuring a sophisticated shopping interface and optimized conversion funnel.'
+    },
+    {
+      title: 'Solistra - Stronger Together (Hong Kong)',
+      image: hkCompany,
+      link: 'https://www.solistra.tech',
+      countryCode: 'hk',
+      description:
+        'Building lasting partnerships for international development success. A professional corporate platform designed to showcase strategic global collaborations.'
     }
   ];
 
