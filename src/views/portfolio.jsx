@@ -76,7 +76,50 @@ const Counter = ({ end, duration = 2000 }) => {
 };
 
 const Portfolio = () => {
+  const [mousePos, setMousePos] = useState({ x: 0, y: 0 });
+  const [ripples, setRipples] = useState([]);
+  const [smoke, setSmoke] = useState([]);
+
   useEffect(() => {
+    let smokeCounter = 0;
+    const handleMouseMove = (e) => {
+      setMousePos({ x: e.clientX, y: e.clientY });
+
+      // Spawn smoke every few pixels
+      smokeCounter++;
+      if (smokeCounter % 5 === 0) {
+        const newSmoke = {
+          id: Date.now() + Math.random(),
+          x: e.clientX,
+          y: e.clientY,
+          driftX: (Math.random() - 0.5) * 100 + 'px',
+          driftY: (Math.random() - 1) * 100 + 'px'
+        };
+        setSmoke((prev) => [...prev.slice(-20), newSmoke]); // Keep last 20 particles
+        setTimeout(() => {
+          setSmoke((prev) => prev.filter((s) => s.id !== newSmoke.id));
+        }, 2000);
+      }
+    };
+
+    const handleClick = (e) => {
+      const clickId = Date.now();
+      const newRipples = [1, 2, 3].map((ring) => ({
+        id: `${clickId}-${ring}`,
+        x: e.clientX,
+        y: e.clientY,
+        ring
+      }));
+
+      setRipples((prev) => [...prev, ...newRipples]);
+      setTimeout(() => {
+        setRipples((prev) => prev.filter((r) => !r.id.toString().startsWith(clickId)));
+      }, 1600);
+    };
+
+    window.addEventListener('mousemove', handleMouseMove);
+    window.addEventListener('click', handleClick);
+
     const observerOptions = {
       threshold: 0.1
     };
@@ -92,7 +135,11 @@ const Portfolio = () => {
     const revealElements = document.querySelectorAll('.reveal, .reveal-left, .reveal-right');
     revealElements.forEach((el) => observer.observe(el));
 
-    return () => observer.disconnect();
+    return () => {
+      observer.disconnect();
+      window.removeEventListener('mousemove', handleMouseMove);
+      window.removeEventListener('click', handleClick);
+    };
   }, []);
 
   const projects = [
@@ -287,6 +334,46 @@ const Portfolio = () => {
 
   return (
     <div className="portfolio-container">
+      {/* Cursor Follower */}
+      <div className="cursor-follower">
+        {smoke.map((s) => (
+          <div
+            key={s.id}
+            className="smoke-particle"
+            style={{
+              left: s.x - 20,
+              top: s.y - 20,
+              '--drift-x': s.driftX,
+              '--drift-y': s.driftY
+            }}
+          />
+        ))}
+        {[...Array(6)].map((_, i) => (
+          <div
+            key={i}
+            className="swirl-petal"
+            style={{
+              left: mousePos.x,
+              top: mousePos.y,
+              backgroundColor: ['#1dc4e9', '#a389d4', '#f4ab55', '#00d2aa', '#0088ff', '#ff5252'][i],
+              '--rotation': `${i * 60}deg`
+            }}
+          />
+        ))}
+      </div>
+
+      {/* Click Ripples */}
+      {ripples.map((ripple) => (
+        <div
+          key={ripple.id}
+          className={`ripple ripple-ring-${ripple.ring}`}
+          style={{
+            left: ripple.x,
+            top: ripple.y
+          }}
+        />
+      ))}
+
       <style>{`
         .portfolio-container {
           background: #fff;
@@ -1267,6 +1354,77 @@ const Portfolio = () => {
           font-size: 0.95rem;
           margin-bottom: 0;
           font-weight: 500;
+        }
+
+        /* Cursor Swirl Effect */
+        .cursor-follower {
+          position: fixed;
+          top: 0;
+          left: 0;
+          width: 100%;
+          height: 100%;
+          pointer-events: none;
+          z-index: 10000;
+        }
+
+        .swirl-petal {
+          position: absolute;
+          width: 12px;
+          height: 12px;
+          border-radius: 50% 0 50% 50%;
+          opacity: 0.7;
+          transition: all 0.1s ease-out;
+          animation: rotatePetal 4s infinite linear;
+        }
+
+        .smoke-particle {
+          position: absolute;
+          width: 40px;
+          height: 40px;
+          background: radial-gradient(circle, rgba(255, 0, 0, 0.4) 0%, rgba(255, 0, 0, 0) 70%);
+          border-radius: 50%;
+          filter: blur(8px);
+          pointer-events: none;
+          animation: smokeFade 2s ease-out forwards;
+        }
+
+        @keyframes smokeFade {
+          0% { transform: scale(0.5) translate(0, 0); opacity: 0.6; }
+          100% { transform: scale(2) translate(var(--drift-x), var(--drift-y)); opacity: 0; }
+        }
+
+        @keyframes rotatePetal {
+          from { transform: rotate(var(--rotation)) translateY(20px) rotate(0deg); }
+          to { transform: rotate(calc(var(--rotation) + 360deg)) translateY(20px) rotate(-360deg); }
+        }
+
+        /* Click Wave Effect */
+        .ripple {
+          position: fixed;
+          border: 2px solid #1dc4e9;
+          border-radius: 50%;
+          transform: translate(-50%, -50%) scale(0);
+          animation: rippleEffect 1.2s cubic-bezier(0, 0.5, 0.5, 1) forwards;
+          pointer-events: none;
+          z-index: 9999;
+        }
+
+        .ripple-ring-1 { border-color: #1dc4e9; animation-delay: 0s; }
+        .ripple-ring-2 { border-color: #a389d4; animation-delay: 0.2s; border-width: 1px; }
+        .ripple-ring-3 { border-color: #f4ab55; animation-delay: 0.4s; border-width: 0.5px; }
+
+        @keyframes rippleEffect {
+          0% {
+            width: 0;
+            height: 0;
+            opacity: 0.8;
+          }
+          100% {
+            width: 300px;
+            height: 300px;
+            transform: translate(-50%, -50%) scale(2.5);
+            opacity: 0;
+          }
         }
       `}</style>
 
