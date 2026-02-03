@@ -1,0 +1,169 @@
+{
+  "nav": {
+    "about": "Über mich",
+    "workHistory": "Werdegang",
+    "experience": "Erfahrung",
+    "projects": "Projekte",
+    "reviews": "Bewertungen"
+  },
+  "hero": {
+    "hello": "Hallo, ich bin Danylo Khrystych",
+    "role": "Full Stack Engineer",
+    "aboutMe": "Über mich"
+  },
+  "about": {
+    "title": "Wer bin ich?",
+    "subHeading": "Ich bin Danylo, Full Stack Engineer & Teamleiter",
+    "p1": "Ich bin Danylo, ein Senior Full Stack Entwickler und technischer Leiter mit Sitz in Japan, mit über 7 Jahren Berufserfahrung in der Bereitstellung skalierbarer, produktionsreifer digitaler Lösungen für globale Kunden.",
+    "p2": "Ich arbeite nicht nur als einzelner Ingenieur, sondern als Leiter eines kleinen, hochspezialisierten Entwicklungsteams, bestehend aus Projektmanagern, Designern, KI-Spezialisten, Front-End- und Back-End-Entwicklern, Mobile-Ingenieuren und E-Commerce-Experten. Diese Struktur ermöglicht es mir, End-to-End-Lösungen in Unternehmensqualität, mit klarer Kommunikation und berechenbarer Ausführung zu liefern.",
+    "p3": "Mein Fokus liegt auf langfristigen Partnerschaften statt auf kurzfristigen, einmaligen Aufgaben. Ich arbeite eng mit Kunden als Technologiepartner zusammen und richte technische Entscheidungen an den Geschäftszielen aus, um Systeme zu bauen, die zuverlässig, wartbar und skalierbar sind.",
+    "p4": "Ich habe erfolgreich über 300 Projekte in Japan und im asiatisch-pazifischen Raum sowie zahlreiche Projekte in ganz Lateinamerika und Europa abgeschlossen. Durch praktische Erfahrung habe ich eine tiefe Vertrautheit mit grenzüberschreitenden Projekten, mehrsprachigen Umgebungen und regionalen Geschäftsanforderungen entwickelt, einschließlich spanisch- und portugiesischsprachiger Märkte wie Brasilien, Mexiko, Argentinien, Chile, Uruguay und Spanien.",
+    "p5": "Um die Validierung zu beschleunigen und das Projektrisiko zu verringern, kann ich innerhalb von 48 Stunden einen funktionierenden Prototyp oder MVP liefern, sodass Kunden Annahmen testen, Feedback einholen und frühzeitig im Entwicklungszyklus fundierte Entscheidungen treffen können.",
+    "p6": "Nach dem Start biete ich fortlaufenden technischen Support, Überwachung und Optimierung an, um langfristige Stabilität, kontinuierliche Verbesserung und eine reibungslose Systementwicklung bei wachsenden Geschäftsanforderungen zu gewährleisten.",
+    "p7": "Wenn Sie nach einem Senior-Entwickler und technischen Partner suchen, der ein fähiges Team leitet, schnelle Prototypen liefert, Zuverlässigkeit auf Produktionsniveau garantiert und fortlaufenden Support über den Start hinaus bietet, würde ich mich freuen zu besprechen, wie wir zusammenarbeiten können."
+  },
+  "skills": {
+    "title": "Technische Expertise",
+    "languages": "Sprachen",
+    "languagesDesc": "Meine bevorzugten Sprachen für Systemprogrammierung, Software-Engineering und Datenanalyse.",
+    "frontEnd": "Front-End",
+    "frontEndDesc": "Meine bevorzugten Technologien für Front-End-Webentwicklung und Komponentendesign.",
+    "backEnd": "Back-End",
+    "backEndDesc": "Meine bevorzugten Technologien für Back-End-Webprogrammierung und Datenbankarchitektur.",
+    "tools": "Werkzeuge",
+    "toolsDesc": "Meine bevorzugten Werkzeuge für Versionskontrolle, Codebearbeitung und Container-Orchestrierung.",
+    "techStack": {
+      "fullStack": {
+        "name": "Full Stack & Web-Architektur",
+        "subs": "Node.js, React, Next.js, Laravel, Inertia.js, REST und GraphQL APIs, Skalierbares Systemdesign"
+      },
+      "ai": {
+        "name": "KI, LLMs & Automatisierung",
+        "subs": "OpenAI GPT, Hugging Face, LangChain, Rasa, KI-Chatbots, Workflow-Automatisierung"
+      },
+      "ecommerce": {
+        "name": "E-Commerce & Shopify",
+        "subs": "Shopify Plus, Liquid Architektur, Eigene Themes, App-Integrationen, Zahlungsoptimierung"
+      },
+      "crm": {
+        "name": "CRM & ERP Systeme",
+        "subs": "Odoo (Eigene Module), SuiteCRM, Zoho CRM, Geschäftsprozessautomatisierung"
+      },
+      "mvp": {
+        "name": "Schnelle MVP & Entwicklung",
+        "subs": "Lovable, Cursor, Claude, GitHub Copilot, Schnelles Prototyping & MVP Lieferung"
+      },
+      "backend": {
+        "name": "Backend & Daten",
+        "subs": "Python, FastAPI, Flask, PostgreSQL, MongoDB, MySQL, Redis, Firebase"
+      },
+      "cloud": {
+        "name": "Cloud & Infrastruktur",
+        "subs": "AWS, GCP, Docker, Kubernetes, CI/CD Pipelines, Produktions-Deployment"
+      },
+      "automation": {
+        "name": "Automatisierung & Integrationen",
+        "subs": "n8n, Zapier, Make, Voiceflow, API-Integrationen, Systemorchestrierung"
+      },
+      "scraping": {
+        "name": "Daten & Scraping",
+        "subs": "Python-basiertes Scraping, Playwright, Selenium, BeautifulSoup, Daten-Pipelines, ML-Workflows"
+      }
+    }
+  },
+  "workHistory": {
+    "title": "Werdegang & Wirkung",
+    "text": "Ich habe erfolgreich über 300 Projekte in Japan und im asiatisch-pazifischen Raum sowie zahlreiche Projekte in Lateinamerika und Europa abgeschlossen. Durch praktische Erfahrung habe ich ein tiefes Verständnis für internationale Projekte, mehrsprachige Umgebungen und regionale Geschäftsanforderungen entwickelt, einschließlich spanisch- und portugiesischsprachiger Märkte wie Brasilien, Mexiko, Argentinien, Chile, Uruguay und Spanien.",
+    "highlight": "In jüngsten Projekten habe ich Verkaufsabläufe und E-Commerce-Automatisierungssysteme neu gestaltet, die nun monatliche Einnahmen von über <1> 35.000 $</1> generieren, die Checkout-Logik und Performance optimiert, um die Konversionsraten ohne zusätzliche Werbeausgaben deutlich zu erhöhen, und KI-basierte Kundensupport- und Automatisierungssysteme implementiert, die die betriebliche Effizienz um über <3>120 %</3> verbesserten.",
+    "footer": "Diese Lösungen reduzierten die interne Arbeitsbelastung, verkürzten die Reaktionszeiten und verbesserten die Qualität der Kommunikation sowohl für Endkunden als auch für Stakeholder des Unternehmens.",
+    "webDev": "Webseitenentwicklung",
+    "storeDev": "Online-Shop-Entwicklung",
+    "customers": "Zufriedene Kunden",
+    "countries": "Abgedeckte Länder"
+  },
+  "experience": {
+    "title": "Meine Arbeitserfahrung",
+    "subtitle": "Was ich vor meiner Zeit als Freelancer gemacht habe",
+    "item1": {
+      "company": "Japan (CrowdWorks)",
+      "date": "Apr 2015 – Mär 2018",
+      "role": "Frontend-Entwickler",
+      "desc": "Bereitstellung von responsiven, produktionsreifen Web-Frontends für japanische Kunden, mit Fokus auf sauberer UI-Implementierung, Benutzerfreundlichkeit und wartbarem, komponentenbasiertem Code."
+    },
+    "item2": {
+      "company": "Südostasien",
+      "date": "Mär 2018 – Sep 2019",
+      "role": "Full Stack Entwickler",
+      "desc": "Aufbau und Auslieferung von End-to-End-Webanwendungen über Front-End-, Back-End- und Datenbankschichten hinweg, Unterstützung mehrsprachiger Stakeholder und regionsspezifischer Anforderungen."
+    },
+    "item3": {
+      "company": "Global (Upwork, Workana)",
+      "date": "Okt 2019 – Heute",
+      "role": "Senior Full Stack Entwickler · Technischer Leiter",
+      "desc": "Leitung internationaler Auslieferungen für Kunden in APAC, Lateinamerika und Europa, Verantwortung für die Architektur bis hin zum Produktionsbetrieb; Fokus auf skalierbare Systeme, Automatisierung, Performance und Hochverfügbarkeit."
+    }
+  },
+  "showcase": {
+    "title": "Projekt-Showcase",
+    "subtitle": "Visuelle Highlights meiner Entwicklungsreise"
+  },
+  "projects": {
+    "title": "Ausgewählte Projekte",
+    "subtitle": "Eine Sammlung meiner jüngsten Arbeiten weltweit",
+    "viewDetails": "Details anzeigen",
+    "project1": {
+      "title": "Japanische Verkaufsseite für Haustierprodukte (Japan)",
+      "description": "Eine spezialisierte E-Commerce-Plattform für Haustierbedarf in Japan, mit klarem Layout und nahtlosem Einkaufserlebnis mit integrierten Zahlungslösungen."
+    },
+    "project2": {
+      "title": "Headless Sofapie, Kosmetik-Verkaufszentrum (Japan)",
+      "description": "Eine moderne Headless-Commerce-Lösung für High-End-Kosmetik in Japan, gebaut für Performance und überlegene UX unter Verwendung modernster Frontend-Technologien."
+    },
+    "project3": {
+      "title": "Qualitätswettbewerb für Kakao und Schokolade (Kolumbien)",
+      "description": "Ein robustes Management- und Bewertungssystem für internationale Kakao-Qualitätswettbewerbe in Kolumbien, das faire und transparente Bewertungsprozesse ermöglicht."
+    },
+    "project4": {
+      "title": "Elektronik-Dropshipping-Seite (Brasilien)",
+      "description": "Ein hochkonvertierender Dropshipping-Shop für Elektronik in Brasilien, optimiert für lokale Zahlungsmethoden und mobile Nutzer, um Umsatz und Engagement zu maximieren."
+    },
+    "project5": {
+      "title": "WordPress, Ticketing (Argentinien)",
+      "description": "Ein umfassendes Event-Ticketing- und Managementsystem für Großveranstaltungen in Argentinien, entwickelt für hohes Verkehrsaufkommen und Echtzeit-Validierung."
+    },
+    "project6": {
+      "title": "Financial Analytics Dashboard (USA)",
+      "description": "Ein interaktives Dashboard für Echtzeit-Finanztracking und Datenvisualisierung für US-Märkte, das tiefe Einblicke durch fortschrittliche Diagramme bietet."
+    },
+    "project7": {
+      "title": "Geschäft für Damenbekleidung (Mexiko)",
+      "description": "Ein High-Fashion-E-Commerce-Ziel für Damenbekleidung in Mexiko, mit einer anspruchsvollen Einkaufsschnittstelle und optimiertem Konversionstrichter."
+    },
+    "project8": {
+      "title": "Solistra - Stronger Together (Hongkong)",
+      "description": "Aufbau dauerhafter Partnerschaften für den internationalen Entwicklungserfolg. Eine professionelle Unternehmensplattform zur Präsentation strategischer globaler Kooperationen."
+    }
+  },
+  "reviews": {
+    "title": "Kundenbewertungen auf",
+    "subtitle": "Feedback meiner globalen Partner, mit einem starken Fokus auf Erfolgsgeschichten in <1>Lateinamerika</1>.",
+    "nationalities": {
+      "Brazil": "Brasilien",
+      "Argentina": "Argentinien",
+      "Mexico": "Mexiko",
+      "Colombia": "Kolumbien",
+      "Uruguay": "Uruguay",
+      "Chile": "Chile",
+      "Spain": "Spanien",
+      "Portugal": "Portugal",
+      "United States": "USA"
+    }
+  },
+  "thankYou": {
+    "title": "Vielen Dank!",
+    "message": "Vielen Dank für den Besuch meines Portfolios. Ich schätze Ihre Zeit und Ihr Interesse an meiner Arbeit sehr. Ob Sie nach einem technischen Partner suchen oder nur auf Entdeckungstour sind, ich hoffe, Sie haben hier Inspiration gefunden. Ich freue mich auf die Möglichkeit einer Zusammenarbeit!"
+  },
+  "footer": {
+    "copyright": "© 2023 Alle Rechte vorbehalten. Gebaut mit Präzision und Leidenschaft."
+  }
+}

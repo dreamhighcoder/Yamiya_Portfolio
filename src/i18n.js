@@ -6,6 +6,7 @@ import en from './locales/en.json';
 import ptBR from './locales/pt-BR.json';
 import es from './locales/es.json';
 import ja from './locales/ja.json';
+import de from './locales/de.json';
 
 i18n
   .use(LanguageDetector)
@@ -15,7 +16,8 @@ i18n
       en: { translation: en },
       'pt-BR': { translation: ptBR },
       es: { translation: es },
-      ja: { translation: ja }
+      ja: { translation: ja },
+      de: { translation: de }
     },
     fallbackLng: 'en',
     interpolation: {
