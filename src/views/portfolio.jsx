@@ -5,6 +5,7 @@ import { Link } from 'react-router-dom';
 // project-imports
 import avatar from 'assets/images/portfolio/avatar.jpg';
 import heroBg from 'assets/images/portfolio/background.jpg';
+import introVideo from 'assets/video/intro.mp4';
 import aboutBanner from 'assets/images/portfolio/hero-banner.JPG';
 import workHistoryBg from 'assets/images/portfolio/work_history.jpg';
 import meImage from 'assets/images/portfolio/me.png';
@@ -442,8 +443,17 @@ const Portfolio = () => {
           overflow: hidden;
           display: flex;
           align-items: center;
-          background: url(${heroBg}) no-repeat center center;
-          background-size: cover;
+          background: #000; /* Fallback to black for better contrast with video */
+        }
+
+        .hero-video {
+          position: absolute;
+          top: 0;
+          left: 0;
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+          z-index: 1;
         }
 
         .hero-section::before {
@@ -453,8 +463,8 @@ const Portfolio = () => {
           left: 0;
           width: 100%;
           height: 100%;
-          background: rgba(255, 255, 255, 0.05);
-          z-index: 0;
+          background: rgba(0, 0, 0, 0.3); /* Darker overlay to make white text readable */
+          z-index: 2;
         }
 
         .hero-split {
@@ -463,9 +473,9 @@ const Portfolio = () => {
           right: 0;
           width: 50%;
           height: 100%;
-          background: #f4f7fa;
+          background: rgba(244, 247, 250, 0.9); /* Semi-transparent to show video underneath */
           clip-path: polygon(20% 0, 100% 0, 100% 100%, 0% 100%);
-          z-index: 1;
+          z-index: 3;
           overflow: hidden;
         }
 
@@ -492,14 +502,14 @@ const Portfolio = () => {
 
         .hero-content {
           position: relative;
-          z-index: 2;
+          z-index: 10;
           padding-left: 50px;
           animation: fadeInUp 1s ease-out;
         }
 
         .hero-image-container {
           position: relative;
-          z-index: 2;
+          z-index: 10;
           display: flex;
           justify-content: center;
           align-items: center;
@@ -1499,6 +1509,9 @@ const Portfolio = () => {
 
       {/* Hero Section */}
       <section className="hero-section">
+        <video autoPlay muted loop playsInline preload="auto" className="hero-video">
+          <source src={introVideo} type="video/mp4" />
+        </video>
         <div className="hero-split">
           <div className="bg-animation">
             <div
