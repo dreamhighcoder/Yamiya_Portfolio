@@ -43,7 +43,8 @@ node_modules/
 jspm_packages/
 # package-lock.json
 
-# yarn.lock
+# yarn.lock (uncomment if using Yarn v1)
+# For Yarn 4, yarn.lock should be committed
 
 # Snowpack dependency directory (https://snowpack.dev/)
 web_modules/
