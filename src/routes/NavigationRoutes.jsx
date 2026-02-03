@@ -13,11 +13,11 @@ const NavigationRoutes = {
   path: '/',
   children: [
     {
-      path: '/',
+      path: 'dashboard',
       element: <DashboardLayout />,
       children: [
         {
-          path: '/',
+          path: 'default',
           element: <DefaultPages />
         }
       ]

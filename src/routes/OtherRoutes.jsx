@@ -6,17 +6,12 @@ import DashboardLayout from 'layout/Dashboard';
 
 // render - other pages
 const OtherSamplePage = Loadable(lazy(() => import('views/SamplePage')));
-const PortfolioPage = Loadable(lazy(() => import('views/portfolio')));
 
 // ==============================|| OTHER ROUTING ||============================== //
 
 const OtherRoutes = {
   path: '/',
   children: [
-    {
-      path: 'portfolio',
-      element: <PortfolioPage />
-    },
     {
       path: '/',
       element: <DashboardLayout />,
