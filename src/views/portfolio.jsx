@@ -497,12 +497,12 @@ const Portfolio = () => {
                       <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
                     </svg>
                     <img
-                      src={`https://flagcdn.com/w20/${i18n.language === 'pt-BR' ? 'br' : i18n.language === 'es' ? 'es' : 'us'}.png`}
+                      src={`https://flagcdn.com/w20/${i18n.language === 'pt-BR' ? 'br' : i18n.language === 'es' ? 'es' : i18n.language === 'ja' ? 'jp' : 'us'}.png`}
                       alt={i18n.language}
                       className="me-2"
                       style={{ width: '20px', height: 'auto', borderRadius: '2px' }}
                     />
-                    {i18n.language === 'pt-BR' ? 'Português' : i18n.language === 'es' ? 'Español' : 'English'}
+                    {i18n.language === 'pt-BR' ? 'Português' : i18n.language === 'es' ? 'Español' : i18n.language === 'ja' ? '日本語' : 'English'}
                   </span>
                 }
                 id="language-nav-dropdown"
@@ -533,6 +533,15 @@ const Portfolio = () => {
                     style={{ width: '20px', borderRadius: '2px' }}
                   />
                   Español
+                </NavDropdown.Item>
+                <NavDropdown.Item onClick={() => changeLanguage('ja')} className="d-flex align-items-center">
+                  <img
+                    src="https://flagcdn.com/w20/jp.png"
+                    alt="日本語"
+                    className="me-2"
+                    style={{ width: '20px', borderRadius: '2px' }}
+                  />
+                  日本語
                 </NavDropdown.Item>
               </NavDropdown>
             </Nav>
