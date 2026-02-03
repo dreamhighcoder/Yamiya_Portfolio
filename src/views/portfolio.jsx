@@ -297,24 +297,20 @@ const Portfolio = () => {
         /* Header Styles */
         .portfolio-header {
           padding: 15px 0;
-          background: rgba(255, 255, 255, 0.95);
-          backdrop-filter: blur(15px);
-          border-bottom: 2px solid transparent;
-          border-image: linear-gradient(to right, #1dc4e9, #a389d4);
-          border-image-slice: 1;
-          box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+          background: #53409a !important;
+          backdrop-filter: blur(20px);
+          border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+          box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
         }
 
         .navbar-brand {
-          background: linear-gradient(to right, #1dc4e9, #a389d4);
-          -webkit-background-clip: text;
-          -webkit-text-fill-color: transparent;
+          color: #fff !important;
           font-weight: 800 !important;
           letter-spacing: 1px;
         }
 
         .nav-link {
-          color: #3f4d67 !important;
+          color: rgba(255, 255, 255, 0.85) !important;
           font-weight: 600;
           margin: 0 12px;
           position: relative;
@@ -328,13 +324,13 @@ const Portfolio = () => {
           left: 50%;
           width: 0;
           height: 2px;
-          background: linear-gradient(to right, #1dc4e9, #a389d4);
+          background: #fff;
           transition: all 0.3s ease;
           transform: translateX(-50%);
         }
 
         .nav-link:hover {
-          color: #1dc4e9 !important;
+          color: #fff !important;
         }
 
         .nav-link:hover::after {
@@ -646,7 +642,6 @@ const Portfolio = () => {
 
         .work-history-left.active .work-history-me {
           animation: riseAndCenter 3s cubic-bezier(0.17, 0.67, 0.83, 0.67) forwards;
-          animation-delay: 0.2s;
         }
 
         @keyframes riseAndCenter {
