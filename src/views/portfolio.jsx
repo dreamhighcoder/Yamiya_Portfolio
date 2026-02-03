@@ -80,6 +80,17 @@ const Portfolio = () => {
   const [ripples, setRipples] = useState([]);
   const [smoke, setSmoke] = useState([]);
 
+  const flowers = React.useMemo(() => {
+    return [...Array(30)].map((_, i) => ({
+      id: i,
+      left: `${Math.random() * 100}%`,
+      fontSize: `${16 + Math.random() * 20}px`,
+      delay: `${Math.random() * 10}s`,
+      duration: `${4 + Math.random() * 6}s`,
+      emoji: ['🌸', '🌼', '🌻', '🌺', '🌹'][Math.floor(Math.random() * 5)]
+    }));
+  }, []);
+
   useEffect(() => {
     let smokeCounter = 0;
     const handleMouseMove = (e) => {
@@ -1221,6 +1232,44 @@ const Portfolio = () => {
           background: #fff;
           text-align: center;
           perspective: 1000px;
+          position: relative;
+          overflow: hidden;
+        }
+
+        .flower-shower {
+          position: absolute;
+          top: 0;
+          left: 0;
+          width: 100%;
+          height: 100%;
+          pointer-events: none;
+          z-index: 1;
+        }
+
+        .flower {
+          position: absolute;
+          top: -50px;
+          font-size: 24px;
+          user-select: none;
+          animation: fall linear infinite;
+          opacity: 0;
+        }
+
+        @keyframes fall {
+          0% {
+            transform: translateY(0) translateX(0) rotate(0deg);
+            opacity: 0;
+          }
+          10% {
+            opacity: 1;
+          }
+          90% {
+            opacity: 1;
+          }
+          100% {
+            transform: translateY(1000px) translateX(100px) rotate(360deg);
+            opacity: 0;
+          }
         }
 
         .thank-you-card {
@@ -1996,6 +2045,19 @@ const Portfolio = () => {
 
       {/* Thank You Section */}
       <section className="thank-you-section reveal">
+        <div className="flower-shower">
+          {flowers.map((f) => (
+            <div key={f.id} className="flower" style={{ 
+              left: f.left,
+              fontSize: f.fontSize,
+              animationDelay: f.delay,
+              animationDuration: f.duration,
+              opacity: 0
+            }}>
+              {f.emoji}
+            </div>
+          ))}
+        </div>
         <Container>
           <div className="thank-you-card">
             <img src={thankYouImg} alt="Thank You" className="thank-you-img" />
