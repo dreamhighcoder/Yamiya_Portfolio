@@ -1297,11 +1297,173 @@ const Portfolio = () => {
           box-shadow: 0 5px 15px rgba(29, 196, 233, 0.3);
         }
 
+        .projects-section .section-title {
+          font-size: 3rem;
+          margin-bottom: 15px;
+        }
+
+        .projects-section .lead {
+          font-size: 1.1rem;
+          margin-bottom: 50px;
+        }
+
+        @media (max-width: 991px) {
+          .projects-section {
+            padding: 40px 0 60px;
+          }
+          .projects-section .section-title {
+            font-size: 2.5rem;
+            margin-bottom: 12px;
+          }
+          .projects-section .lead {
+            font-size: 1rem;
+            margin-bottom: 40px;
+          }
+          .project-item {
+            margin-bottom: 60px;
+          }
+          .project-image-container {
+            border-radius: 15px;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+            margin-bottom: 25px;
+          }
+          .project-content {
+            padding: 0;
+            text-align: center;
+            align-items: center;
+          }
+          .project-title {
+            font-size: 1.75rem;
+            margin-bottom: 15px;
+          }
+          .project-description {
+            font-size: 1rem;
+            line-height: 1.7;
+            margin-bottom: 25px;
+          }
+          .project-country-badge {
+            justify-content: center;
+            margin-bottom: 12px;
+          }
+          .view-details-btn {
+            padding: 10px 25px;
+            font-size: 0.95rem;
+          }
+        }
+
+        @media (max-width: 767px) {
+          .projects-section {
+            padding: 30px 0 50px;
+          }
+          .projects-section .section-title {
+            font-size: 2rem;
+            margin-bottom: 10px;
+          }
+          .projects-section .lead {
+            font-size: 0.95rem;
+            margin-bottom: 35px;
+            padding: 0 15px;
+          }
+          .project-item {
+            margin-bottom: 50px;
+          }
+          .project-image-container {
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+            margin-bottom: 20px;
+          }
+          .project-content {
+            padding: 0 10px;
+          }
+          .project-title {
+            font-size: 1.5rem;
+            margin-bottom: 12px;
+          }
+          .project-description {
+            font-size: 0.95rem;
+            line-height: 1.6;
+            margin-bottom: 20px;
+          }
+          .project-country-badge {
+            margin-bottom: 10px;
+          }
+          .project-country-badge .country-flag {
+            width: 40px;
+            height: 28px;
+          }
+          .view-details-btn {
+            padding: 10px 20px;
+            font-size: 0.9rem;
+            width: 100%;
+            max-width: 250px;
+          }
+        }
+
+        @media (max-width: 575px) {
+          .projects-section {
+            padding: 25px 0 40px;
+          }
+          .projects-section .section-title {
+            font-size: 1.75rem;
+            margin-bottom: 8px;
+          }
+          .projects-section .lead {
+            font-size: 0.9rem;
+            margin-bottom: 30px;
+            padding: 0 10px;
+          }
+          .project-item {
+            margin-bottom: 40px;
+          }
+          .project-image-container {
+            border-radius: 10px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+            margin-bottom: 18px;
+          }
+          .project-content {
+            padding: 0 5px;
+          }
+          .project-title {
+            font-size: 1.25rem;
+            margin-bottom: 10px;
+            line-height: 1.3;
+          }
+          .project-description {
+            font-size: 0.9rem;
+            line-height: 1.6;
+            margin-bottom: 18px;
+          }
+          .project-country-badge {
+            margin-bottom: 8px;
+          }
+          .project-country-badge .country-flag {
+            width: 35px;
+            height: 25px;
+            border-radius: 3px;
+          }
+          .view-details-btn {
+            padding: 9px 18px;
+            font-size: 0.85rem;
+            width: 100%;
+            max-width: 220px;
+          }
+        }
+
         /* Slider Section Styles */
         .slider-section {
           padding: 20px 0 60px;
           background: #f4f7fa;
           overflow: hidden;
+        }
+
+        .slider-section .section-title {
+          font-size: 2.5rem;
+          margin-bottom: 15px;
+        }
+
+        .slider-section .lead {
+          font-size: 1.1rem;
+          margin-bottom: 40px;
         }
 
         .slider-container {
@@ -1321,6 +1483,11 @@ const Portfolio = () => {
           overflow: hidden;
           box-shadow: 0 5px 15px rgba(0,0,0,0.1);
           background: #fff;
+          transition: transform 0.3s ease;
+        }
+
+        .slider-card:hover {
+          transform: scale(1.05);
         }
 
         .slider-img {
@@ -1335,20 +1502,80 @@ const Portfolio = () => {
         }
 
         @media (max-width: 991px) {
+          .slider-section {
+            padding: 20px 0 50px;
+          }
+          .slider-section .section-title {
+            font-size: 2rem;
+            margin-bottom: 12px;
+          }
+          .slider-section .lead {
+            font-size: 1rem;
+            margin-bottom: 30px;
+          }
           .slider-item {
             flex: 0 0 33.33%; /* 3 images on tablet */
+            padding: 0 8px;
           }
           .slider-container {
             width: 333.33%;
           }
+          .slider-card {
+            height: 180px;
+            border-radius: 12px;
+          }
         }
 
-        @media (max-width: 575px) {
+        @media (max-width: 767px) {
+          .slider-section {
+            padding: 20px 0 40px;
+          }
+          .slider-section .section-title {
+            font-size: 1.75rem;
+            margin-bottom: 10px;
+          }
+          .slider-section .lead {
+            font-size: 0.95rem;
+            margin-bottom: 25px;
+            padding: 0 15px;
+          }
           .slider-item {
-            flex: 0 0 50%; /* 2 images on mobile */
+            flex: 0 0 40%; /* 2.5 images on medium mobile */
+            padding: 0 6px;
           }
           .slider-container {
             width: 500%;
+          }
+          .slider-card {
+            height: 160px;
+            border-radius: 10px;
+          }
+        }
+
+        @media (max-width: 575px) {
+          .slider-section {
+            padding: 15px 0 35px;
+          }
+          .slider-section .section-title {
+            font-size: 1.5rem;
+            margin-bottom: 8px;
+          }
+          .slider-section .lead {
+            font-size: 0.9rem;
+            margin-bottom: 20px;
+            padding: 0 10px;
+          }
+          .slider-item {
+            flex: 0 0 50%; /* 2 images on mobile */
+            padding: 0 5px;
+          }
+          .slider-container {
+            width: 500%;
+          }
+          .slider-card {
+            height: 140px;
+            border-radius: 8px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.08);
           }
         }
 
@@ -1356,6 +1583,23 @@ const Portfolio = () => {
         .reviews-section {
           padding: 80px 0 20px;
           background: #fff;
+        }
+
+        .reviews-section .section-title {
+          font-size: 2.5rem;
+          margin-bottom: 15px;
+        }
+
+        .reviews-section .lead {
+          font-size: 1.1rem;
+          margin-bottom: 50px;
+        }
+
+        .reviews-section .section-title img {
+          height: 60px;
+          border-radius: 8px;
+          margin-left: 10px;
+          vertical-align: middle;
         }
 
         .review-card {
@@ -1380,6 +1624,7 @@ const Portfolio = () => {
           justify-content: space-between;
           align-items: flex-start;
           margin-bottom: 20px;
+          gap: 15px;
         }
 
         .review-author {
@@ -1393,6 +1638,7 @@ const Portfolio = () => {
           display: flex;
           align-items: center;
           gap: 12px;
+          flex: 1;
         }
 
         .country-flag {
@@ -1401,6 +1647,7 @@ const Portfolio = () => {
           object-fit: cover;
           border-radius: 2px;
           box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+          flex-shrink: 0;
         }
 
         .project-country-badge {
@@ -1426,6 +1673,8 @@ const Portfolio = () => {
         .star-rating {
           color: #f1c40f;
           font-size: 0.9rem;
+          flex-shrink: 0;
+          white-space: nowrap;
         }
 
         .review-feedback {
@@ -1437,8 +1686,141 @@ const Portfolio = () => {
         }
 
         @media (max-width: 991px) {
+          .reviews-section {
+            padding: 60px 0 20px;
+          }
+          .reviews-section .section-title {
+            font-size: 2rem;
+            margin-bottom: 12px;
+          }
+          .reviews-section .section-title img {
+            height: 45px;
+            margin-left: 8px;
+          }
+          .reviews-section .lead {
+            font-size: 1rem;
+            margin-bottom: 40px;
+          }
           .review-card {
             margin-bottom: 30px;
+            padding: 25px;
+            border-radius: 15px;
+          }
+          .review-header {
+            margin-bottom: 18px;
+            gap: 12px;
+          }
+          .review-author {
+            font-size: 1rem;
+          }
+          .review-feedback {
+            font-size: 0.9rem;
+            line-height: 1.6;
+          }
+        }
+
+        @media (max-width: 767px) {
+          .reviews-section {
+            padding: 50px 0 20px;
+          }
+          .reviews-section .section-title {
+            font-size: 1.75rem;
+            margin-bottom: 10px;
+          }
+          .reviews-section .section-title img {
+            height: 40px;
+            margin-left: 6px;
+            border-radius: 6px;
+          }
+          .reviews-section .lead {
+            font-size: 0.95rem;
+            margin-bottom: 35px;
+            padding: 0 15px;
+          }
+          .review-card {
+            margin-bottom: 25px;
+            padding: 20px;
+            border-radius: 12px;
+          }
+          .review-header {
+            flex-direction: column;
+            align-items: flex-start;
+            margin-bottom: 15px;
+            gap: 10px;
+          }
+          .review-header-left {
+            width: 100%;
+          }
+          .star-rating {
+            align-self: flex-start;
+            font-size: 0.85rem;
+          }
+          .review-author {
+            font-size: 0.95rem;
+          }
+          .review-nationality {
+            font-size: 0.8rem;
+          }
+          .country-flag {
+            width: 22px;
+            height: 16px;
+          }
+          .review-feedback {
+            font-size: 0.9rem;
+            line-height: 1.6;
+          }
+        }
+
+        @media (max-width: 575px) {
+          .reviews-section {
+            padding: 40px 0 20px;
+          }
+          .reviews-section .section-title {
+            font-size: 1.5rem;
+            margin-bottom: 8px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 8px;
+          }
+          .reviews-section .section-title img {
+            height: 35px;
+            margin-left: 0;
+            border-radius: 5px;
+          }
+          .reviews-section .lead {
+            font-size: 0.9rem;
+            margin-bottom: 30px;
+            padding: 0 10px;
+          }
+          .review-card {
+            margin-bottom: 20px;
+            padding: 18px;
+            border-radius: 10px;
+          }
+          .review-header {
+            margin-bottom: 12px;
+            gap: 8px;
+          }
+          .review-header-left {
+            gap: 10px;
+          }
+          .review-author {
+            font-size: 0.9rem;
+          }
+          .review-nationality {
+            font-size: 0.75rem;
+          }
+          .country-flag {
+            width: 20px;
+            height: 15px;
+          }
+          .star-rating {
+            font-size: 0.8rem;
+          }
+          .review-feedback {
+            font-size: 0.85rem;
+            line-height: 1.5;
           }
         }
 
@@ -2443,7 +2825,7 @@ const Portfolio = () => {
         <Container>
           <div className="text-center mb-5 reveal">
             <h2 className="section-title text-uppercase">
-              Client Reviews on <img src={workGif} alt="Work" style={{ height: '60px', borderRadius: '8px', marginLeft: '10px' }} />
+              Client Reviews on <img src={workGif} alt="Work" />
             </h2>
             <p className="lead text-muted mt-3">
               Feedback from my global partners, with a strong focus on <strong>Latin American</strong> success stories.
