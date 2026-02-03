@@ -406,6 +406,52 @@ const Portfolio = () => {
           color: #fff !important;
           font-weight: 800 !important;
           letter-spacing: 1px;
+          display: flex;
+          align-items: center;
+        }
+
+        .header-avatar {
+          height: 50px;
+          width: 50px;
+          border-radius: 50%;
+          margin-right: 15px;
+          object-fit: cover;
+          border: 2px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .header-gif {
+          height: 35px;
+          border-radius: 4px;
+          margin-left: 10px;
+        }
+
+        @media (max-width: 991px) {
+          .portfolio-header {
+            padding: 10px 0;
+          }
+          .header-avatar {
+            height: 40px;
+            width: 40px;
+            margin-right: 10px;
+          }
+          .header-gif {
+            height: 25px;
+            margin-left: 5px;
+          }
+          .navbar-brand {
+            font-size: 1.25rem !important;
+          }
+          .nav-link {
+            margin: 10px 0;
+            padding-left: 15px !important;
+          }
+          .nav-link::after {
+            left: 0;
+            transform: none;
+          }
+          .nav-link:hover::after {
+            width: 50px;
+          }
         }
 
         .nav-link {
@@ -520,6 +566,8 @@ const Portfolio = () => {
         .hero-image {
           width: 350px;
           height: 350px;
+          max-width: 80vw;
+          max-height: 80vw;
           border-radius: 50%;
           border: 15px solid #fff;
           box-shadow: 0 10px 30px rgba(0,0,0,0.1);
@@ -571,17 +619,47 @@ const Portfolio = () => {
             flex-direction: column;
             text-align: center;
             height: auto;
-            padding: 50px 0;
+            min-height: calc(100vh - 70px);
+            padding: 40px 0;
+            display: flex;
+            justify-content: center;
           }
           .hero-content {
             padding-left: 0;
-            margin-bottom: 50px;
+            margin-bottom: 40px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
           }
           .hero-image-container {
             padding-left: 0;
+            order: -1;
+            margin-bottom: 30px;
           }
           .hero-name {
-            font-size: 3rem;
+            font-size: 2.5rem;
+          }
+          .hero-role {
+            font-size: 1.25rem;
+          }
+          .hero-image {
+            width: 250px;
+            height: 250px;
+            border-width: 10px;
+          }
+        }
+
+        @media (max-width: 575px) {
+          .hero-name {
+            font-size: 2rem;
+          }
+          .hero-image {
+            width: 200px;
+            height: 200px;
+            border-width: 8px;
+          }
+          .hero-section {
+            padding: 30px 15px;
           }
         }
 
@@ -1487,12 +1565,12 @@ const Portfolio = () => {
       `}</style>
 
       {/* Header */}
-      <Navbar expand="lg" sticky="top" className="portfolio-header">
+      <Navbar variant="dark" expand="lg" sticky="top" className="portfolio-header">
         <Container>
-          <Navbar.Brand as={Link} to="/portfolio" className="fw-bold fs-3 text-primary d-flex align-items-center">
-            <img src={me1} alt="Me" style={{ height: '50px', width: '50px', borderRadius: '50%', marginRight: '15px', objectFit: 'cover' }} />
+          <Navbar.Brand as={Link} to="/portfolio">
+            <img src={me1} alt="Me" className="header-avatar" />
             PORTFOLIO
-            <img src={workGif} alt="Work" style={{ height: '35px', borderRadius: '4px', marginLeft: '10px' }} />
+            <img src={workGif} alt="Work" className="header-gif" />
           </Navbar.Brand>
           <Navbar.Toggle aria-controls="basic-navbar-nav" />
           <Navbar.Collapse id="basic-navbar-nav">
