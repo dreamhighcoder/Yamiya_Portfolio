@@ -497,12 +497,28 @@ const Portfolio = () => {
                       <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
                     </svg>
                     <img
-                      src={`https://flagcdn.com/w20/${i18n.language === 'pt-BR' ? 'br' : i18n.language === 'es' ? 'es' : i18n.language === 'ja' ? 'jp' : i18n.language === 'de' ? 'de' : 'us'}.png`}
+                      src={`https://flagcdn.com/w20/${
+                        i18n.language === 'pt-BR' ? 'br' : 
+                        i18n.language === 'es' ? 'es' : 
+                        i18n.language === 'ja' ? 'jp' : 
+                        i18n.language === 'de' ? 'de' : 
+                        i18n.language === 'fr' ? 'fr' : 
+                        i18n.language === 'zh' ? 'cn' : 
+                        'us'
+                      }.png`}
                       alt={i18n.language}
                       className="me-2"
                       style={{ width: '20px', height: 'auto', borderRadius: '2px' }}
                     />
-                    {i18n.language === 'pt-BR' ? 'Português' : i18n.language === 'es' ? 'Español' : i18n.language === 'ja' ? '日本語' : i18n.language === 'de' ? 'Deutsch' : 'English'}
+                    {
+                      i18n.language === 'pt-BR' ? 'Português' : 
+                      i18n.language === 'es' ? 'Español' : 
+                      i18n.language === 'ja' ? '日本語' : 
+                      i18n.language === 'de' ? 'Deutsch' : 
+                      i18n.language === 'fr' ? 'Français' : 
+                      i18n.language === 'zh' ? '中文' : 
+                      'English'
+                    }
                   </span>
                 }
                 id="language-nav-dropdown"
@@ -551,6 +567,24 @@ const Portfolio = () => {
                     style={{ width: '20px', borderRadius: '2px' }}
                   />
                   Deutsch
+                </NavDropdown.Item>
+                <NavDropdown.Item onClick={() => changeLanguage('fr')} className="d-flex align-items-center">
+                  <img
+                    src="https://flagcdn.com/w20/fr.png"
+                    alt="Français"
+                    className="me-2"
+                    style={{ width: '20px', borderRadius: '2px' }}
+                  />
+                  Français
+                </NavDropdown.Item>
+                <NavDropdown.Item onClick={() => changeLanguage('zh')} className="d-flex align-items-center">
+                  <img
+                    src="https://flagcdn.com/w20/cn.png"
+                    alt="中文"
+                    className="me-2"
+                    style={{ width: '20px', borderRadius: '2px' }}
+                  />
+                  中文
                 </NavDropdown.Item>
               </NavDropdown>
             </Nav>
