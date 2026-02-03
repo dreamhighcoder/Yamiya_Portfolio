@@ -1,173 +1,137 @@
-# Datta Able Free React Admin Template
+# Danylo Khrystych - Portfolio Website
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Price](https://img.shields.io/badge/price-FREE-0098f7.svg)](https://codedthemes.com/item/datta-able-react-admin-template/)
-[![GitHub package version](https://img.shields.io/github/package-json/v/codedthemes/datta-able-free-react-admin-template)](https://github.com/codedthemes/datta-able-free-react-admin-template)
-[![Download ZIP](https://img.shields.io/badge/Download-ZIP-blue?style=flat-square&logo=github)](https://github.com/codedthemes/datta-able-free-react-admin-template)
-[![Join Discord](https://img.shields.io/badge/Join-Discord-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com/invite/p2E2WhCb6s)
+A modern, responsive portfolio website showcasing the work and expertise of Danylo Khrystych, a Senior Full Stack Developer and Technical Lead based in Japan.
 
-Datta Able Admin Template comes with variety of components like Button, Badges, Tabs, Breadcrumb, Icons, Form elements, Table, Charts & Authentication pages.
+## 🚀 About
 
-The code structure is high flexible to use and modify.
+This portfolio website presents over 7 years of professional experience in web development, e-commerce solutions, AI automation, and technical leadership. The site features:
 
-Its design adapt any screen size easily even if retina screens.
+- **Professional Background**: Experience across Japan, Asia-Pacific, Latin America, and Europe
+- **Project Showcase**: Highlighted projects from various countries and industries
+- **Technical Skills**: Comprehensive display of technologies and expertise
+- **Client Reviews**: Testimonials from satisfied global partners
+- **Work History**: Timeline of professional experience and achievements
 
-It is modern concept dashboard design with eye catchy colors. Wish you happy to use our product in your project.
-✨ Support us! If you like this theme, click the ⭐ (Top right) and let it shine
+## 🛠️ Technology Stack
 
-![Datta Able Free Admin Template Preview Image](https://org-public-assets.s3.us-west-2.amazonaws.com/Free-Version-Banners/GITHUB-FREE-REACT-REPO+-+Datta+able.jpg)
+- **React 19** - Modern UI library
+- **Bootstrap 5** - Responsive CSS framework
+- **React Bootstrap** - Bootstrap components for React
+- **Vite** - Fast build tool and dev server
+- **React Router** - Client-side routing
 
-## Table of contents
+## 📦 Installation
 
-- [Getting Started](#getting-started)
-- [Download](#download)
-- [Why Datta Able?](#why-datta-able)
-- [What's included in Premium Version?](#whats-included-in-the-premium-version)
-- [Documentation](#documentation)
-- [Browser support](#browser-support)
-- [Technology Stack](#technology-stack)
-- [Other Technologies](#other-technologies)
-- 💰[Save more with Big Bundle](#save-more-with-big-bundle)💰
-- [More React Dashboard Templates](#more-react-dashboard-templates)
-- [Issues?](#issues)
-- [License](#license)
-- [Contributor](#contributor)
-- [Useful Resources](#useful-resources)
-- [Community](#community)
-- [Follow us](#follow-us)
-
-## Getting Started
-
-1. Clone from Github
-
-```
-git clone https://github.com/codedthemes/datta-able-free-react-admin-template.git
+1. Clone the repository:
+```bash
+git clone <repository-url>
+cd portfolio_hosting
 ```
 
-2. Install packages
-
-```
- npm i
-```
-
-3. Run project
-
-```
-npm run start
+2. Install dependencies:
+```bash
+npm install
+# or
+yarn install
 ```
 
-## Download
+3. Start the development server:
+```bash
+npm run dev
+# or
+yarn dev
+```
 
-- Datta Able Free
-  - [Live Preview](https://codedthemes.com/demos/admin-templates/datta-able/react/free/)
-  - [Download](https://github.com/codedthemes/datta-able-free-react-admin-template)
-- Datta Able Pro
-  - [Live Preview](https://codedthemes.com/demos/admin-templates/datta-able/react/default/)
-  - [Download](https://codedthemes.com/item/datta-able-react-admin-template/)
+4. Build for production:
+```bash
+npm run build
+# or
+yarn build
+```
 
-## Why Datta Able?
+## 📁 Project Structure
 
-Get started with a sweet set of features, including:
+```
+src/
+├── assets/
+│   ├── css/
+│   │   └── portfolio.css      # Portfolio-specific styles
+│   ├── images/
+│   │   └── portfolio/         # Portfolio images and assets
+│   └── video/
+│       └── intro.mp4          # Hero section video
+├── views/
+│   └── portfolio.jsx          # Main portfolio component
+└── routes/
+    └── index.jsx              # Application routes
+```
 
-- Sleek and modern UI design
-- Built with Bootstrap components
-- Fully responsive and compatible with all modern browsers
-- Well-structured code
-- Simple and comprehensive documentation guide
+## 🎨 Features
 
-## What's included in the Premium Version?
+- **Responsive Design**: Fully responsive layout optimized for all devices
+- **Interactive Animations**: Smooth scroll animations and reveal effects
+- **Video Background**: Engaging hero section with video background
+- **Project Gallery**: Showcase of international projects with country flags
+- **Skills Visualization**: Interactive skill progress bars and technology icons
+- **Client Testimonials**: Reviews from clients across multiple countries
+- **Work Timeline**: Visual timeline of professional experience
+- **Performance Optimized**: Fast loading times and optimized assets
 
-[Pro version](https://codedthemes.com/item/datta-able-react-admin-template/) of Datta Able Vue Admin Template contains features like customize with light/dark/system, collapse, LTR / RTL, color presets, and many more.
+## 🌍 International Focus
 
-| [Datta Able Free](https://github.com/codedthemes/datta-able-free-react-admin-template) | [Datta able Pro](https://codedthemes.com/item/datta-able-react-admin-template//)                |
-| -------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------ |
-| **9** Demo pages                                                                                   | **130+** demo pages                                                |
-| -                                                                                                  | ✓ Multi-language                                                  |
-| -                                                                                                  | ✓ Dark/Light Mode 🌓                                              |
-| -                                                                                                  | ✓ 6+ Color Setting Option                                                |
-| -                                                                                                  | ✓ RTL                                                             |
-| ✓ [MIT License](https://github.com/codedthemes/datta-able-free-react-admin-template/blob/master/LICENSE)                                                                                      | ✓ [Pro License](https://codedthemes.com/item/datta-able-react-admin-template//) |
+The portfolio highlights experience working with clients from:
+- **Japan** - E-commerce and web development projects
+- **Latin America** - Brazil, Mexico, Argentina, Chile, Uruguay
+- **Europe** - Spain, Portugal, and other European countries
+- **Asia-Pacific** - Various countries across the region
+- **United States** - Financial and analytics platforms
 
-## Documentation
+## 💼 Key Expertise Areas
 
-[Datta Able Vue Documentation](https://codedthemes.gitbook.io/datta) helps you with installation, deployment, and troubleshooting.
+- Full Stack Web Development (Node.js, React, Next.js)
+- E-commerce Solutions (Shopify, custom platforms)
+- AI & Automation (OpenAI GPT, LangChain, chatbots)
+- CRM & ERP Systems (Odoo, SuiteCRM, Zoho)
+- Rapid MVP Development
+- Cloud Infrastructure (AWS, GCP, Docker)
+- Data Scraping & Processing
 
-## Browser support
+## 📝 Sections
 
-<img src="https://org-public-assets.s3.us-west-2.amazonaws.com/logos/chrome.png" width="45" height="45" > <img src="https://org-public-assets.s3.us-west-2.amazonaws.com/logos/edge.png" width="45" height="45" > <img src="https://org-public-assets.s3.us-west-2.amazonaws.com/logos/safari.png" width="45" height="45" > <img src="https://org-public-assets.s3.us-west-2.amazonaws.com/logos/firefox.png" width="45" height="45" > <img src="https://org-public-assets.s3.us-west-2.amazonaws.com/logos/opera.png" width="45" height="45" >
+1. **Hero Section** - Introduction with video background
+2. **About** - Professional background and expertise
+3. **Skills** - Technical skills and technologies
+4. **Work History** - Career timeline and achievements
+5. **Experience** - Detailed work experience
+6. **Projects** - Featured projects from various countries
+7. **Reviews** - Client testimonials and feedback
+8. **Stats** - Key metrics and achievements
 
-## Technology Stack
+## 🎯 Customization
 
-- Bootstrap 5
-- React Bootstrap
-- React 19.2
-- npm/yarn package installer
-- Vite
+To customize the portfolio for your own use:
 
-## Other Technologies
+1. Update personal information in `src/views/portfolio.jsx`
+2. Replace images in `src/assets/images/portfolio/`
+3. Modify styles in `src/assets/css/portfolio.css`
+4. Update meta tags in `index.html`
 
-| Technology                                                                                                                        | Free                                                                               | Pro                                                                       |
-| --------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- | ------------------------------------------------------------------------- |
-| <p align="center"><img src="https://org-public-assets.s3.us-west-2.amazonaws.com/logos/Bootstrap.png" width="30" height="30"></p> | [**Free**](https://codedthemes.com/item/datta-able-bootstrap-lite/)     | [**Pro**](https://codedthemes.com/item/datta-able-bootstrap-admin-template/) |
-| <p align="center"><img src="https://org-public-assets.s3.us-west-2.amazonaws.com/logos/Angular.png" width="30" height="30"></p> | [**Free**](https://codedthemes.com/item/datta-able-angular-lite/)     | [**Pro**](https://codedthemes.com/item/datta-able-angular/) |
-| <p align="center"><img src="https://org-public-assets.s3.us-west-2.amazonaws.com/logos/tailwind.png" width="25" height="25"></p>       | [**Free**](https://codedthemes.com/item/datta-able-free-tailwind-admin-template/) | [**Pro**](https://codedthemes.com/item/datta-able-tailwind-admin-template/)        |
-| <p align="center"><img src="https://org-public-assets.s3.us-west-2.amazonaws.com/logos/laravel.png" width="25" height="25"></p>       | - | [**Pro**](https://codedthemes.com/item/datta-able-laravel-admin-dashboard/)        |
- 
-## Save more with Big Bundle
+## 📄 License
 
-[![bundle-image](https://org-public-assets.s3.us-west-2.amazonaws.com/Banners/Bundle+banner.png)](https://links.codedthemes.com/jhFBJ)
+This project is private and proprietary. All rights reserved.
 
-## More React Dashboard Templates
+## 👤 Author
 
-| Dashboard                                                                                                                                                          | FREE                                                                                | PRO                                                                                   |
-| ------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
-| <img src="https://org-public-assets.s3.us-west-2.amazonaws.com/logos/Berry%20with%20name.png"  height="30" style="display:inline-block; vertical-align:middle;">   | [**Free**](https://codedthemes.com/item/berry-mui-free-react-admin-template/)       | [**Pro**](https://codedthemes.com/item/berry-material-react-admin-template/)</span>   |
-| <img src="https://org-public-assets.s3.us-west-2.amazonaws.com/logos/Mantis%20with%20name.png" height="30" style="display:inline-block; vertical-align:middle;">    | [**Free**](https://codedthemes.com/item/mantis-free-mui-admin-template/)      | [**Pro**](https://codedthemes.com/item/mantis-mui-react-dashboard-template/)</span>       |
+**Danylo Khrystych**
+- Senior Full Stack Developer & Technical Lead
+- Based in Japan
+- 7+ years of professional experience
+- Specialized in scalable web solutions and e-commerce
 
-## Issues
+## 🔗 Contact
 
-If you found a bug in any version, please generate a [GitHub issue](https://github.com/codedthemes/datta-able-free-react-admin-template/issues). We are trying our best to resolve the issue.
+For inquiries and collaboration opportunities, please visit the portfolio website.
 
-## License
+---
 
-- Licensed under [MIT](https://github.com/codedthemes/datta-able-free-react-admin-template/blob/master/LICENSE)
-- Copyright © [CodedThemes](https://codedthemes.com/)
-
-## Contributor 
-
-**CodedThemes Team**
-
-- https://x.com/codedthemes
-- https://github.com/codedthemes
-
-**Rakesh Nakrani**
-
-- https://x.com/rakesh_nakrani
-
-**Brijesh Dobariya**
-
-- https://x.com/dobaria_brijesh
-
-## Useful Resources
-
-- [More Admin Templates From CodedThemes](https://codedthemes.com/item/category/admin-templates/)
-- [Freebies From CodedThemes](https://codedthemes.com/item/category/free-templates/)
-- [Big Bundles](https://codedthemes.com/item/big-bundle/)
-- [Figma UI Kits](https://codedthemes.com/item/category/templates/figma/)
-- [Affiliate Program](https://codedthemes.com/affiliate/)
-- [Blogs](https://blog.codedthemes.com/)
-
-## Community
-
-- 👥Follow [@codedthemes](https://x.com/codedthemes)
-- 🔗Join [Discord](https://discord.com/invite/p2E2WhCb6s)
-- 🔔Subscribe to [Codedtheme Blogs](https://blog.codedthemes.com/)
-
-## Follow Us
-
-- [Twitter](https://twitter.com/codedthemes) 🐦
-- [Dribbble](https://dribbble.com/codedthemes) 🏀
-- [Github](https://github.com/codedthemes) 🐙
-- [LinkedIn](https://www.linkedin.com/company/codedthemes/) 💼
-- [Instagram](https://www.instagram.com/codedthemes/) 📷
-- [Facebook](https://www.facebook.com/codedthemes) 🟦
+Built with ❤️ using React, Bootstrap, and modern web technologies.
