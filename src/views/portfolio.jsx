@@ -4,7 +4,6 @@ import { Link } from 'react-router-dom';
 
 // project-imports
 import avatar from 'assets/images/portfolio/avatar.jpg';
-import heroBg from 'assets/images/portfolio/background.jpg';
 import introVideo from 'assets/video/intro.mp4';
 import aboutBanner from 'assets/images/portfolio/hero-banner.JPG';
 import workHistoryBg from 'assets/images/portfolio/work_history.jpg';
@@ -755,9 +754,72 @@ const Portfolio = () => {
         }
 
         @media (max-width: 991px) {
+          .about-section {
+            padding: 40px 0 20px;
+          }
+          .section-title {
+            font-size: 2rem;
+          }
+          .sub-heading {
+            font-size: 1.1rem;
+          }
+          .description-text {
+            font-size: 0.95rem;
+            text-align: left;
+          }
+          .about-banner-img {
+            margin-bottom: 30px;
+          }
           .tech-stack-container {
             padding-left: 0;
             margin-top: 50px;
+          }
+          .skill-item {
+            margin-bottom: 20px;
+          }
+          .skill-info {
+            font-size: 0.95rem;
+          }
+          .skill-badge {
+            font-size: 0.65rem;
+            padding: 3px 6px;
+          }
+        }
+
+        @media (max-width: 575px) {
+          .about-section {
+            padding: 30px 0 20px;
+          }
+          .section-title {
+            font-size: 1.75rem;
+          }
+          .sub-heading {
+            font-size: 1rem;
+            margin-bottom: 20px;
+          }
+          .description-text {
+            font-size: 0.9rem;
+            line-height: 1.7;
+          }
+          .about-banner-img {
+            margin-bottom: 25px;
+            border-radius: 10px;
+          }
+          .skill-item {
+            margin-bottom: 18px;
+          }
+          .skill-info {
+            font-size: 0.9rem;
+            flex-direction: column;
+            gap: 5px;
+          }
+          .skill-subs {
+            gap: 4px;
+            margin-bottom: 10px;
+          }
+          .skill-badge {
+            font-size: 0.6rem;
+            padding: 2px 5px;
           }
         }
 
@@ -871,15 +933,76 @@ const Portfolio = () => {
         }
 
         @media (max-width: 991px) {
+          .work-history-section {
+            padding: 50px 0;
+          }
           .work-history-left {
             height: 400px;
             margin-bottom: 30px;
+            border-radius: 15px;
           }
           .work-history-me {
             right: 0;
           }
           .work-history-right {
             padding: 0;
+          }
+          .work-history-text {
+            font-size: 1rem;
+            line-height: 1.7;
+          }
+          .highlight-box {
+            padding: 20px;
+            margin-top: 25px;
+            border-radius: 12px;
+          }
+        }
+
+        @media (max-width: 767px) {
+          .work-history-section {
+            padding: 40px 0;
+          }
+          .work-history-left {
+            height: 350px;
+            margin-bottom: 25px;
+            border-radius: 12px;
+          }
+          .work-history-text {
+            font-size: 0.95rem;
+            line-height: 1.6;
+          }
+          .highlight-box {
+            padding: 18px;
+            margin-top: 20px;
+            border-left-width: 4px;
+          }
+        }
+
+        @media (max-width: 575px) {
+          .work-history-section {
+            padding: 30px 0;
+          }
+          .work-history-left {
+            height: 300px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+          }
+          .work-history-right {
+            padding: 0 15px;
+          }
+          .work-history-text {
+            font-size: 0.9rem;
+            line-height: 1.6;
+          }
+          .highlight-box {
+            padding: 15px;
+            margin-top: 18px;
+            border-radius: 10px;
+            border-left-width: 3px;
+          }
+          .highlight-box p {
+            font-size: 0.9rem;
+            margin-bottom: 0;
           }
         }
 
@@ -996,13 +1119,46 @@ const Portfolio = () => {
           margin: 0 20px;
         }
 
+        .experience-section .section-title {
+          font-size: 3rem;
+        }
+
+        @media (max-width: 991px) {
+          .experience-section {
+            padding: 60px 0 30px;
+            background-attachment: scroll;
+          }
+          .experience-section .section-title {
+            font-size: 2.5rem;
+          }
+          .timeline-logo-text {
+            font-size: 1.5rem;
+          }
+          .timeline-role {
+            font-size: 1.1rem;
+          }
+          .timeline-desc {
+            font-size: 0.95rem;
+          }
+        }
+
         @media (max-width: 767px) {
+          .experience-section {
+            padding: 50px 0 30px;
+          }
+          .experience-section .section-title {
+            font-size: 2rem;
+          }
+          .experience-timeline {
+            padding: 30px 0;
+          }
           .experience-timeline::before {
             left: 30px;
           }
           .timeline-item {
             flex-direction: column;
             padding-left: 60px;
+            margin-bottom: 35px;
           }
           .timeline-left, .timeline-right {
             width: 100%;
@@ -1015,12 +1171,63 @@ const Portfolio = () => {
           }
           .timeline-node {
             left: 30px;
+            width: 14px;
+            height: 14px;
           }
           .timeline-arrow {
             display: none;
           }
           .line-divider {
             display: none;
+          }
+          .timeline-logo-text {
+            font-size: 1.3rem;
+          }
+          .timeline-role {
+            font-size: 1rem;
+          }
+          .timeline-desc {
+            font-size: 0.9rem;
+            line-height: 1.5;
+          }
+        }
+
+        @media (max-width: 575px) {
+          .experience-section {
+            padding: 40px 0 25px;
+          }
+          .experience-section .section-title {
+            font-size: 1.75rem;
+          }
+          .experience-timeline {
+            padding: 25px 0;
+          }
+          .experience-timeline::before {
+            left: 25px;
+            width: 1.5px;
+          }
+          .timeline-item {
+            padding-left: 50px;
+            margin-bottom: 30px;
+          }
+          .timeline-node {
+            left: 25px;
+            width: 12px;
+            height: 12px;
+          }
+          .timeline-logo-text {
+            font-size: 1.1rem;
+          }
+          .timeline-date {
+            font-size: 0.85rem;
+          }
+          .timeline-role {
+            font-size: 0.95rem;
+            margin-bottom: 8px;
+          }
+          .timeline-desc {
+            font-size: 0.85rem;
+            line-height: 1.5;
           }
         }
 
@@ -1314,6 +1521,87 @@ const Portfolio = () => {
         .icon-purple { stroke: #a389d4; }
         .icon-orange { stroke: #f4ab55; }
 
+        @media (max-width: 991px) {
+          .stats-section {
+            padding: 80px 0 20px;
+          }
+          .stat-card {
+            padding: 20px;
+          }
+          .stat-icon-wrapper {
+            width: 55px;
+            height: 55px;
+            margin-right: 20px;
+          }
+          .stat-icon {
+            width: 40px;
+            height: 40px;
+          }
+          .stat-number {
+            font-size: 2.4rem;
+          }
+          .stat-label {
+            font-size: 0.85rem;
+          }
+        }
+
+        @media (max-width: 767px) {
+          .stats-section {
+            padding: 60px 0 20px;
+          }
+          .stat-card {
+            padding: 18px;
+            flex-direction: column;
+            text-align: center;
+          }
+          .stat-icon-wrapper {
+            width: 50px;
+            height: 50px;
+            margin-right: 0;
+            margin-bottom: 15px;
+          }
+          .stat-icon {
+            width: 35px;
+            height: 35px;
+          }
+          .stat-content {
+            text-align: center;
+          }
+          .stat-number {
+            font-size: 2.2rem;
+          }
+          .stat-label {
+            font-size: 0.8rem;
+            letter-spacing: 0.5px;
+          }
+        }
+
+        @media (max-width: 575px) {
+          .stats-section {
+            padding: 50px 0 20px;
+          }
+          .stat-card {
+            padding: 15px;
+          }
+          .stat-icon-wrapper {
+            width: 45px;
+            height: 45px;
+            margin-bottom: 12px;
+          }
+          .stat-icon {
+            width: 30px;
+            height: 30px;
+          }
+          .stat-number {
+            font-size: 1.8rem;
+            margin-bottom: 3px;
+          }
+          .stat-label {
+            font-size: 0.75rem;
+            letter-spacing: 0.3px;
+          }
+        }
+
         /* Thank You Section Styles */
         .thank-you-section {
           padding: 20px 0 100px;
@@ -1459,8 +1747,66 @@ const Portfolio = () => {
         }
 
         @media (max-width: 991px) {
+          .skills-section {
+            padding: 20px 0 60px;
+          }
           .skill-category-title {
             margin-top: 40px;
+            font-size: 1.75rem;
+          }
+          .skill-icon-box {
+            width: 70px;
+            height: 70px;
+          }
+          .skill-description {
+            font-size: 0.95rem;
+            max-width: 250px;
+          }
+        }
+
+        @media (max-width: 767px) {
+          .skills-section {
+            padding: 20px 0 50px;
+          }
+          .skill-category-title {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+          }
+          .skill-icons-grid {
+            gap: 8px;
+            margin-bottom: 15px;
+          }
+          .skill-icon-box {
+            width: 60px;
+            height: 60px;
+          }
+          .skill-description {
+            font-size: 0.9rem;
+            max-width: 100%;
+            padding: 0 15px;
+          }
+        }
+
+        @media (max-width: 575px) {
+          .skills-section {
+            padding: 20px 0 40px;
+          }
+          .skill-category-title {
+            font-size: 1.25rem;
+            margin-top: 30px;
+            margin-bottom: 12px;
+          }
+          .skill-icons-grid {
+            gap: 10px;
+            margin-bottom: 12px;
+          }
+          .skill-icon-box {
+            width: 50px;
+            height: 50px;
+          }
+          .skill-description {
+            font-size: 0.85rem;
+            line-height: 1.5;
           }
         }
 
@@ -1909,7 +2255,7 @@ const Portfolio = () => {
       <section id="experience" className="experience-section">
         <Container>
           <div className="text-center mb-5 reveal">
-            <h2 className="section-title text-uppercase" style={{ fontSize: '3rem' }}>
+            <h2 className="section-title text-uppercase">
               My Work Experience
             </h2>
             <p className="lead text-muted mt-3">Here&apos;s what I did before freelancing</p>
