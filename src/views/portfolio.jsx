@@ -497,12 +497,12 @@ const Portfolio = () => {
                       <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
                     </svg>
                     <img
-                      src={`https://flagcdn.com/w20/${i18n.language === 'pt-BR' ? 'br' : 'us'}.png`}
+                      src={`https://flagcdn.com/w20/${i18n.language === 'pt-BR' ? 'br' : i18n.language === 'es' ? 'es' : 'us'}.png`}
                       alt={i18n.language}
                       className="me-2"
                       style={{ width: '20px', height: 'auto', borderRadius: '2px' }}
                     />
-                    {i18n.language === 'pt-BR' ? 'Português' : 'English'}
+                    {i18n.language === 'pt-BR' ? 'Português' : i18n.language === 'es' ? 'Español' : 'English'}
                   </span>
                 }
                 id="language-nav-dropdown"
@@ -524,6 +524,15 @@ const Portfolio = () => {
                     style={{ width: '20px', borderRadius: '2px' }}
                   />
                   Português (Brasil)
+                </NavDropdown.Item>
+                <NavDropdown.Item onClick={() => changeLanguage('es')} className="d-flex align-items-center">
+                  <img
+                    src="https://flagcdn.com/w20/es.png"
+                    alt="Español"
+                    className="me-2"
+                    style={{ width: '20px', borderRadius: '2px' }}
+                  />
+                  Español
                 </NavDropdown.Item>
               </NavDropdown>
             </Nav>
