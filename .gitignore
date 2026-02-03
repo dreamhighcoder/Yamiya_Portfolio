@@ -41,9 +41,8 @@ build/Release
 # Dependency directories
 node_modules/
 jspm_packages/
-# package-lock.json
-
-# yarn.lock (uncomment if using Yarn v1)
+package-lock.json
+yarn.lock
 # For Yarn 4, yarn.lock should be committed
 
 # Snowpack dependency directory (https://snowpack.dev/)

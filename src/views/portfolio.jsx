@@ -1000,7 +1000,7 @@ const Portfolio = () => {
           <div className="text-center mb-5 reveal">
             <h2 className="section-title text-uppercase">
               <Trans i18nKey="reviews.title">
-                Client Reviews on <img src={workGif} alt="Work" />
+                Client Reviews on <img src={workGif} alt="Work" className="header-gif" />
               </Trans>
             </h2>
             <p className="lead text-muted mt-3">

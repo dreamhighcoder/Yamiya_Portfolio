@@ -145,7 +145,7 @@
     }
   },
   "reviews": {
-    "title": "Avis Clients sur",
+    "title": "Avis Clients sur <1/>",
     "subtitle": "Retours de mes partenaires mondiaux, avec un accent particulier sur les réussites en <1>Amérique latine</1>.",
     "nationalities": {
       "Brazil": "Brésil",
