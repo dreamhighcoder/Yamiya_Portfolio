@@ -24,6 +24,7 @@ import xyser from 'assets/images/portfolio/xyser.jpg';
 import workGif from 'assets/images/portfolio/work.gif';
 import mexicowBrand from 'assets/images/portfolio/mexicow_brand.jpg';
 import hkCompany from 'assets/images/portfolio/hk_company.jpg';
+import thankYouImg from 'assets/images/portfolio/thankyou.jpg';
 
 const Counter = ({ end, duration = 2000 }) => {
   const [count, setCount] = useState(0);
@@ -295,21 +296,49 @@ const Portfolio = () => {
 
         /* Header Styles */
         .portfolio-header {
-          padding: 20px 0;
-          background: rgba(255, 255, 255, 0.9);
-          backdrop-filter: blur(10px);
-          border-bottom: 1px solid #f1f1f1;
+          padding: 15px 0;
+          background: rgba(255, 255, 255, 0.95);
+          backdrop-filter: blur(15px);
+          border-bottom: 2px solid transparent;
+          border-image: linear-gradient(to right, #1dc4e9, #a389d4);
+          border-image-slice: 1;
+          box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+        }
+
+        .navbar-brand {
+          background: linear-gradient(to right, #1dc4e9, #a389d4);
+          -webkit-background-clip: text;
+          -webkit-text-fill-color: transparent;
+          font-weight: 800 !important;
+          letter-spacing: 1px;
         }
 
         .nav-link {
           color: #3f4d67 !important;
-          font-weight: 500;
-          margin: 0 15px;
-          transition: color 0.3s ease;
+          font-weight: 600;
+          margin: 0 12px;
+          position: relative;
+          transition: all 0.3s ease;
+        }
+
+        .nav-link::after {
+          content: '';
+          position: absolute;
+          bottom: 0;
+          left: 50%;
+          width: 0;
+          height: 2px;
+          background: linear-gradient(to right, #1dc4e9, #a389d4);
+          transition: all 0.3s ease;
+          transform: translateX(-50%);
         }
 
         .nav-link:hover {
           color: #1dc4e9 !important;
+        }
+
+        .nav-link:hover::after {
+          width: 80%;
         }
 
         /* Hero Section */
@@ -937,7 +966,7 @@ const Portfolio = () => {
 
         /* Reviews Section Styles */
         .reviews-section {
-          padding: 80px 0;
+          padding: 80px 0 20px;
           background: #fff;
         }
 
@@ -1103,6 +1132,91 @@ const Portfolio = () => {
         .icon-teal { stroke: #00d2aa; }
         .icon-purple { stroke: #a389d4; }
         .icon-orange { stroke: #f4ab55; }
+
+        /* Thank You Section Styles */
+        .thank-you-section {
+          padding: 20px 0 100px;
+          background: #fff;
+          text-align: center;
+          perspective: 1000px;
+        }
+
+        .thank-you-card {
+          max-width: 800px;
+          margin: 0 auto;
+          padding: 40px;
+          border-radius: 20px;
+          background: #f4f7fa;
+          box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+          transition: transform 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
+          transform-style: preserve-3d;
+        }
+
+        .thank-you-card:hover {
+          transform: rotateX(5deg) rotateY(5deg) scale(1.02);
+          box-shadow: -10px 20px 40px rgba(0,0,0,0.1);
+        }
+
+        .thank-you-img {
+          width: 200px;
+          height: 200px;
+          border-radius: 50%;
+          object-fit: cover;
+          margin-bottom: 30px;
+          border: 8px solid #fff;
+          box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+          transform: translateZ(50px);
+          transition: transform 0.6s ease;
+        }
+
+        .thank-you-card:hover .thank-you-img {
+          transform: translateZ(80px) scale(1.1);
+        }
+
+        .thank-you-title {
+          font-size: 2.5rem;
+          font-weight: 700;
+          color: #3f4d67;
+          margin-bottom: 20px;
+          transform: translateZ(30px);
+        }
+
+        .thank-you-message {
+          font-size: 1.2rem;
+          color: #6c757d;
+          line-height: 1.8;
+          margin-bottom: 0;
+          transform: translateZ(20px);
+        }
+
+        /* Footer Styles */
+        .portfolio-footer {
+          padding: 50px 0;
+          background: #1a202c;
+          border-top: 4px solid transparent;
+          border-image: linear-gradient(to right, #1dc4e9, #a389d4);
+          border-image-slice: 1;
+          text-align: center;
+          color: #fff;
+        }
+
+        .footer-logo {
+          font-weight: 800;
+          font-size: 1.5rem;
+          margin-bottom: 15px;
+          display: block;
+          background: linear-gradient(to right, #1dc4e9, #a389d4);
+          -webkit-background-clip: text;
+          -webkit-text-fill-color: transparent;
+          letter-spacing: 1px;
+        }
+
+        .footer-copyright {
+          color: #a0aec0;
+          font-size: 0.95rem;
+          margin-bottom: 0;
+          font-weight: 500;
+        }
       `}</style>
 
       {/* Header */}
@@ -1577,6 +1691,31 @@ const Portfolio = () => {
           </Row>
         </Container>
       </section>
+
+      {/* Thank You Section */}
+      <section className="thank-you-section reveal">
+        <Container>
+          <div className="thank-you-card">
+            <img src={thankYouImg} alt="Thank You" className="thank-you-img" />
+            <h2 className="thank-you-title">Thank You!</h2>
+            <p className="thank-you-message">
+              Thank you for visiting my portfolio. I truly appreciate your time and interest in my work. 
+              Whether you&apos;re looking for a technical partner or just exploring, I hope you found inspiration here. 
+              Looking forward to the possibility of working together!
+            </p>
+          </div>
+        </Container>
+      </section>
+
+      {/* Footer */}
+      <footer className="portfolio-footer">
+        <Container>
+          <span className="footer-logo">Danylo Khrystych</span>
+          <p className="footer-copyright">
+            &copy; 2023 All rights reserved. Built with precision and passion.
+          </p>
+        </Container>
+      </footer>
     </div>
   );
 };
