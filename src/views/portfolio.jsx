@@ -477,9 +477,54 @@ const Portfolio = () => {
               <Nav.Link href="#experience">{t('nav.experience')}</Nav.Link>
               <Nav.Link href="#projects">{t('nav.projects')}</Nav.Link>
               <Nav.Link href="#reviews">{t('nav.reviews')}</Nav.Link>
-              <NavDropdown title={i18n.language === 'pt-BR' ? 'PT-BR' : 'EN'} id="language-nav-dropdown">
-                <NavDropdown.Item onClick={() => changeLanguage('en')}>English</NavDropdown.Item>
-                <NavDropdown.Item onClick={() => changeLanguage('pt-BR')}>Português (Brasil)</NavDropdown.Item>
+              <NavDropdown
+                title={
+                  <span className="d-flex align-items-center">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="16"
+                      height="16"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth="2"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      className="me-2"
+                    >
+                      <circle cx="12" cy="12" r="10"></circle>
+                      <line x1="2" y1="12" x2="22" y2="12"></line>
+                      <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                    </svg>
+                    <img
+                      src={`https://flagcdn.com/w20/${i18n.language === 'pt-BR' ? 'br' : 'us'}.png`}
+                      alt={i18n.language}
+                      className="me-2"
+                      style={{ width: '20px', height: 'auto', borderRadius: '2px' }}
+                    />
+                    {i18n.language === 'pt-BR' ? 'Português' : 'English'}
+                  </span>
+                }
+                id="language-nav-dropdown"
+              >
+                <NavDropdown.Item onClick={() => changeLanguage('en')} className="d-flex align-items-center">
+                  <img
+                    src="https://flagcdn.com/w20/us.png"
+                    alt="English"
+                    className="me-2"
+                    style={{ width: '20px', borderRadius: '2px' }}
+                  />
+                  English
+                </NavDropdown.Item>
+                <NavDropdown.Item onClick={() => changeLanguage('pt-BR')} className="d-flex align-items-center">
+                  <img
+                    src="https://flagcdn.com/w20/br.png"
+                    alt="Português"
+                    className="me-2"
+                    style={{ width: '20px', borderRadius: '2px' }}
+                  />
+                  Português (Brasil)
+                </NavDropdown.Item>
               </NavDropdown>
             </Nav>
           </Navbar.Collapse>
