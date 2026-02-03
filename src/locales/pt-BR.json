@@ -157,6 +157,53 @@
       "Spain": "Espanha",
       "Portugal": "Portugal",
       "United States": "Estados Unidos"
+    },
+    "items": {
+      "item1": {
+        "feedback": "Excelente profissional! Danylo foi extremamente paciente e prestativo durante todo o processo, especialmente quando tivemos que fazer alterações na lista de produtos. Ele entregou tudo no prazo, com alta qualidade, e demonstrou grande conhecimento técnico de Shopify e DSers."
+      },
+      "item2": {
+        "feedback": "Danylo esteve sempre à disposição, super atento e proativo durante todo o processo. Entregou um trabalho estimado para 7 dias em apenas 2, com uma qualidade impecável e mantendo comunicação constante. Realmente se destacou pelo seu profissionalismo e compromisso."
+      },
+      "item3": {
+        "feedback": "Danylo é um especialista total. Ele nos ajudou a migrar nosso sistema de vendas sem qualquer interrupção. Sua atenção aos detalhes e capacidade técnica são excepcionais. Muito profissional em todos os momentos."
+      },
+      "item4": {
+        "feedback": "Obrigado pelo seu compromisso, conseguimos concretar um projeto desafiador com alta complexidade de forma satisfatória. Sua capacidade de resolver problemas técnicos difíceis foi fundamental para o nosso sucesso."
+      },
+      "item5": {
+        "feedback": "Incrível! Danylo ajudou a escalar nossa operação de e-commerce com automações personalizadas. O retorno sobre o investimento foi imediato. Recomendo fortemente para qualquer projeto complexo."
+      },
+      "item6": {
+        "feedback": "Trabalhar com o Danylo foi uma experiência excelente. Ele finalizou a fase do projeto com grande eficiência e dedicação. É uma pessoa muito gentil, compreensiva e sempre disposta a orientar em cada etapa. Sua abordagem resolutiva é inigualável."
+      },
+      "item7": {
+        "feedback": "Danylo superou todas as nossas expectativas. Resolveu uma integração de API complexa em tempo recorde. Altamente recomendado por sua liderança técnica e honestidade em todo o processo."
+      },
+      "item8": {
+        "feedback": "Um profissional de primeira classe. Sua capacidade de gerenciar equipes e entregar resultados sob pressão é incrível. Implementou soluções escaláveis que melhoraram drasticamente nosso desempenho."
+      },
+      "item9": {
+        "feedback": "Excelente experiência. Danylo entendeu perfeitamente nossas necessidades e entregou um produto final robusto e escalável. A comunicação foi fluida e ele esteve sempre disponível para tirar dúvidas."
+      },
+      "item10": {
+        "feedback": "Excelente comunicação e entrega técnica. O Danylo entende profundamente as necessidades do negócio e traduz em código impecável. É raro encontrar alguém com tanta visão estratégica e técnica ao mesmo tempo."
+      },
+      "item11": {
+        "feedback": "Danylo é meu desenvolvedor de confiança para construções complexas. Rápido, confiável e sempre sugere melhores formas de implementar recursos. Ele transformou nosso fluxo de checkout e aumentou as conversões em 25%."
+      },
+      "item12": {
+        "feedback": "O melhor desenvolvedor com quem já trabalhei. Entrega rápida, suporte constante e um código muito limpo. Está sempre disposto a ajudar e encontrar a melhor solução para o cliente."
+      },
+      "item13": {
+        "feedback": "Profissionalismo impecável. Danylo não apenas desenvolveu o site, mas também nos orientou sobre as melhores práticas de SEO e conversão no mercado brasileiro. Muito satisfeito com o resultado."
+      },
+      "item14": {
+        "feedback": "Entrega extremamente rápida e de alta qualidade. Danylo resolveu problemas que outros desenvolvedores não conseguiram. Sua expertise em Shopify é evidente. Com certeza trabalharemos juntos novamente."
+      },
+      "item15": {
+        "feedback": "Grande desenvolvedor e estrategista técnico. Graças ao Danylo, conseguimos automatizar processos internos que nos economizam horas de trabalho manual todos os dias. Um parceiro tecnológico inestimável para o nosso negócio."
+      }
     }
   },
   "thankYou": {

@@ -296,120 +296,105 @@ const Portfolio = () => {
       nationality: t('reviews.nationalities.Brazil'),
       countryCode: 'br',
       rating: 5.0,
-      feedback:
-        'Excellent professional! Danylo was extremely patient and helpful throughout the entire process, especially when we had to make changes to the product list. He delivered everything on time, with high quality, and demonstrated great technical knowledge of Shopify and DSers.'
+      feedback: t('reviews.items.item1.feedback')
     },
     {
       name: 'Martina González',
       nationality: t('reviews.nationalities.Argentina'),
       countryCode: 'ar',
       rating: 5.0,
-      feedback:
-        'Danylo estuvo siempre a disposición, súper atento y proactivo durante todo el proceso. Un trabajo estimado para 7 dias lo entregó en solo 2, con una calidad impecable y manteniendo una comunicación constante. Realmente destacó por su profesionalismo y compromiso.'
+      feedback: t('reviews.items.item2.feedback')
     },
     {
       name: 'Alejandro Morales',
       nationality: t('reviews.nationalities.Mexico'),
       countryCode: 'mx',
       rating: 5.0,
-      feedback:
-        'Danylo es un experto total. Nos ayudó a migrar nuestro sistema de ventas sin ninguna interrupción. Su atención al detalle y capacidad técnica son sobresalientes. Muy profesional en todo momento.'
+      feedback: t('reviews.items.item3.feedback')
     },
     {
       name: 'Carlos Mendez',
       nationality: t('reviews.nationalities.Colombia'),
       countryCode: 'co',
       rating: 5.0,
-      feedback:
-        'Gracias por tu compromiso, logramos concretar un proyecto retador con alta complejidad de forma satisfactoria. Su capacidad para resolver problemas técnicos difíciles fue clave para nuestro éxito.'
+      feedback: t('reviews.items.item4.feedback')
     },
     {
       name: 'Gustavo Oliveira',
       nationality: t('reviews.nationalities.Brazil'),
       countryCode: 'br',
       rating: 5.0,
-      feedback:
-        'Incrível! Danylo ajudou a escalar nossa operação de e-commerce com automações personalizadas. O retorno sobre o investimento foi imediato. Recomendo fortemente para qualquer projeto complexo.'
+      feedback: t('reviews.items.item5.feedback')
     },
     {
       name: 'Valentina Rossi',
       nationality: t('reviews.nationalities.Uruguay'),
       countryCode: 'uy',
       rating: 5.0,
-      feedback:
-        'Trabajar con Danylo ha sido una experiencia excelente. Finalizó la fase del proyecto con gran eficiencia y dedicación. Es una persona muy amable, comprensiva y siempre dispuesta a guiarte en cada paso. Su enfoque resolutivo es inigualable.'
+      feedback: t('reviews.items.item6.feedback')
     },
     {
       name: 'Sebastián Tapia',
       nationality: t('reviews.nationalities.Chile'),
       countryCode: 'cl',
       rating: 5.0,
-      feedback:
-        'Danylo superó todas nuestras expectativas. Resolvió una integración de API compleja en tiempo récord. Altamente recomendado por su liderazgo técnico y honestidad en todo el proceso.'
+      feedback: t('reviews.items.item7.feedback')
     },
     {
       name: 'Javier López',
       nationality: t('reviews.nationalities.Spain'),
       countryCode: 'es',
       rating: 5.0,
-      feedback:
-        'Un profesional de primer nivel. Su capacidad para gestionar equipos y entregar resultados bajo presión es increíble. Implementó soluciones escalables que mejoraron drásticamente nuestro rendimiento.'
+      feedback: t('reviews.items.item8.feedback')
     },
     {
       name: 'Sofia Domínguez',
       nationality: t('reviews.nationalities.Brazil'),
       countryCode: 'br',
       rating: 5.0,
-      feedback:
-        'Excelente experiencia. Danylo entendió perfectamente nuestras necesidades y entregó un producto final robusto y escalable. La comunicación fue fluida y siempre estuvo disponible para resolver dudas.'
+      feedback: t('reviews.items.item9.feedback')
     },
     {
       name: 'Ana Pereira',
       nationality: t('reviews.nationalities.Portugal'),
       countryCode: 'pt',
       rating: 5.0,
-      feedback:
-        'Excelente comunicação e entrega técnica. O Danylo entende profundamente as necessidades do negócio e traduz em código impecável. É raro encontrar alguém com tanta visão estratégica e técnica ao mesmo tempo.'
+      feedback: t('reviews.items.item10.feedback')
     },
     {
       name: 'Michael Brown',
       nationality: t('reviews.nationalities.United States'),
       countryCode: 'us',
       rating: 5.0,
-      feedback:
-        'Danylo is my go-to developer for complex builds. Fast, reliable, and always suggests better ways to implement features. He transformed our checkout flow and increased conversions by 25%.'
+      feedback: t('reviews.items.item11.feedback')
     },
     {
       name: 'Elena Ruiz',
       nationality: t('reviews.nationalities.Mexico'),
       countryCode: 'mx',
       rating: 5.0,
-      feedback:
-        'El mejor desarrollador con el que he trabajado. Entrega rápida, soporte constante y un código muy limpio. Siempre está dispuesto a ayudar y encontrar la mejor solución para el cliente.'
+      feedback: t('reviews.items.item12.feedback')
     },
     {
       name: 'Fernanda Santos',
       nationality: t('reviews.nationalities.Brazil'),
       countryCode: 'br',
       rating: 5.0,
-      feedback:
-        'Profissionalismo impecável. Danylo não apenas desenvolveu o site, mas também nos orientou sobre as melhores práticas de SEO e conversão no mercado brasileiro. Muito satisfeito com o resultado.'
+      feedback: t('reviews.items.item13.feedback')
     },
     {
       name: 'Marcos Lima',
       nationality: t('reviews.nationalities.Brazil'),
       countryCode: 'br',
       rating: 5.0,
-      feedback:
-        'Entrega extremamente rápida e de alta qualidade. Danylo resolveu problemas que otros desenvolvedores não conseguiram. Sua expertise em Shopify é evidente. Com certeza trabalharemos juntos novamente.'
+      feedback: t('reviews.items.item14.feedback')
     },
     {
       name: 'Roberto Valdés',
       nationality: t('reviews.nationalities.Mexico'),
       countryCode: 'mx',
       rating: 5.0,
-      feedback:
-        'Gran desarrollador y estratega técnico. Gracias a Danylo logramos automatizar procesos internos que nos ahorran horas de trabajo manual cada día. Un socio tecnológico invaluable para nuestro negocio.'
+      feedback: t('reviews.items.item15.feedback')
     }
   ];
 

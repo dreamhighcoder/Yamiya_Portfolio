@@ -157,6 +157,53 @@
       "Spain": "Spanien",
       "Portugal": "Portugal",
       "United States": "USA"
+    },
+    "items": {
+      "item1": {
+        "feedback": "Hervorragender Profi! Danylo war während des gesamten Prozesses extrem geduldig und hilfreich, besonders als wir Änderungen an der Produktliste vornehmen mussten. Er hat alles pünktlich und in hoher Qualität geliefert und bewies großes technisches Wissen über Shopify und DSers."
+      },
+      "item2": {
+        "feedback": "Danylo war immer erreichbar, super aufmerksam und proaktiv während des gesamten Prozesses. Er lieferte eine geschätzte 7-Tage-Arbeit in nur 2 Tagen ab, in tadelloser Qualität und mit ständiger Kommunikation. Er fiel wirklich durch seine Professionalität und sein Engagement auf."
+      },
+      "item3": {
+        "feedback": "Danylo ist ein absoluter Experte. Er half uns bei der Migration unseres Vertriebssystems ohne jegliche Unterbrechung. Seine Liebe zum Detail und seine technische Kapazität sind herausragend. Jederzeit sehr professionell."
+      },
+      "item4": {
+        "feedback": "Vielen Dank für Ihren Einsatz, wir konnten ein anspruchsvolles Projekt mit hoher Komplexität erfolgreich abschließen. Seine Fähigkeit, schwierige technische Probleme zu lösen, war der Schlüssel zu unserem Erfolg."
+      },
+      "item5": {
+        "feedback": "Unglaublich! Danylo half dabei, unser E-Commerce-Geschäft mit maßgeschneiderten Automatisierungen zu skalieren. Der Return on Investment war sofort spürbar. Ich kann ihn für jedes komplexe Projekt wärmstens empfehlen."
+      },
+      "item6": {
+        "feedback": "Die Zusammenarbeit mit Danylo war eine hervorragende Erfahrung. Er hat die Projektphase mit großer Effizienz und Hingabe abgeschlossen. Er ist ein sehr freundlicher, verständnisvoller Mensch und immer bereit, einen bei jedem Schritt zu begleiten. Sein lösungsorientierter Ansatz ist unübertroffen."
+      },
+      "item7": {
+        "feedback": "Danylo hat all unsere Erwartungen übertroffen. Er löste eine komplexe API-Integration in Rekordzeit. Aufgrund seiner technischen Führung und Ehrlichkeit während des gesamten Prozesses sehr zu empfehlen."
+      },
+      "item8": {
+        "feedback": "Ein erstklassiger Profi. Seine Fähigkeit, Teams zu leiten und unter Druck Ergebnisse zu liefern, ist unglaublich. Er implementierte skalierbare Lösungen, die unsere Leistung drastisch verbesserten."
+      },
+      "item9": {
+        "feedback": "Hervorragende Erfahrung. Danylo hat unsere Bedürfnisse perfekt verstanden und ein robustes und skalierbares Endprodukt geliefert. Die Kommunikation war flüssig und er war immer erreichbar, um Fragen zu klären."
+      },
+      "item10": {
+        "feedback": "Exzellente Kommunikation und technische Umsetzung. Danylo versteht die Geschäftsanforderungen zutiefst und setzt sie in tadellosen Code um. Es ist selten, jemanden mit einer so strategischen und technischen Vision zugleich zu finden."
+      },
+      "item11": {
+        "feedback": "Danylo ist mein bevorzugter Entwickler für komplexe Projekte. Schnell, zuverlässig und schlägt immer bessere Wege zur Implementierung von Funktionen vor. Er hat unseren Checkout-Flow transformiert und die Conversions um 25 % gesteigert."
+      },
+      "item12": {
+        "feedback": "Der beste Entwickler, mit dem ich je zusammengearbeitet habe. Schnelle Lieferung, ständiger Support und ein sehr sauberer Code. Er ist immer bereit zu helfen und die beste Lösung für den Kunden zu finden."
+      },
+      "item13": {
+        "feedback": "Tadellose Professionalität. Danylo hat nicht nur die Website entwickelt, sondern uns auch zu den besten SEO- und Conversion-Praktiken auf dem brasilianischen Markt beraten. Sehr zufrieden mit dem Ergebnis."
+      },
+      "item14": {
+        "feedback": "Extrem schnelle und qualitativ hochwertige Lieferung. Danylo hat Probleme gelöst, die andere Entwickler nicht bewältigen konnten. Seine Expertise in Shopify ist offensichtlich. Wir werden definitiv wieder zusammenarbeiten."
+      },
+      "item15": {
+        "feedback": "Großartiger Entwickler und technischer Stratege. Dank Danylo konnten wir interne Prozesse automatisieren, die uns jeden Tag Stunden an manueller Arbeit ersparen. Ein unschätzbarer technologischer Partner für unser Geschäft."
+      }
     }
   },
   "thankYou": {

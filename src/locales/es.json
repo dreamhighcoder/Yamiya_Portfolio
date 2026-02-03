@@ -157,6 +157,53 @@
       "Spain": "España",
       "Portugal": "Portugal",
       "United States": "Estados Unidos"
+    },
+    "items": {
+      "item1": {
+        "feedback": "¡Excelente profesional! Danylo fue extremadamente paciente y servicial durante todo el proceso, especialmente cuando tuvimos que hacer cambios en la lista de productos. Entregó todo a tiempo, con alta calidad y demostró un gran conocimiento técnico de Shopify y DSers."
+      },
+      "item2": {
+        "feedback": "Danylo estuvo siempre a disposición, súper atento y proactivo durante todo el proceso. Un trabajo estimado para 7 días lo entregó en solo 2, con una calidad impecable y manteniendo una comunicación constante. Realmente destacó por su profesionalismo y compromiso."
+      },
+      "item3": {
+        "feedback": "Danylo es un experto total. Nos ayudó a migrar nuestro sistema de ventas sin ninguna interrupción. Su atención al detalle y capacidad técnica son sobresalientes. Muy profesional en todo momento."
+      },
+      "item4": {
+        "feedback": "Gracias por tu compromiso, logramos concretar un proyecto retador con alta complejidad de forma satisfactoria. Su capacidad para resolver problemas técnicos difíciles fue clave para nuestro éxito."
+      },
+      "item5": {
+        "feedback": "¡Increíble! Danylo ayudó a escalar nuestra operación de comercio electrónico con automatizaciones personalizadas. El retorno de la inversión fue inmediato. Lo recomiendo encarecidamente para cualquier proyecto complejo."
+      },
+      "item6": {
+        "feedback": "Trabajar con Danylo ha sido una experiencia excelente. Finalizó la fase del proyecto con gran eficiencia y dedicación. Es una persona muy amable, comprensiva y siempre dispuesta a guiarte en cada paso. Su enfoque resolutivo es inigualable."
+      },
+      "item7": {
+        "feedback": "Danylo superó todas nuestras expectativas. Resolvió una integración de API compleja en tiempo récord. Altamente recomendado por su liderazgo técnico y honestidad en todo el proceso."
+      },
+      "item8": {
+        "feedback": "Un profesional de primer nivel. Su capacidad para gestionar equipos y entregar resultados bajo presión es increíble. Implementó soluciones escalables que mejoraron drásticamente nuestro rendimiento."
+      },
+      "item9": {
+        "feedback": "Excelente experiencia. Danylo entendió perfectamente nuestras necesidades y entregó un producto final robusto y escalable. La comunicación fue fluida y siempre estuvo disponible para resolver dudas."
+      },
+      "item10": {
+        "feedback": "Excelente comunicación y entrega técnica. Danylo comprende profundamente las necesidades del negocio y las traduce en un código impecable. Es raro encontrar a alguien con tanta visión estratégica y técnica al mismo tiempo."
+      },
+      "item11": {
+        "feedback": "Danylo es mi desarrollador de confianza para construcciones complejas. Rápido, confiable y siempre sugiere mejores formas de implementar funciones. Transformó nuestro flujo de pago y aumentó las conversiones en un 25%."
+      },
+      "item12": {
+        "feedback": "El mejor desarrollador con el que he trabajado. Entrega rápida, soporte constante y un código muy limpio. Siempre está dispuesto a ayudar y encontrar la mejor solución para el cliente."
+      },
+      "item13": {
+        "feedback": "Profesionalismo impecable. Danylo no solo desarrolló el sitio, sino que también nos orientó sobre las mejores prácticas de SEO y conversión en el mercado brasileño. Muy satisfecho con el resultado."
+      },
+      "item14": {
+        "feedback": "Entrega extremadamente rápida y de alta calidad. Danylo resolvió problemas que otros desarrolladores no pudieron. Su experiencia en Shopify es evidente. Sin duda volveremos a trabajar juntos."
+      },
+      "item15": {
+        "feedback": "Gran desarrollador y estratega técnico. Gracias a Danylo logramos automatizar procesos internos que nos ahorran horas de trabajo manual cada día. Un socio tecnológico invaluable para nuestro negocio."
+      }
     }
   },
   "thankYou": {
