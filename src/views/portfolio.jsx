@@ -666,9 +666,12 @@ const Portfolio = () => {
         </Container>
       </section>
       {/* Detailed Skills Section */}
-      <h2 className="section-title text-center mb-5 reveal">{t('skills.title')}</h2>
-      <section id="skills" className="skills-section">
+      <section id="skills" className="skills-section py-5">
         <Container>
+          <div className="section-title-container text-center mb-5 reveal">
+            <h2 className="section-title">{t('skills.title')}</h2>
+            <div className="section-title-underline"></div>
+          </div>
           <Row>
             {/* Languages Column */}
             <Col lg={3} md={6} className="reveal" style={{ '--delay': 1 }}>
