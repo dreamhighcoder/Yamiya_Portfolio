@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { Navbar, Nav, Container, Row, Col, Button, ProgressBar, Badge } from 'react-bootstrap';
 import { Link } from 'react-router-dom';
 
@@ -479,7 +479,7 @@ const Portfolio = () => {
 
         /* About Section Styles */
         .about-section {
-          padding: 60px 0;
+          padding: 60px 0 20px;
           background: #fff;
         }
 
@@ -1184,6 +1184,62 @@ const Portfolio = () => {
           transform: translateZ(20px);
         }
 
+        /* Skills Section Styles */
+        .skills-section {
+          padding: 20px 0 80px;
+          background: #fff;
+          text-align: center;
+        }
+
+        .skill-category-title {
+          font-size: 2rem;
+          font-weight: 700;
+          color: #3f4d67;
+          margin-bottom: 20px;
+        }
+
+        .skill-icons-grid {
+          display: grid;
+          grid-template-columns: repeat(2, 1fr);
+          gap: 5px;
+          margin-bottom: 20px;
+          justify-items: center;
+          align-items: center;
+        }
+
+        .skill-icon-box {
+          width: 80px;
+          height: 80px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          transition: transform 0.3s ease;
+        }
+
+        .skill-icon-box:hover {
+          transform: scale(1.1);
+        }
+
+        .skill-icon-img {
+          max-width: 100%;
+          max-height: 100%;
+          object-fit: contain;
+        }
+
+        .skill-description {
+          font-size: 1rem;
+          color: #6c757d;
+          line-height: 1.6;
+          max-width: 280px;
+          margin: 0 auto;
+        }
+
+        @media (max-width: 991px) {
+          .skill-category-title {
+            margin-top: 40px;
+          }
+        }
+
         /* Footer Styles */
         .portfolio-footer {
           padding: 50px 0;
@@ -1417,6 +1473,100 @@ const Portfolio = () => {
                   </div>
                 ))}
               </div>
+            </Col>
+          </Row>
+        </Container>
+      </section>
+      {/* Detailed Skills Section */}
+      <section id="skills" className="skills-section">
+        <Container>
+          <Row>
+            {/* Languages Column */}
+            <Col lg={3} md={6} className="reveal" style={{ '--delay': 1 }}>
+              <h3 className="skill-category-title">Languages</h3>
+              <div className="skill-icons-grid">
+                <div className="skill-icon-box">
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" className="skill-icon-img" />
+                </div>
+                <div className="skill-icon-box">
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" className="skill-icon-img" />
+                </div>
+                <div className="skill-icon-box">
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++" className="skill-icon-img" />
+                </div>
+                <div className="skill-icon-box">
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JS" className="skill-icon-img" />
+                </div>
+              </div>
+              <p className="skill-description">
+                My favorite languages for systems programming, software engineering, and data analysis.
+              </p>
+            </Col>
+
+            {/* Front-End Column */}
+            <Col lg={3} md={6} className="reveal" style={{ '--delay': 2 }}>
+              <h3 className="skill-category-title">Front-End</h3>
+              <div className="skill-icons-grid">
+                <div className="skill-icon-box">
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" className="skill-icon-img" />
+                </div>
+                <div className="skill-icon-box">
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" alt="Bootstrap" className="skill-icon-img" />
+                </div>
+                <div className="skill-icon-box">
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" className="skill-icon-img" />
+                </div>
+                <div className="skill-icon-box">
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" className="skill-icon-img" />
+                </div>
+              </div>
+              <p className="skill-description">
+                My preferred technologies for front-end web development and component design.
+              </p>
+            </Col>
+
+            {/* Back-End Column */}
+            <Col lg={3} md={6} className="reveal" style={{ '--delay': 3 }}>
+              <h3 className="skill-category-title">Back-End</h3>
+              <div className="skill-icons-grid">
+                <div className="skill-icon-box">
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" className="skill-icon-img" />
+                </div>
+                <div className="skill-icon-box">
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" alt="Express" className="skill-icon-img" style={{ filter: 'invert(0.5)' }} />
+                </div>
+                <div className="skill-icon-box">
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB" className="skill-icon-img" />
+                </div>
+                <div className="skill-icon-box">
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" className="skill-icon-img" />
+                </div>
+              </div>
+              <p className="skill-description">
+                My preferred technologies for back-end web programming and database architecture.
+              </p>
+            </Col>
+
+            {/* Tools Column */}
+            <Col lg={3} md={6} className="reveal" style={{ '--delay': 4 }}>
+              <h3 className="skill-category-title">Tools</h3>
+              <div className="skill-icons-grid">
+                <div className="skill-icon-box">
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" className="skill-icon-img" />
+                </div>
+                <div className="skill-icon-box">
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code" className="skill-icon-img" />
+                </div>
+                <div className="skill-icon-box">
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" className="skill-icon-img" style={{ filter: 'invert(0.2)' }} />
+                </div>
+                <div className="skill-icon-box">
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" className="skill-icon-img" />
+                </div>
+              </div>
+              <p className="skill-description">
+                My favorite tools for version control, code editing, and container orchestration.
+              </p>
             </Col>
           </Row>
         </Container>
