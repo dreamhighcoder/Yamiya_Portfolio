@@ -1468,13 +1468,14 @@ const Portfolio = () => {
 
         .slider-container {
           display: flex;
-          width: 200%; /* Enough to hold two sets of images for infinite loop */
+          width: 266.67%; /* Adjusted for smaller image width (100% / 15% * 2) */
           animation: slide 10s linear infinite;
         }
 
         .slider-item {
-          flex: 0 0 20%; /* 5 images in one view (100% / 5 = 20%) */
+          flex: 0 0 15%; /* Smaller width for images */
           padding: 0 10px;
+          max-width: 400px;
         }
 
         .slider-card {
@@ -1484,6 +1485,7 @@ const Portfolio = () => {
           box-shadow: 0 5px 15px rgba(0,0,0,0.1);
           background: #fff;
           transition: transform 0.3s ease;
+          margin: 0 auto;
         }
 
         .slider-card:hover {
@@ -1514,11 +1516,12 @@ const Portfolio = () => {
             margin-bottom: 30px;
           }
           .slider-item {
-            flex: 0 0 33.33%; /* 3 images on tablet */
+            flex: 0 0 25%; /* Smaller width on tablet */
             padding: 0 8px;
+            max-width: 360px;
           }
           .slider-container {
-            width: 333.33%;
+            width: 400%; /* Adjusted for smaller width */
           }
           .slider-card {
             height: 180px;
@@ -1540,11 +1543,12 @@ const Portfolio = () => {
             padding: 0 15px;
           }
           .slider-item {
-            flex: 0 0 40%; /* 2.5 images on medium mobile */
+            flex: 0 0 35%; /* Smaller width on medium mobile */
             padding: 0 6px;
+            max-width: 320px;
           }
           .slider-container {
-            width: 500%;
+            width: 571.43%; /* Adjusted for smaller width */
           }
           .slider-card {
             height: 160px;
@@ -1566,11 +1570,12 @@ const Portfolio = () => {
             padding: 0 10px;
           }
           .slider-item {
-            flex: 0 0 50%; /* 2 images on mobile */
+            flex: 0 0 45%; /* Smaller width on mobile */
             padding: 0 5px;
+            max-width: 280px;
           }
           .slider-container {
-            width: 500%;
+            width: 444.44%; /* Adjusted for smaller width */
           }
           .slider-card {
             height: 140px;
@@ -2194,7 +2199,7 @@ const Portfolio = () => {
 
         /* Footer Styles */
         .portfolio-footer {
-          padding: 50px 0;
+          padding: 25px 0;
           background: #1a202c;
           border-top: 4px solid transparent;
           border-image: linear-gradient(to right, #1dc4e9, #a389d4);
@@ -2205,8 +2210,8 @@ const Portfolio = () => {
 
         .footer-logo {
           font-weight: 800;
-          font-size: 1.5rem;
-          margin-bottom: 15px;
+          font-size: 1.25rem;
+          margin-bottom: 8px;
           display: block;
           background: linear-gradient(to right, #1dc4e9, #a389d4);
           -webkit-background-clip: text;
@@ -2216,9 +2221,35 @@ const Portfolio = () => {
 
         .footer-copyright {
           color: #a0aec0;
-          font-size: 0.95rem;
+          font-size: 0.85rem;
           margin-bottom: 0;
           font-weight: 500;
+        }
+
+        @media (max-width: 767px) {
+          .portfolio-footer {
+            padding: 20px 0;
+          }
+          .footer-logo {
+            font-size: 1.1rem;
+            margin-bottom: 6px;
+          }
+          .footer-copyright {
+            font-size: 0.8rem;
+          }
+        }
+
+        @media (max-width: 575px) {
+          .portfolio-footer {
+            padding: 15px 0;
+          }
+          .footer-logo {
+            font-size: 1rem;
+            margin-bottom: 5px;
+          }
+          .footer-copyright {
+            font-size: 0.75rem;
+          }
         }
 
         /* Cursor Swirl Effect */
