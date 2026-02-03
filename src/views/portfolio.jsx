@@ -2083,6 +2083,122 @@ const Portfolio = () => {
           transform: translateZ(20px);
         }
 
+        @media (max-width: 991px) {
+          .thank-you-section {
+            padding: 20px 0 80px;
+          }
+          .thank-you-card {
+            max-width: 90%;
+            padding: 35px;
+            border-radius: 18px;
+          }
+          .thank-you-img {
+            width: 180px;
+            height: 180px;
+            margin-bottom: 25px;
+            border-width: 7px;
+          }
+          .thank-you-title {
+            font-size: 2.2rem;
+            margin-bottom: 18px;
+          }
+          .thank-you-message {
+            font-size: 1.1rem;
+            line-height: 1.7;
+          }
+          .flower {
+            font-size: 20px;
+          }
+        }
+
+        @media (max-width: 767px) {
+          .thank-you-section {
+            padding: 20px 0 60px;
+          }
+          .thank-you-card {
+            max-width: 95%;
+            padding: 30px 25px;
+            border-radius: 15px;
+          }
+          .thank-you-card:hover {
+            transform: rotateX(3deg) rotateY(3deg) scale(1.01);
+          }
+          .thank-you-img {
+            width: 150px;
+            height: 150px;
+            margin-bottom: 20px;
+            border-width: 6px;
+          }
+          .thank-you-card:hover .thank-you-img {
+            transform: translateZ(60px) scale(1.08);
+          }
+          .thank-you-title {
+            font-size: 1.9rem;
+            margin-bottom: 15px;
+          }
+          .thank-you-message {
+            font-size: 1rem;
+            line-height: 1.7;
+            padding: 0 10px;
+          }
+          .flower {
+            font-size: 18px;
+          }
+        }
+
+        @media (max-width: 575px) {
+          .thank-you-section {
+            padding: 15px 0 50px;
+          }
+          .thank-you-card {
+            max-width: 100%;
+            padding: 25px 20px;
+            border-radius: 12px;
+            margin: 0 15px;
+          }
+          .thank-you-card:hover {
+            transform: rotateX(2deg) rotateY(2deg) scale(1.01);
+          }
+          .thank-you-img {
+            width: 120px;
+            height: 120px;
+            margin-bottom: 18px;
+            border-width: 5px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+          }
+          .thank-you-card:hover .thank-you-img {
+            transform: translateZ(50px) scale(1.05);
+          }
+          .thank-you-title {
+            font-size: 1.6rem;
+            margin-bottom: 12px;
+          }
+          .thank-you-message {
+            font-size: 0.95rem;
+            line-height: 1.6;
+            padding: 0 5px;
+          }
+          .flower {
+            font-size: 16px;
+          }
+          @keyframes fall {
+            0% {
+              transform: translateY(0) translateX(0) rotate(0deg);
+              opacity: 0;
+            }
+            10% {
+              opacity: 1;
+            }
+            90% {
+              opacity: 1;
+            }
+            100% {
+              transform: translateY(800px) translateX(80px) rotate(360deg);
+              opacity: 0;
+            }
+          }
+        }
+
         /* Skills Section Styles */
         .skills-section {
           padding: 20px 0 80px;
