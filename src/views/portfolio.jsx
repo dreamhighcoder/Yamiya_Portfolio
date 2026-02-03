@@ -104,7 +104,7 @@ const Portfolio = () => {
 
     const handleClick = (e) => {
       const clickId = Date.now();
-      const newRipples = [1, 2, 3].map((ring) => ({
+      const newRipples = [1, 2].map((ring) => ({
         id: `${clickId}-${ring}`,
         x: e.clientX,
         y: e.clientY,
@@ -1410,8 +1410,7 @@ const Portfolio = () => {
         }
 
         .ripple-ring-1 { border-color: #1dc4e9; animation-delay: 0s; }
-        .ripple-ring-2 { border-color: #a389d4; animation-delay: 0.2s; border-width: 1px; }
-        .ripple-ring-3 { border-color: #f4ab55; animation-delay: 0.4s; border-width: 0.5px; }
+        .ripple-ring-2 { border-color: #f4ab55; animation-delay: 0.4s; border-width: 0.5px; }
 
         @keyframes rippleEffect {
           0% {
