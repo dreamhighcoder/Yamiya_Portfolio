@@ -5,6 +5,7 @@ import './index.scss';
 
 // project-imports
 import App from './App';
+import './i18n';
 
 import '@fontsource/open-sans/300.css';
 import '@fontsource/open-sans/400.css';

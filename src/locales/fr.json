@@ -1,0 +1,216 @@
+{
+  "nav": {
+    "about": "À propos",
+    "workHistory": "Parcours",
+    "experience": "Expérience",
+    "projects": "Projets",
+    "reviews": "Avis"
+  },
+  "hero": {
+    "hello": "Bonjour, je suis Danylo Khrystych",
+    "role": "Ingénieur Full Stack",
+    "aboutMe": "À propos de moi"
+  },
+  "about": {
+    "title": "Qui suis-je ?",
+    "subHeading": "Je suis Danylo, Ingénieur Full Stack & Leader d'Équipe",
+    "p1": "Je suis Danylo, un développeur Full Stack Senior et Lead Technique basé au Japon, avec plus de 7 ans d'expérience professionnelle dans la livraison de solutions numériques évolutives et de qualité production pour des clients mondiaux.",
+    "p2": "Je travaille non seulement en tant qu'ingénieur individuel mais aussi en tant que leader d'une petite équipe de développement hautement spécialisée, comprenant des chefs de projet, des designers, des spécialistes en IA, des développeurs front-end et back-end, des ingénieurs mobiles et des experts en e-commerce. Cette structure me permet de livrer des solutions de bout en bout avec une qualité de niveau entreprise, une communication claire et une exécution prévisible.",
+    "p3": "Mon objectif est de bâtir des partenariats à long terme plutôt que des missions ponctuelles. Je collabore étroitement avec les clients en tant que partenaire technologique, alignant les décisions techniques sur les objectifs commerciaux pour construire des systèmes fiables, maintenables et prêts à évoluer.",
+    "p4": "J'ai mené à bien plus de 300 projets au Japon et dans la région Asie-Pacifique, ainsi que de nombreux projets à travers l'Amérique latine et l'Europe. Grâce à mon expérience pratique, j'ai développé une profonde connaissance des projets transfrontaliers, des environnements multilingues et des exigences commerciales régionales, y compris les marchés hispanophones et lusophones tels que le Brésil, le Mexique, l'Argentine, le Chili, l'Uruguay et l'Espagne.",
+    "p5": "Pour accélérer la validation et réduire les risques du projet, je peux livrer un prototype fonctionnel ou un MVP en 48 heures, permettant aux clients de tester des hypothèses, de recueillir des commentaires et de prendre des décisions éclairées tôt dans le cycle de développement.",
+    "p6": "Après le lancement, je fournis un support technique continu, une surveillance et une optimisation, garantissant la stabilité à long terme, l'amélioration continue et une évolution fluide du système à mesure que les besoins de l'entreprise augmentent.",
+    "p7": "Si vous recherchez un développeur senior et un partenaire technique qui dirige une équipe compétente, livre des prototypes rapides, garantit une fiabilité de niveau production et fournit un support continu au-delà du lancement, je serais ravi de discuter de la manière dont nous pouvons travailler ensemble."
+  },
+  "skills": {
+    "title": "Expertise Technique",
+    "languages": "Langages",
+    "languagesDesc": "Mes langages préférés pour la programmation système, l'ingénierie logicielle et l'analyse de données.",
+    "frontEnd": "Front-End",
+    "frontEndDesc": "Mes technologies préférées pour le développement web front-end et la conception de composants.",
+    "backEnd": "Back-End",
+    "backEndDesc": "Mes technologies préférées pour la programmation web back-end et l'architecture de bases de données.",
+    "tools": "Outils",
+    "toolsDesc": "Mes outils préférés pour le contrôle de version, l'édition de code et l'orchestration de conteneurs.",
+    "techStack": {
+      "fullStack": {
+        "name": "Full Stack & Architecture Web",
+        "subs": "Node.js, React, Next.js, Laravel, Inertia.js, API REST et GraphQL, Conception de Systèmes Évolutifs"
+      },
+      "ai": {
+        "name": "IA, LLMs & Automatisation",
+        "subs": "OpenAI GPT, Hugging Face, LangChain, Rasa, Chatbots IA, Automatisation de Workflow"
+      },
+      "ecommerce": {
+        "name": "E-commerce & Shopify",
+        "subs": "Shopify Plus, Architecture Liquid, Thèmes Personnalisés, Intégrations d'Apps, Optimisation des Paiements"
+      },
+      "crm": {
+        "name": "Systèmes CRM & ERP",
+        "subs": "Odoo (Modules Personnalisés), SuiteCRM, Zoho CRM, Automatisation des Processus Métiers"
+      },
+      "mvp": {
+        "name": "MVP Rapide & Développement",
+        "subs": "Lovable, Cursor, Claude, GitHub Copilot, Prototypage Rapide & Livraison de MVP"
+      },
+      "backend": {
+        "name": "Backend & Données",
+        "subs": "Python, FastAPI, Flask, PostgreSQL, MongoDB, MySQL, Redis, Firebase"
+      },
+      "cloud": {
+        "name": "Cloud & Infrastructure",
+        "subs": "AWS, GCP, Docker, Kubernetes, Pipelines CI/CD, Déploiement en Production"
+      },
+      "automation": {
+        "name": "Automatisation & Intégrations",
+        "subs": "n8n, Zapier, Make, Voiceflow, Intégrations API, Orchestration de Systèmes"
+      },
+      "scraping": {
+        "name": "Données & Scraping",
+        "subs": "Scraping basé sur Python, Playwright, Selenium, BeautifulSoup, Pipelines de Données, Workflows ML"
+      }
+    }
+  },
+  "workHistory": {
+    "title": "Parcours & Impact",
+    "text": "J'ai mené à bien plus de 300 projets au Japon et dans la région Asie-Pacifique, ainsi que de nombreux projets en Amérique latine et en Europe. Grâce à mon expérience pratique, j'ai développé une compréhension approfondie des projets internationaux, des environnements multilingues et des exigences commerciales régionales, y compris les marchés hispanophones et lusophones tels que le Brésil, le Mexique, l'Argentine, le Chili, l'Uruguay et l'Espagne.",
+    "highlight": "Dans des projets récents, j'ai repensé les flux de vente et les systèmes d'automatisation de l'e-commerce qui génèrent désormais plus de <1> 35 000 $ de revenus mensuels</1>, optimisé la logique de paiement et les performances pour augmenter considérablement les taux de conversion sans dépenses publicitaires supplémentaires, et mis en œuvre des systèmes de support client et d'automatisation basés sur l'IA qui ont amélioré l'efficacité opérationnelle de plus de <3>120 %</3>.",
+    "footer": "Ces solutions ont réduit la charge de travail interne, diminué les temps de réponse et amélioré la qualité de la communication pour les clients finaux et les parties prenantes de l'entreprise.",
+    "webDev": "Développement de Sites Web",
+    "storeDev": "Développement de Boutiques en Ligne",
+    "customers": "Clients Satisfaits",
+    "countries": "Pays Couverts"
+  },
+  "experience": {
+    "title": "Mon Expérience Professionnelle",
+    "subtitle": "Voici ce que j'ai fait avant de devenir indépendant",
+    "item1": {
+      "company": "Japon (CrowdWorks)",
+      "date": "Avr 2015 – Mar 2018",
+      "role": "Développeur Frontend",
+      "desc": "Livraison de frontends web responsifs et prêts pour la production pour des clients japonais, en se concentrant sur une interface utilisateur propre, l'ergonomie et un code basé sur des composants maintenables."
+    },
+    "item2": {
+      "company": "Asie du Sud-Est",
+      "date": "Mar 2018 – Sep 2019",
+      "role": "Développeur Full Stack",
+      "desc": "Conception et déploiement d'applications web de bout en bout sur les couches frontend, backend et base de données, en soutenant des parties prenantes multilingues et des exigences spécifiques à la région."
+    },
+    "item3": {
+      "company": "Global (Upwork, Workana)",
+      "date": "Oct 2019 – Présent",
+      "role": "Développeur Full Stack Senior · Lead Technique",
+      "desc": "Direction de livraisons internationales pour des clients en APAC, Amérique latine et Europe, de l'architecture aux opérations de production ; focus sur les systèmes évolutifs, l'automatisation, la performance et la haute disponibilité."
+    }
+  },
+  "showcase": {
+    "title": "Vitrine de Projets",
+    "subtitle": "Points forts visuels de mon parcours de développement"
+  },
+  "projects": {
+    "title": "Sélection de Projets",
+    "subtitle": "Une collection de mes travaux récents à travers le monde",
+    "viewDetails": "Voir les Détails",
+    "project1": {
+      "title": "Site de vente de produits pour animaux (Japon)",
+      "description": "Une plateforme e-commerce spécialisée pour les fournitures d'animaux au Japon, offrant une mise en page épurée et une expérience d'achat fluide avec solutions de paiement intégrées."
+    },
+    "project2": {
+      "title": "Headless Sofapie, centre de vente de cosmétiques (Japon)",
+      "description": "Une solution moderne de commerce headless pour les cosmétiques de luxe au Japon, conçue pour la performance et une UX supérieure utilisant des technologies frontend de pointe."
+    },
+    "project3": {
+      "title": "Concours de Qualité du Cacao et du Chocolat (Colombie)",
+      "description": "Un système robuste de gestion et de notation pour les concours internationaux de qualité du cacao en Colombie, facilitant des processus de jugement équitables et transparents."
+    },
+    "project4": {
+      "title": "Site de dropshipping d'électronique (Brésil)",
+      "description": "Une boutique de dropshipping à haute conversion pour l'électronique au Brésil, optimisée pour les méthodes de paiement locales et les utilisateurs mobiles pour maximiser les ventes et l'engagement."
+    },
+    "project5": {
+      "title": "WordPress, billetterie (Argentine)",
+      "description": "Un système complet de billetterie et de gestion d'événements pour des événements majeurs en Argentine, conçu pour gérer des ventes à fort trafic et une validation en temps réel."
+    },
+    "project6": {
+      "title": "Tableau de bord d'Analyse Financière (États-Unis)",
+      "description": "Un tableau de bord interactif pour le suivi financier en temps réel et la visualisation de données pour les marchés basés aux États-Unis, offrant des perspectives approfondies via des graphiques avancés."
+    },
+    "project7": {
+      "title": "Magasin de Vêtements pour Femmes (Mexique)",
+      "description": "Une destination e-commerce de haute couture pour les vêtements féminins au Mexique, avec une interface d'achat sophistiquée et un entonnoir de conversion optimisé."
+    },
+    "project8": {
+      "title": "Solistra - Stronger Together (Hong Kong)",
+      "description": "Bâtir des partenariats durables pour le succès du développement international. Une plateforme d'entreprise professionnelle conçue pour présenter des collaborations mondiales stratégiques."
+    }
+  },
+  "reviews": {
+    "title": "Avis Clients sur <1/>",
+    "subtitle": "Retours de mes partenaires mondiaux, avec un accent particulier sur les réussites en <1>Amérique latine</1>.",
+    "nationalities": {
+      "Brazil": "Brésil",
+      "Argentina": "Argentine",
+      "Mexico": "Mexique",
+      "Colombia": "Colombie",
+      "Uruguay": "Uruguay",
+      "Chile": "Chili",
+      "Spain": "Espagne",
+      "Portugal": "Portugal",
+      "United States": "États-Unis"
+    },
+    "items": {
+      "item1": {
+        "feedback": "Excellent professionnel ! Danylo a été extrêmement patient et serviable tout au long du processus, en particulier lorsque nous avons dû apporter des modifications à la liste des produits. Il a tout livré à temps, avec une haute qualité, et a fait preuve d'une grande connaissance technique de Shopify et DSers."
+      },
+      "item2": {
+        "feedback": "Danylo était toujours disponible, super attentif et proactif tout au long du processus. Il a livré un travail estimé à 7 jours en seulement 2, avec une qualité impeccable et une communication constante. Il s'est vraiment démarqué par son professionnalisme et son engagement."
+      },
+      "item3": {
+        "feedback": "Danylo est un expert total. Il nous a aidés à migrer notre système de vente sans aucune interruption. Son attention aux détails et sa capacité technique sont remarquables. Très professionnel en tout temps."
+      },
+      "item4": {
+        "feedback": "Merci pour votre engagement, nous avons réussi à mener à bien un projet stimulant d'une grande complexité de manière satisfaisante. Sa capacité à résoudre des problèmes techniques difficiles a été la clé de notre succès."
+      },
+      "item5": {
+        "feedback": "Incroyable ! Danylo a aidé à mettre à l'échelle notre opération e-commerce avec des automatisations personnalisées. Le retour sur investissement a été immédiat. Je le recommande vivement pour tout projet complexe."
+      },
+      "item6": {
+        "feedback": "Travailler avec Danylo a été une excellente expérience. Il a terminé la phase du projet avec une grande efficacité et dévouement. C'est une personne très aimable, compréhensive et toujours prête à vous guider à chaque étape. Son approche résolutive est inégalée."
+      },
+      "item7": {
+        "feedback": "Danylo a dépassé toutes nos attentes. Il a résolu une intégration d'API complexe en un temps record. Hautement recommandé pour son leadership technique et son honnêteté tout au long du processus."
+      },
+      "item8": {
+        "feedback": "Un professionnel de premier ordre. Sa capacité à gérer des équipes et à obtenir des résultats sous pression est incroyable. Il a mis en œuvre des solutions évolutives qui ont considérablement amélioré nos performances."
+      },
+      "item9": {
+        "feedback": "Excellente expérience. Danylo a parfaitement compris nos besoins et a livré un produit final robuste et évolutif. La communication était fluide et il était toujours disponible pour résoudre les doutes."
+      },
+      "item10": {
+        "feedback": "Excellente communication et livraison technique. Danylo comprend profondément les besoins de l'entreprise et les traduit en un code impeccable. Il est rare de trouver quelqu'un avec une vision aussi stratégique et technique à la fois."
+      },
+      "item11": {
+        "feedback": "Danylo est mon développeur de référence pour les constructions complexes. Rapide, fiable et suggère toujours de meilleures façons d'implémenter des fonctionnalités. Il a transformé notre flux de paiement et augmenté les conversions de 25 %."
+      },
+      "item12": {
+        "feedback": "Le meilleur développeur avec lequel j'ai travaillé. Livraison rapide, support constant et un code très propre. Il est toujours prêt à aider et à trouver la meilleure solution pour le client."
+      },
+      "item13": {
+        "feedback": "Professionnalisme impeccable. Danylo a non seulement développé le site mais nous a également guidés sur les meilleures pratiques de SEO et de conversion sur le marché brésilien. Très satisfait du résultat."
+      },
+      "item14": {
+        "feedback": "Livraison extrêmement rapide et de haute qualité. Danylo a résolu des problèmes que d'autres développeurs n'ont pas pu résoudre. Son expertise sur Shopify est évidente. Nous travaillerons certainement à nouveau ensemble."
+      },
+      "item15": {
+        "feedback": "Excellent développeur et stratège technique. Grâce à Danylo, nous avons réussi à automatiser des processus internes qui nous font gagner des heures de travail manuel chaque jour. Un partenaire technologique inestimable pour notre entreprise."
+      }
+    }
+  },
+  "thankYou": {
+    "title": "Merci !",
+    "message": "Merci d'avoir visité mon portfolio. J'apprécie sincèrement votre temps et votre intérêt pour mon travail. Que vous recherchiez un partenaire technique ou que vous soyez simplement en train d'explorer, j'espère que vous avez trouvé de l'inspiration ici. Au plaisir de peut-être travailler ensemble !"
+  },
+  "footer": {
+    "copyright": "© 2023 Tous droits réservés. Conçu avec précision et passion."
+  }
+}
