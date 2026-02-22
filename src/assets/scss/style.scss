@@ -77,22 +77,9 @@ File: style.css
 @import 'themes/generic';
 @import 'themes/general';
 
-// Layouts
-@import 'themes/layouts/pc-sidebar';
-@import 'themes/layouts/pc-header';
-@import 'themes/layouts/pc-footer';
-@import 'themes/layouts/pc-common';
-
 // Components
-@import 'themes/components/avatar';
 @import 'themes/components/badge';
 @import 'themes/components/button';
 @import 'themes/components/dropdown';
 @import 'themes/components/card';
 @import 'themes/components/progress';
-@import 'themes/components/table';
-@import 'themes/components/form';
-@import 'themes/components/widget';
-
-// pages
-@import 'themes/pages/authentication';
