@@ -7,20 +7,18 @@
     "reviews": "Bewertungen"
   },
   "hero": {
-    "hello": "Hallo, ich bin Danylo Khrystych",
-    "role": "Full Stack Engineer",
+    "hello": "Hallo, ich bin Yamiya Ren",
+    "role": "Senior Full-Stack Entwickler",
     "aboutMe": "Über mich"
   },
   "about": {
     "title": "Wer bin ich?",
-    "subHeading": "Ich bin Danylo, Full Stack Engineer & Teamleiter",
-    "p1": "Ich bin Danylo, ein Senior Full Stack Entwickler und technischer Leiter mit Sitz in Japan, mit über 7 Jahren Berufserfahrung in der Bereitstellung skalierbarer, produktionsreifer digitaler Lösungen für globale Kunden.",
-    "p2": "Ich arbeite nicht nur als einzelner Ingenieur, sondern als Leiter eines kleinen, hochspezialisierten Entwicklungsteams, bestehend aus Projektmanagern, Designern, KI-Spezialisten, Front-End- und Back-End-Entwicklern, Mobile-Ingenieuren und E-Commerce-Experten. Diese Struktur ermöglicht es mir, End-to-End-Lösungen in Unternehmensqualität, mit klarer Kommunikation und berechenbarer Ausführung zu liefern.",
-    "p3": "Mein Fokus liegt auf langfristigen Partnerschaften statt auf kurzfristigen, einmaligen Aufgaben. Ich arbeite eng mit Kunden als Technologiepartner zusammen und richte technische Entscheidungen an den Geschäftszielen aus, um Systeme zu bauen, die zuverlässig, wartbar und skalierbar sind.",
-    "p4": "Ich habe erfolgreich über 300 Projekte in Japan und im asiatisch-pazifischen Raum sowie zahlreiche Projekte in ganz Lateinamerika und Europa abgeschlossen. Durch praktische Erfahrung habe ich eine tiefe Vertrautheit mit grenzüberschreitenden Projekten, mehrsprachigen Umgebungen und regionalen Geschäftsanforderungen entwickelt, einschließlich spanisch- und portugiesischsprachiger Märkte wie Brasilien, Mexiko, Argentinien, Chile, Uruguay und Spanien.",
-    "p5": "Um die Validierung zu beschleunigen und das Projektrisiko zu verringern, kann ich innerhalb von 48 Stunden einen funktionierenden Prototyp oder MVP liefern, sodass Kunden Annahmen testen, Feedback einholen und frühzeitig im Entwicklungszyklus fundierte Entscheidungen treffen können.",
-    "p6": "Nach dem Start biete ich fortlaufenden technischen Support, Überwachung und Optimierung an, um langfristige Stabilität, kontinuierliche Verbesserung und eine reibungslose Systementwicklung bei wachsenden Geschäftsanforderungen zu gewährleisten.",
-    "p7": "Wenn Sie nach einem Senior-Entwickler und technischen Partner suchen, der ein fähiges Team leitet, schnelle Prototypen liefert, Zuverlässigkeit auf Produktionsniveau garantiert und fortlaufenden Support über den Start hinaus bietet, würde ich mich freuen zu besprechen, wie wir zusammenarbeiten können."
+    "subHeading": "Ich bin Yamiya Ren, Senior Full-Stack Entwickler",
+    "p1": "Hallo, ich bin Yamiya Ren. Ich arbeite mit SaaS-Gründern und wachsenden Produktteams zusammen, die bereits Nutzer haben, aber mit langsamer Entwicklung, instabilen Funktionen oder schwer wartbarem Code zu kämpfen haben.",
+    "p2": "Mein Fokus ist einfach: Ich helfe Teams dabei, komplexe Web- und Mobile-Anwendungen in saubere, zuverlässige Systeme umzuwandeln, die einfacher zu skalieren und einfacher zu verwalten sind. Ich steige in der Regel ein, wenn die Auslieferung von Funktionen zu lange dauert, die Performance zum Problem wird oder die Codebasis das Geschäft ausbremst.",
+    "p3": "Ich habe 7 Jahre Erfahrung im Aufbau und in der Wartung von SaaS-Plattformen mit dem MERN Stack und Next.js, sowie zusätzliche Arbeit an mobilen Apps und KI-gestützten Funktionen. Kunden schätzen meine klare Kommunikation, verlässliche Lieferung und meinen ruhigen Ansatz bei der Problemlösung. Mir ist es wichtig, Code zu schreiben, den andere Entwickler auch noch lange nach meinem Weggang verstehen und warten können.",
+    "p4": "Ich bin gut geeignet für Teams, die einen langfristigen technischen Partner und klare Verantwortlichkeiten suchen. Ich bin nicht geeignet für übereilte MVPs, unklare Anforderungen oder Projekte ohne ein echtes Produktziel.",
+    "p5": "Wenn Sie nach stetigem Fortschritt, ehrlichem Feedback und einem Entwickler suchen, der Ihr Produkt wie ein geschäftliches Gut behandelt, würde ich mich freuen, mit Ihnen zu sprechen."
   },
   "skills": {
     "title": "Technische Expertise",
@@ -34,46 +32,42 @@
     "toolsDesc": "Meine bevorzugten Werkzeuge für Versionskontrolle, Codebearbeitung und Container-Orchestrierung.",
     "techStack": {
       "fullStack": {
-        "name": "Full Stack & Web-Architektur",
-        "subs": "Node.js, React, Next.js, Laravel, Inertia.js, REST und GraphQL APIs, Skalierbares Systemdesign"
+        "name": "MERN Stack SaaS-Entwicklung",
+        "subs": "MongoDB, Express, React, Node.js, SaaS-Architektur, Skalierbares Systemdesign"
       },
       "ai": {
-        "name": "KI, LLMs & Automatisierung",
-        "subs": "OpenAI GPT, Hugging Face, LangChain, Rasa, KI-Chatbots, Workflow-Automatisierung"
+        "name": "Next.js Performance-Optimierung & SSR",
+        "subs": "Next.js, SSR, SSG, ISR, Performance-Tuning, SEO-Optimierung"
       },
       "ecommerce": {
-        "name": "E-Commerce & Shopify",
-        "subs": "Shopify Plus, Liquid Architektur, Eigene Themes, App-Integrationen, Zahlungsoptimierung"
+        "name": "SaaS-Funktionsentwicklung & Refactoring",
+        "subs": "Funktionsdesign, Code-Refactoring, Reduktion technischer Schulden, SaaS-Plattformen"
       },
       "crm": {
-        "name": "CRM & ERP Systeme",
-        "subs": "Odoo (Eigene Module), SuiteCRM, Zoho CRM, Geschäftsprozessautomatisierung"
+        "name": "REST & GraphQL API-Design",
+        "subs": "REST APIs, GraphQL, API-Architektur, Swagger, Postman, API-Sicherheit"
       },
       "mvp": {
-        "name": "Schnelle MVP & Entwicklung",
-        "subs": "Lovable, Cursor, Claude, GitHub Copilot, Schnelles Prototyping & MVP Lieferung"
+        "name": "React Native Mobile-App-Entwicklung",
+        "subs": "React Native, iOS, Android, Mobile UI, Expo, Plattformübergreifende Apps"
       },
       "backend": {
-        "name": "Backend & Daten",
-        "subs": "Python, FastAPI, Flask, PostgreSQL, MongoDB, MySQL, Redis, Firebase"
+        "name": "Flutter Plattformübergreifende Anwendungen",
+        "subs": "Flutter, Dart, Material Design, Plattformübergreifende Entwicklung, Mobile & Web"
       },
       "cloud": {
-        "name": "Cloud & Infrastruktur",
-        "subs": "AWS, GCP, Docker, Kubernetes, CI/CD Pipelines, Produktions-Deployment"
+        "name": "Angular & Vue Legacy-App-Wartung",
+        "subs": "Angular, Vue.js, Legacy-Migration, Code-Modernisierung, App-Wartung"
       },
       "automation": {
-        "name": "Automatisierung & Integrationen",
-        "subs": "n8n, Zapier, Make, Voiceflow, API-Integrationen, Systemorchestrierung"
-      },
-      "scraping": {
-        "name": "Daten & Scraping",
-        "subs": "Python-basiertes Scraping, Playwright, Selenium, BeautifulSoup, Daten-Pipelines, ML-Workflows"
+        "name": "KI-API-Integration für Web- & Mobile-Apps",
+        "subs": "OpenAI API, KI-Integration, Chatbots, ML APIs, Workflow-Automatisierung"
       }
     }
   },
   "workHistory": {
     "title": "Werdegang & Wirkung",
-    "text": "Ich habe erfolgreich über 300 Projekte in Japan und im asiatisch-pazifischen Raum sowie zahlreiche Projekte in Lateinamerika und Europa abgeschlossen. Durch praktische Erfahrung habe ich ein tiefes Verständnis für internationale Projekte, mehrsprachige Umgebungen und regionale Geschäftsanforderungen entwickelt, einschließlich spanisch- und portugiesischsprachiger Märkte wie Brasilien, Mexiko, Argentinien, Chile, Uruguay und Spanien.",
+    "text": "Mit 7 Jahren praktischer Erfahrung habe ich SaaS-Plattformen für abonnementbasierte Unternehmen aufgebaut und gewartet, große React-Anwendungen zu Next.js migriert für bessere Performance und SEO, und KI-gestützte Funktionen integriert, um Datenverarbeitung und Nutzer-Workflows zu automatisieren. Ich arbeite eng mit Gründern und Produktmanagern zusammen, um saubere, zuverlässige Systeme zu liefern.",
     "highlight": "In jüngsten Projekten habe ich Verkaufsabläufe und E-Commerce-Automatisierungssysteme neu gestaltet, die nun monatliche Einnahmen von über <1> 35.000 $</1> generieren, die Checkout-Logik und Performance optimiert, um die Konversionsraten ohne zusätzliche Werbeausgaben deutlich zu erhöhen, und KI-basierte Kundensupport- und Automatisierungssysteme implementiert, die die betriebliche Effizienz um über <3>120 %</3> verbesserten.",
     "footer": "Diese Lösungen reduzierten die interne Arbeitsbelastung, verkürzten die Reaktionszeiten und verbesserten die Qualität der Kommunikation sowohl für Endkunden als auch für Stakeholder des Unternehmens.",
     "webDev": "Webseitenentwicklung",
@@ -83,24 +77,24 @@
   },
   "experience": {
     "title": "Meine Arbeitserfahrung",
-    "subtitle": "Was ich vor meiner Zeit als Freelancer gemacht habe",
+    "subtitle": "Mein beruflicher Werdegang in der Softwareentwicklung",
     "item1": {
-      "company": "Japan (CrowdWorks)",
-      "date": "Apr 2015 – Mär 2018",
-      "role": "Frontend-Entwickler",
-      "desc": "Bereitstellung von responsiven, produktionsreifen Web-Frontends für japanische Kunden, mit Fokus auf sauberer UI-Implementierung, Benutzerfreundlichkeit und wartbarem, komponentenbasiertem Code."
+      "company": "TechWave Solutions – Yokohama, Japan",
+      "date": "Apr 2021 – Okt 2025",
+      "role": "Senior Full-Stack Entwickler",
+      "desc": "Aufbau und Wartung von SaaS-Plattformen für abonnementbasierte Unternehmen. Migration großer React-Anwendungen zu Next.js für bessere Performance und SEO. Integration KI-gestützter Funktionen zur Automatisierung von Datenverarbeitung und Nutzer-Workflows. Direkte Zusammenarbeit mit Gründern und Produktmanagern an langfristigen Roadmaps."
     },
     "item2": {
-      "company": "Südostasien",
-      "date": "Mär 2018 – Sep 2019",
-      "role": "Full Stack Entwickler",
-      "desc": "Aufbau und Auslieferung von End-to-End-Webanwendungen über Front-End-, Back-End- und Datenbankschichten hinweg, Unterstützung mehrsprachiger Stakeholder und regionsspezifischer Anforderungen."
+      "company": "BrightCore Software – Tokio, Japan",
+      "date": "Jul 2018 – Mär 2021",
+      "role": "Full-Stack JavaScript Entwickler",
+      "desc": "Entwicklung MERN-basierter Webanwendungen für B2B-Kunden. Verbesserung der Anwendungsstabilität und Reduktion technischer Schulden. Entwurf von APIs und internen Tools für verteilte Teams."
     },
     "item3": {
-      "company": "Global (Upwork, Workana)",
-      "date": "Okt 2019 – Heute",
-      "role": "Senior Full Stack Entwickler · Technischer Leiter",
-      "desc": "Leitung internationaler Auslieferungen für Kunden in APAC, Lateinamerika und Europa, Verantwortung für die Architektur bis hin zum Produktionsbetrieb; Fokus auf skalierbare Systeme, Automatisierung, Performance und Hochverfügbarkeit."
+      "company": "Nova Digital Lab – Yokohama, Japan",
+      "date": "Aug 2016 – Jun 2018",
+      "role": "Junior Web Entwickler",
+      "desc": "Entwicklung von Frontend-Komponenten mit React und Vue. Unterstützung bei der Backend-Entwicklung mit Node.js. Aufbau solider Grundlagen in sauberem Code und kollaborativer Entwicklung."
     }
   },
   "showcase": {
@@ -160,49 +154,49 @@
     },
     "items": {
       "item1": {
-        "feedback": "Hervorragender Profi! Danylo war während des gesamten Prozesses extrem geduldig und hilfreich, besonders als wir Änderungen an der Produktliste vornehmen mussten. Er hat alles pünktlich und in hoher Qualität geliefert und bewies großes technisches Wissen über Shopify und DSers."
+        "feedback": "Hervorragender Profi! Yamiya war während des gesamten Prozesses extrem geduldig und hilfreich, besonders als wir Änderungen an der Produktliste vornehmen mussten. Er hat alles pünktlich und in hoher Qualität geliefert und bewies großes technisches Wissen über Shopify und DSers."
       },
       "item2": {
-        "feedback": "Danylo war immer erreichbar, super aufmerksam und proaktiv während des gesamten Prozesses. Er lieferte eine geschätzte 7-Tage-Arbeit in nur 2 Tagen ab, in tadelloser Qualität und mit ständiger Kommunikation. Er fiel wirklich durch seine Professionalität und sein Engagement auf."
+        "feedback": "Yamiya war immer erreichbar, super aufmerksam und proaktiv während des gesamten Prozesses. Er lieferte eine geschätzte 7-Tage-Arbeit in nur 2 Tagen ab, in tadelloser Qualität und mit ständiger Kommunikation. Er fiel wirklich durch seine Professionalität und sein Engagement auf."
       },
       "item3": {
-        "feedback": "Danylo ist ein absoluter Experte. Er half uns bei der Migration unseres Vertriebssystems ohne jegliche Unterbrechung. Seine Liebe zum Detail und seine technische Kapazität sind herausragend. Jederzeit sehr professionell."
+        "feedback": "Yamiya ist ein absoluter Experte. Er half uns bei der Migration unseres Vertriebssystems ohne jegliche Unterbrechung. Seine Liebe zum Detail und seine technische Kapazität sind herausragend. Jederzeit sehr professionell."
       },
       "item4": {
         "feedback": "Vielen Dank für Ihren Einsatz, wir konnten ein anspruchsvolles Projekt mit hoher Komplexität erfolgreich abschließen. Seine Fähigkeit, schwierige technische Probleme zu lösen, war der Schlüssel zu unserem Erfolg."
       },
       "item5": {
-        "feedback": "Unglaublich! Danylo half dabei, unser E-Commerce-Geschäft mit maßgeschneiderten Automatisierungen zu skalieren. Der Return on Investment war sofort spürbar. Ich kann ihn für jedes komplexe Projekt wärmstens empfehlen."
+        "feedback": "Unglaublich! Yamiya half dabei, unser E-Commerce-Geschäft mit maßgeschneiderten Automatisierungen zu skalieren. Der Return on Investment war sofort spürbar. Ich kann ihn für jedes komplexe Projekt wärmstens empfehlen."
       },
       "item6": {
-        "feedback": "Die Zusammenarbeit mit Danylo war eine hervorragende Erfahrung. Er hat die Projektphase mit großer Effizienz und Hingabe abgeschlossen. Er ist ein sehr freundlicher, verständnisvoller Mensch und immer bereit, einen bei jedem Schritt zu begleiten. Sein lösungsorientierter Ansatz ist unübertroffen."
+        "feedback": "Die Zusammenarbeit mit Yamiya war eine hervorragende Erfahrung. Er hat die Projektphase mit großer Effizienz und Hingabe abgeschlossen. Er ist ein sehr freundlicher, verständnisvoller Mensch und immer bereit, einen bei jedem Schritt zu begleiten. Sein lösungsorientierter Ansatz ist unübertroffen."
       },
       "item7": {
-        "feedback": "Danylo hat all unsere Erwartungen übertroffen. Er löste eine komplexe API-Integration in Rekordzeit. Aufgrund seiner technischen Führung und Ehrlichkeit während des gesamten Prozesses sehr zu empfehlen."
+        "feedback": "Yamiya hat all unsere Erwartungen übertroffen. Er löste eine komplexe API-Integration in Rekordzeit. Aufgrund seiner technischen Führung und Ehrlichkeit während des gesamten Prozesses sehr zu empfehlen."
       },
       "item8": {
         "feedback": "Ein erstklassiger Profi. Seine Fähigkeit, Teams zu leiten und unter Druck Ergebnisse zu liefern, ist unglaublich. Er implementierte skalierbare Lösungen, die unsere Leistung drastisch verbesserten."
       },
       "item9": {
-        "feedback": "Hervorragende Erfahrung. Danylo hat unsere Bedürfnisse perfekt verstanden und ein robustes und skalierbares Endprodukt geliefert. Die Kommunikation war flüssig und er war immer erreichbar, um Fragen zu klären."
+        "feedback": "Hervorragende Erfahrung. Yamiya hat unsere Bedürfnisse perfekt verstanden und ein robustes und skalierbares Endprodukt geliefert. Die Kommunikation war flüssig und er war immer erreichbar, um Fragen zu klären."
       },
       "item10": {
-        "feedback": "Exzellente Kommunikation und technische Umsetzung. Danylo versteht die Geschäftsanforderungen zutiefst und setzt sie in tadellosen Code um. Es ist selten, jemanden mit einer so strategischen und technischen Vision zugleich zu finden."
+        "feedback": "Exzellente Kommunikation und technische Umsetzung. Yamiya versteht die Geschäftsanforderungen zutiefst und setzt sie in tadellosen Code um. Es ist selten, jemanden mit einer so strategischen und technischen Vision zugleich zu finden."
       },
       "item11": {
-        "feedback": "Danylo ist mein bevorzugter Entwickler für komplexe Projekte. Schnell, zuverlässig und schlägt immer bessere Wege zur Implementierung von Funktionen vor. Er hat unseren Checkout-Flow transformiert und die Conversions um 25 % gesteigert."
+        "feedback": "Yamiya ist mein bevorzugter Entwickler für komplexe Projekte. Schnell, zuverlässig und schlägt immer bessere Wege zur Implementierung von Funktionen vor. Er hat unseren Checkout-Flow transformiert und die Conversions um 25 % gesteigert."
       },
       "item12": {
         "feedback": "Der beste Entwickler, mit dem ich je zusammengearbeitet habe. Schnelle Lieferung, ständiger Support und ein sehr sauberer Code. Er ist immer bereit zu helfen und die beste Lösung für den Kunden zu finden."
       },
       "item13": {
-        "feedback": "Tadellose Professionalität. Danylo hat nicht nur die Website entwickelt, sondern uns auch zu den besten SEO- und Conversion-Praktiken auf dem brasilianischen Markt beraten. Sehr zufrieden mit dem Ergebnis."
+        "feedback": "Tadellose Professionalität. Yamiya hat nicht nur die Website entwickelt, sondern uns auch zu den besten SEO- und Conversion-Praktiken auf dem brasilianischen Markt beraten. Sehr zufrieden mit dem Ergebnis."
       },
       "item14": {
-        "feedback": "Extrem schnelle und qualitativ hochwertige Lieferung. Danylo hat Probleme gelöst, die andere Entwickler nicht bewältigen konnten. Seine Expertise in Shopify ist offensichtlich. Wir werden definitiv wieder zusammenarbeiten."
+        "feedback": "Extrem schnelle und qualitativ hochwertige Lieferung. Yamiya hat Probleme gelöst, die andere Entwickler nicht bewältigen konnten. Seine Expertise in Shopify ist offensichtlich. Wir werden definitiv wieder zusammenarbeiten."
       },
       "item15": {
-        "feedback": "Großartiger Entwickler und technischer Stratege. Dank Danylo konnten wir interne Prozesse automatisieren, die uns jeden Tag Stunden an manueller Arbeit ersparen. Ein unschätzbarer technologischer Partner für unser Geschäft."
+        "feedback": "Großartiger Entwickler und technischer Stratege. Dank Yamiya konnten wir interne Prozesse automatisieren, die uns jeden Tag Stunden an manueller Arbeit ersparen. Ein unschätzbarer technologischer Partner für unser Geschäft."
       }
     }
   },
@@ -211,6 +205,6 @@
     "message": "Vielen Dank für den Besuch meines Portfolios. Ich schätze Ihre Zeit und Ihr Interesse an meiner Arbeit sehr. Ob Sie nach einem technischen Partner suchen oder nur auf Entdeckungstour sind, ich hoffe, Sie haben hier Inspiration gefunden. Ich freue mich auf die Möglichkeit einer Zusammenarbeit!"
   },
   "footer": {
-    "copyright": "© 2023 Alle Rechte vorbehalten. Gebaut mit Präzision und Leidenschaft."
+    "copyright": "© 2025 Alle Rechte vorbehalten. Gebaut mit Präzision und Leidenschaft."
   }
 }

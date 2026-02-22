@@ -175,38 +175,33 @@ const Portfolio = () => {
     },
     {
       name: t('skills.techStack.ecommerce.name'),
-      value: 95,
+      value: 90,
       subs: t('skills.techStack.ecommerce.subs')
     },
     {
       name: t('skills.techStack.crm.name'),
-      value: 88,
+      value: 94,
       subs: t('skills.techStack.crm.subs')
     },
     {
       name: t('skills.techStack.mvp.name'),
-      value: 98,
+      value: 88,
       subs: t('skills.techStack.mvp.subs')
     },
     {
       name: t('skills.techStack.backend.name'),
-      value: 94,
+      value: 85,
       subs: t('skills.techStack.backend.subs')
     },
     {
       name: t('skills.techStack.cloud.name'),
-      value: 85,
+      value: 82,
       subs: t('skills.techStack.cloud.subs')
     },
     {
       name: t('skills.techStack.automation.name'),
-      value: 90,
+      value: 88,
       subs: t('skills.techStack.automation.subs')
-    },
-    {
-      name: t('skills.techStack.scraping.name'),
-      value: 92,
-      subs: t('skills.techStack.scraping.subs')
     }
   ];
 
@@ -449,7 +444,7 @@ const Portfolio = () => {
       {/* Header */}
       <Navbar variant="dark" expand="lg" sticky="top" className="portfolio-header">
         <Container>
-          <Navbar.Brand as={Link} to="/portfolio">
+          <Navbar.Brand>
             <img src={me1} alt="Me" className="header-avatar" />
             PORTFOLIO
             <img src={workGif} alt="Work" className="header-gif" />
@@ -665,8 +660,6 @@ const Portfolio = () => {
                   <p>{t('about.p3')}</p>
                   <p>{t('about.p4')}</p>
                   <p>{t('about.p5')}</p>
-                  <p>{t('about.p6')}</p>
-                  <p>{t('about.p7')}</p>
                 </div>
               </div>
             </Col>
@@ -1069,7 +1062,7 @@ const Portfolio = () => {
       {/* Footer */}
       <footer className="portfolio-footer">
         <Container>
-          <span className="footer-logo">Danylo Khrystych</span>
+          <span className="footer-logo">Yamiya Ren</span>
           <p className="footer-copyright">
             {t('footer.copyright')}
           </p>

@@ -1,0 +1,48 @@
+💧 Profile Overview
+Hi, I’m Yamiya Ren. I work with SaaS founders and growing product teams who already have users but are struggling with slow development, unstable features, or hard-to-maintain code.
+
+My focus is simple: I help teams turn complex web and mobile applications into clean, reliable systems that are easier to scale and easier to manage. I usually step in when features take too long to ship, performance becomes an issue, or the codebase starts to slow the business down.
+
+I have 7 years of experience building and maintaining SaaS platforms using the MERN stack and Next.js, with additional work on mobile apps and AI-powered features. Clients value my clear communication, predictable delivery, and calm approach to problem-solving. I care about writing code that other developers can understand and maintain long after I’m gone.
+
+I’m a good fit for teams that want a long-term technical partner and clear ownership. I’m not a fit for rushed MVPs, unclear requirements, or projects without a real product goal.
+
+If you’re looking for steady progress, honest feedback, and a developer who treats your product like a business asset, I’d be glad to talk.
+
+💧 Key skills
+MERN Stack SaaS Development (MongoDB, Express, React, Node.js)
+Next.js Performance Optimization & SSR
+SaaS Feature Development & Refactoring
+REST & GraphQL API Design
+React Native Mobile App Development
+Flutter Cross-Platform Applications
+Angular & Vue Legacy App Maintenance
+AI API Integration for Web & Mobile Apps
+
+💧 Work Experience
+Senior Full-Stack Developer
+TechWave Solutions – Yokohama, Japan
+April 2021 – October 2025
+Built and maintained SaaS platforms for subscription-based businesses
+Migrated large React applications to Next.js for better performance and SEO
+Integrated AI-driven features to automate data processing and user workflows
+Worked directly with founders and product managers on long-term roadmaps
+
+Full-Stack JavaScript Developer
+BrightCore Software – Tokyo, Japan
+July 2018 – March 2021
+Developed MERN-based web applications for B2B clients
+Improved application stability and reduced technical debt
+Designed APIs and internal tools used by distributed teams
+
+Junior Web Developer
+Nova Digital Lab – Yokohama, Japan
+August 2016 – June 2018
+Built frontend components using React and Vue
+Assisted with backend development in Node.js
+Gained strong foundations in clean code and collaborative development
+
+💧 Education
+Bachelor of Engineering in Computer Science
+Keio University – Yokohama, Japan
+April 2012 – March 2016

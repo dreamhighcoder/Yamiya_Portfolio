@@ -1,6 +1,6 @@
-# Danylo Khrystych - Portfolio Website
+# Yamiya Ren - Portfolio Website
 
-A modern, responsive portfolio website showcasing the work and expertise of Danylo Khrystych, a Senior Full Stack Developer and Technical Lead based in Japan.
+A modern, responsive portfolio website showcasing the work and expertise of Yamiya Ren, a Senior Full Stack Developer and Technical Lead based in Japan.
 
 ## 🚀 About
 
@@ -122,7 +122,7 @@ This project is private and proprietary. All rights reserved.
 
 ## 👤 Author
 
-**Danylo Khrystych**
+**Yamiya Ren**
 - Senior Full Stack Developer & Technical Lead
 - Based in Japan
 - 7+ years of professional experience
